@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "sources": [
     {
       "id": "hf-blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 32
     },
@@ -13,7 +13,7 @@
       "id": "openai",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 40
     },
@@ -21,7 +21,7 @@
       "id": "google-ai",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 16
     },
@@ -29,15 +29,15 @@
       "id": "deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
-      "items": 14
+      "items": 13
     },
     {
       "id": "microsoft-ai",
       "url": "https://news.microsoft.com/source/topics/ai/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 1
     },
@@ -45,7 +45,7 @@
       "id": "nvidia",
       "url": "https://blogs.nvidia.com/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 18
     },
@@ -53,7 +53,7 @@
       "id": "techcrunch-ai",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 20
     },
@@ -61,7 +61,7 @@
       "id": "verge-ai",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 10
     },
@@ -70,7 +70,7 @@
       "url": "https://venturebeat.com/category/ai/feed/",
       "ok": false,
       "lastOk": null,
-      "failures": 12,
+      "failures": 13,
       "items": 0,
       "error": "HTTP 429"
     },
@@ -78,7 +78,7 @@
       "id": "simonw",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 30
     },
@@ -86,7 +86,7 @@
       "id": "one-useful-thing",
       "url": "https://www.oneusefulthing.org/feed",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 1
     },
@@ -94,7 +94,7 @@
       "id": "marktechpost",
       "url": "https://www.marktechpost.com/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 10
     },
@@ -102,7 +102,7 @@
       "id": "github-ai",
       "url": "https://github.blog/ai-and-ml/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 3
     },
@@ -110,7 +110,7 @@
       "id": "aws-ml",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 20
     },
@@ -118,7 +118,7 @@
       "id": "apple-ml",
       "url": "https://machinelearning.apple.com/rss.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 10
     },
@@ -126,7 +126,7 @@
       "id": "google-research",
       "url": "https://research.google/blog/rss/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 9
     },
@@ -134,7 +134,7 @@
       "id": "microsoft-research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 8
     },
@@ -142,7 +142,7 @@
       "id": "nvidia-dev",
       "url": "https://developer.nvidia.com/blog/feed",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 40
     },
@@ -150,7 +150,7 @@
       "id": "cloudflare-ai",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 5
     },
@@ -158,7 +158,7 @@
       "id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 40
     },
@@ -166,7 +166,7 @@
       "id": "the-decoder",
       "url": "https://the-decoder.com/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 10
     },
@@ -174,7 +174,7 @@
       "id": "ars-ai",
       "url": "https://arstechnica.com/ai/feed/",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 20
     },
@@ -182,7 +182,7 @@
       "id": "wired-ai",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 10
     },
@@ -190,7 +190,7 @@
       "id": "mit-tr-ai",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 10
     },
@@ -198,7 +198,7 @@
       "id": "zdnet-ai",
       "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 25
     },
@@ -206,7 +206,7 @@
       "id": "latent-space",
       "url": "https://www.latent.space/feed",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 20
     },
@@ -214,15 +214,15 @@
       "id": "interconnects",
       "url": "https://www.interconnects.ai/feed",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
-      "items": 4
+      "items": 3
     },
     {
       "id": "bens-bites",
       "url": "https://www.bensbites.com/feed",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 8
     },
@@ -230,7 +230,7 @@
       "id": "producthunt-ai",
       "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
       "ok": true,
-      "lastOk": "2026-11-27",
+      "lastOk": "2026-11-28",
       "failures": 0,
       "items": 40
     },
@@ -248,7 +248,7 @@
       "url": "https://hnrss.org/show?q=AI&points=60",
       "ok": false,
       "lastOk": "2026-11-26",
-      "failures": 1,
+      "failures": 2,
       "items": 0,
       "error": "HTTP 502"
     }
@@ -275,7 +275,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -397,7 +397,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -421,7 +421,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -443,7 +443,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -467,7 +467,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -491,7 +491,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -522,7 +522,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -546,7 +546,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -568,7 +568,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [],
       "siteFailures": 1
     },
@@ -594,7 +594,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -618,7 +618,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -643,7 +643,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [],
       "siteFailures": 1
     },
@@ -669,7 +669,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -693,7 +693,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [],
       "siteFailures": 1
     },
@@ -719,7 +719,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -743,7 +743,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -768,7 +768,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": []
     },
     {
@@ -932,7 +932,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [
         {
           "source": "Google AI blog",
@@ -1181,7 +1181,7 @@
       "urlKind": "site",
       "origin": "feed",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-28",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1600,6 +1600,92 @@
       "links": [
         "https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1311828?app_id=339"
+      ]
+    },
+    {
+      "key": "ant group",
+      "name": "Ant Group",
+      "kind": "model",
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+          "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+          "date": "2026-11-28",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.",
+      "links": [
+        "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+        "https://arxiv.org/abs/2611.21218",
+        "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+        "https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+        "https://huggingface.co/zai-org/GLM-5.3",
+        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "https://www.modelscope.cn/models/inclusionAI/LingSante-3.1-flash",
+        "https://huggingface.co/inclusionAI/LingSante-3.1-flash-MXFP4",
+        "https://computrix.ai/sg/models/modelservice-1795159585527001414",
+        "https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.1-flash",
+        "https://ant-ling.medium.com/lingsante-3-1-flash-bridging-medical-reasoning-and-real-world-workflows-fdc95f262f64"
+      ]
+    },
+    {
+      "key": "lingsante 3 1 flash",
+      "name": "LingSante-3.1-flash",
+      "kind": "model",
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+          "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+          "date": "2026-11-28",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.",
+      "links": [
+        "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+        "https://arxiv.org/abs/2611.21218",
+        "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+        "https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+        "https://huggingface.co/zai-org/GLM-5.3",
+        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "https://www.modelscope.cn/models/inclusionAI/LingSante-3.1-flash",
+        "https://huggingface.co/inclusionAI/LingSante-3.1-flash-MXFP4",
+        "https://computrix.ai/sg/models/modelservice-1795159585527001414",
+        "https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.1-flash",
+        "https://ant-ling.medium.com/lingsante-3-1-flash-bridging-medical-reasoning-and-real-world-workflows-fdc95f262f64"
+      ]
+    },
+    {
+      "key": "robotics startup embo",
+      "name": "Robotics startup Embo",
+      "kind": "model",
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
+      "mentions": [
+        {
+          "source": "The Decoder",
+          "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+          "date": "2026-11-28",
+          "sourceId": "the-decoder",
+          "tier": "press"
+        }
+      ],
+      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation.",
+      "links": [
+        "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+        "https://the-decoder.com/"
       ]
     },
     {
@@ -3739,76 +3825,6 @@
       ]
     },
     {
-      "key": "physicl",
-      "name": "Physicl",
-      "kind": "tool",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
-      "mentions": [
-        {
-          "source": "TechCrunch AI",
-          "title": "Physicl raises $10M to make the digital world real enough for robots",
-          "url": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
-          "date": "2026-11-06",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
-        }
-      ],
-      "summary": "Physicl is trying to solve the sim-to-real gap with a pipeline originally built to market goods online.",
-      "links": []
-    },
-    {
-      "key": "spaces",
-      "name": "Spaces",
-      "kind": "tool",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
-      "mentions": [
-        {
-          "source": "TechCrunch AI",
-          "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-          "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-          "date": "2026-11-06",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
-        }
-      ],
-      "summary": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers.",
-      "links": []
-    },
-    {
-      "key": "thinking machines",
-      "name": "Thinking Machines",
-      "kind": "tool",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Thinking Machines Releases Inkling 2 Small, a 594B MoE With 17B Active",
-          "url": "https://www.marktechpost.com/2026/11/05/thinking-machines-inkling-2-small-release/",
-          "date": "2026-11-06",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Thinking Machines Lab released Inkling 2 Small, a 594B-parameter MoE with 17B active parameters. It scores 31 on the Artificial Analysis Intelligence Index and runs on Tinker, with Apache 2.0 weights planned.",
-      "links": [
-        "https://thinkingmachines.ai/news/inkling-2-small/",
-        "https://artificialanalysis.ai/models/inkling-2-small",
-        "https://artificialanalysis.ai/models/inkling-small",
-        "https://thinkingmachines.ai/tinker/",
-        "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/",
-        "https://thinkingmachines.ai/news/inkling-2-small/#benchmarking-inkling-2-small",
-        "https://www.designarena.ai/leaderboard?section=website",
-        "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-        "https://huggingface.co/zai-org/GLM-5.3-Flash",
-        "https://thinkingmachines.ai/model-card/inkling-2-small/",
-        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-        "https://artificialanalysis.ai/models/glm-5-3-flash"
-      ]
-    },
-    {
       "key": "depost ai",
       "name": "Depost AI",
       "kind": "tool",
@@ -3828,6 +3844,126 @@
       "links": [
         "https://www.producthunt.com/products/depost-ai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1332760?app_id=339"
+      ]
+    },
+    {
+      "key": "nova",
+      "name": "Nova",
+      "kind": "tool",
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-27",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Nova by Vybe",
+          "url": "https://www.producthunt.com/products/vybe-4",
+          "date": "2026-11-19",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        },
+        {
+          "source": "Product Hunt: AI",
+          "title": "NOVA",
+          "url": "https://www.producthunt.com/products/nova-26",
+          "date": "2026-11-27",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Nova audits your website free, then fixes what it finds",
+      "links": [
+        "https://www.producthunt.com/products/vybe-4?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1323414?app_id=339",
+        "https://www.producthunt.com/products/nova-26?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1333341?app_id=339"
+      ]
+    },
+    {
+      "key": "opencrawl",
+      "name": "OpenCrawl",
+      "kind": "tool",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "OpenCrawl",
+          "url": "https://www.producthunt.com/products/opencrawl",
+          "date": "2026-11-27",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Multiplayer for your coding agents",
+      "links": [
+        "https://www.producthunt.com/products/opencrawl?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1333878?app_id=339"
+      ]
+    },
+    {
+      "key": "rankthesearch",
+      "name": "RankTheSearch",
+      "kind": "tool",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "RankTheSearch",
+          "url": "https://www.producthunt.com/products/rankthesearch",
+          "date": "2026-11-27",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Make the TikTok posts your buyers are already searching for",
+      "links": [
+        "https://www.producthunt.com/products/rankthesearch?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1333847?app_id=339"
+      ]
+    },
+    {
+      "key": "stacktrace",
+      "name": "Stacktrace",
+      "kind": "tool",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Stacktrace",
+          "url": "https://www.producthunt.com/products/stacktrace",
+          "date": "2026-11-27",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Real-time steering and guardrails for AI agents",
+      "links": [
+        "https://www.producthunt.com/products/stacktrace?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1333877?app_id=339"
+      ]
+    },
+    {
+      "key": "wender desktop",
+      "name": "Wender Desktop",
+      "kind": "tool",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Wender Desktop",
+          "url": "https://www.producthunt.com/products/wender",
+          "date": "2026-11-27",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "A 100% free Paper alternative",
+      "links": [
+        "https://www.producthunt.com/products/wender?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1333594?app_id=339"
       ]
     },
     {
@@ -4491,6 +4627,28 @@
       ]
     },
     {
+      "key": "superrelay",
+      "name": "Superrelay",
+      "kind": "tool",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Superrelay",
+          "url": "https://www.producthunt.com/products/superrelay",
+          "date": "2026-11-25",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "One inbox for every app you ship, never priced per ticket",
+      "links": [
+        "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1330341?app_id=339"
+      ]
+    },
+    {
       "key": "upsolve harness",
       "name": "Upsolve Harness",
       "kind": "tool",
@@ -4598,6 +4756,28 @@
       "links": [
         "https://www.producthunt.com/products/bifura?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1329325?app_id=339"
+      ]
+    },
+    {
+      "key": "cognition swe",
+      "name": "Cognition SWE",
+      "kind": "tool",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Cognition SWE-2.1",
+          "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+          "date": "2026-11-24",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "A long-horizon coding model with a 10x faster Ultrafast mode",
+      "links": [
+        "https://www.producthunt.com/products/cognition-swe-2-1?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1329643?app_id=339"
       ]
     },
     {
@@ -5547,28 +5727,6 @@
       ]
     },
     {
-      "key": "nova",
-      "name": "Nova",
-      "kind": "tool",
-      "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Nova by Vybe",
-          "url": "https://www.producthunt.com/products/vybe-4",
-          "date": "2026-11-19",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Nova audits your website free, then fixes what it finds",
-      "links": [
-        "https://www.producthunt.com/products/vybe-4?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1323414?app_id=339"
-      ]
-    },
-    {
       "key": "nuko",
       "name": "Nuko",
       "kind": "tool",
@@ -6209,138 +6367,6 @@
       "links": [
         "https://www.producthunt.com/products/adanotch?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1320807?app_id=339"
-      ]
-    },
-    {
-      "key": "altercontacts",
-      "name": "AlterContacts",
-      "kind": "tool",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "AlterContacts",
-          "url": "https://www.producthunt.com/products/alter-contacts-ai-client-relationships",
-          "date": "2026-11-17",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "AI client relationship assistant that thinks and does ahead",
-      "links": [
-        "https://www.producthunt.com/products/alter-contacts-ai-client-relationships?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1320128?app_id=339"
-      ]
-    },
-    {
-      "key": "codedesign",
-      "name": "CodeDesign",
-      "kind": "tool",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "CodeDesign v3",
-          "url": "https://www.producthunt.com/products/codedesign",
-          "date": "2026-11-17",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Run your website and business apps from ChatGPT or Claude",
-      "links": [
-        "https://www.producthunt.com/products/codedesign?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1319789?app_id=339"
-      ]
-    },
-    {
-      "key": "confidential cloud",
-      "name": "Confidential Cloud",
-      "kind": "tool",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Confidential Cloud",
-          "url": "https://www.producthunt.com/products/confidential-cloud",
-          "date": "2026-11-17",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Private AI cloud that can't see your stuff",
-      "links": [
-        "https://www.producthunt.com/products/confidential-cloud?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1320947?app_id=339"
-      ]
-    },
-    {
-      "key": "incredible",
-      "name": "Incredible",
-      "kind": "tool",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Incredible Agents",
-          "url": "https://www.producthunt.com/products/incredible",
-          "date": "2026-11-17",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Fast Voice AI that sees your screen and runs your agents",
-      "links": [
-        "https://www.producthunt.com/products/incredible?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1320857?app_id=339"
-      ]
-    },
-    {
-      "key": "kadeep ai",
-      "name": "KaDeep AI",
-      "kind": "tool",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "KaDeep AI",
-          "url": "https://www.producthunt.com/products/kadeep-ai",
-          "date": "2026-11-17",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "AI QA, localization and accessibility to know when to ship",
-      "links": [
-        "https://www.producthunt.com/products/kadeep-ai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1319952?app_id=339"
-      ]
-    },
-    {
-      "key": "linkbit",
-      "name": "LinkBit",
-      "kind": "tool",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "LinkBit",
-          "url": "https://www.producthunt.com/products/linkbit",
-          "date": "2026-11-17",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Free URL shortener your AI agent can use (MCP + API)",
-      "links": [
-        "https://www.producthunt.com/products/linkbit?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1319947?app_id=339"
       ]
     }
   ],
