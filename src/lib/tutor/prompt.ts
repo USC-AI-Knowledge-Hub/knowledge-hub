@@ -143,8 +143,16 @@ export function chatSystemPrompt(now = new Date()): string {
  * Builds the assistant's message list: the system prompt, as much recent conversation as fits, and the
  * new question. Older turns drop first, whole, so the model never sees half a message from a long way back.
  */
-export function buildChatMessages(history: ChatMessage[], question: string, now = new Date()): ChatMessage[] {
-  const system: ChatMessage = { role: "system", content: chatSystemPrompt(now) };
+export function buildChatMessages(
+  history: ChatMessage[],
+  question: string,
+  now = new Date(),
+  extra: { brief?: string; task?: string } = {},
+): ChatMessage[] {
+  // A standing brief (a few lines about the user) and the current task's instruction ride in the system prompt.
+  const brief = extra.brief?.trim() ? `\n\nAbout the user, in their own words: ${clip(extra.brief.trim(), 500)}` : "";
+  const task = extra.task?.trim() ? `\n\n${clip(extra.task.trim(), 600)}` : "";
+  const system: ChatMessage = { role: "system", content: chatSystemPrompt(now) + brief + task };
   const user: ChatMessage = { role: "user", content: clip(question, CHAT_LIMITS.question) };
   const turns = history
     .filter((m) => m.role !== "system" && m.content.trim())

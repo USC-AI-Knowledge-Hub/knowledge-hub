@@ -62,7 +62,8 @@ describe("navigation", () => {
 
   it("goes straight to a clear winner", () => {
     const p = planNavigation("take me to the courses")!;
-    expect(p.go?.route).toBe("/learn/courses");
+    expect(p.go?.route).toBe("/learn");
+    expect(planNavigation("take me to the full courses")!.go?.route).toBe("/watch/courses");
     expect(planNavigation("open the tools page")!.go?.route).toBe("/tools");
     expect(planNavigation("where is the video library?")!.go?.route).toBe("/watch");
   });
@@ -84,7 +85,7 @@ describe("routing a message", () => {
   it("sends each kind of message to the right place", () => {
     expect(routeMessage("What should I learn next?")).toEqual({ type: "intent", intent: "next" });
     expect(routeMessage("find me a tool for slides")).toMatchObject({ type: "tool" });
-    expect(routeMessage("take me to the courses")).toMatchObject({ type: "nav", plan: { go: { route: "/learn/courses" } } });
+    expect(routeMessage("take me to the courses")).toMatchObject({ type: "nav", plan: { go: { route: "/learn" } } });
     expect(routeMessage("What is a token?")).toEqual({ type: "chat" });
   });
 

@@ -32,7 +32,7 @@ export function Courses() {
     setParams(next, { replace: true, preventScrollReset: true });
   };
 
-  // Search and the tutor link to /learn/courses?course=<id>: open that course straight away.
+  // Search and the tutor link to /watch/courses?course=<id>: open that course straight away.
   const play = usePlayer();
   const linked = params.get("course");
   useEffect(() => {

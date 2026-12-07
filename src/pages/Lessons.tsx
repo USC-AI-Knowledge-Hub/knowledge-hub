@@ -1,12 +1,9 @@
 import { Link, useSearchParams } from "react-router";
-import { CourseCard } from "../components/CourseCard";
 import { Icon } from "../components/Icon";
 import { Level } from "../components/Level";
 import { WavyProgress } from "../components/WavyProgress";
-import { courses } from "../data/courses";
 import { moduleById, modules, paths } from "../data/learn";
 import { DIFFICULTIES, DIFFICULTY_LABEL, type Difficulty, type Module } from "../data/types";
-import { live, useCourseStatus } from "../lib/courses";
 import { minutesLabel } from "../lib/format";
 import { useProgress } from "../lib/progress";
 
@@ -29,12 +26,12 @@ function ModuleTile({ m, done }: { m: Module; done: boolean }) {
   );
 }
 
-/** One strong starting course per level, then one per kind of source. */
-
-export function Learn() {
+/**
+ * AI at work: the site's own lessons and learning paths, about using AI as a real assistant for study and work
+ * rather than as a novelty. Each lesson has a guided version with the tutor beside it.
+ */
+export function Lessons() {
   const { isDone, done } = useProgress();
-  const status = useCourseStatus();
-  const featured = courses.map((c) => live(c, status)).filter((c) => c.available).slice(0, 4);
   const [params, setParams] = useSearchParams();
   const level = params.get("level") as Difficulty | null;
   const show = (track: Module["track"]) => modules.filter((m) => m.track === track && (!level || m.difficulty === level));
@@ -42,15 +39,15 @@ export function Learn() {
   return (
     <>
       <header className="page-head">
-        <h1 className="display-s">Learn AI at your own pace</h1>
+        <h1 className="display-s">AI at work</h1>
         <p className="body-l muted measure">
-          Each lesson answers three questions: what is it, why does it matter to me, and how do I use it. Follow a path, or pick any lesson on
-          its own.
+          Short, practical lessons on making AI a real assistant: what to hand it, how to brief it, and how to check what comes back. Each lesson
+          answers three questions: what is it, why does it matter to me, and how do I use it. Follow a path, or pick any lesson on its own.
         </p>
         <p className="body-m">
-          <Link to="/start" className="btn tonal sm state">
-            <Icon name="explore" size={18} />
-            Not sure where to start? Find your level
+          <Link to="/learn" className="btn tonal sm state">
+            <Icon name="workspace_premium" size={18} />
+            Courses and certifications
           </Link>{" "}
           <Link to="/ai-use" className="btn outlined sm state">
             <Icon name="rule" size={18} />
@@ -95,29 +92,6 @@ export function Learn() {
           })}
         </div>
       </section>
-
-      {featured.length > 0 && (
-      <section className="section" aria-labelledby="fc-h">
-        <div className="section-head">
-          <div>
-            <h2 id="fc-h" className="headline-m">
-              Full courses
-            </h2>
-            <p className="body-m muted">
-              Complete playlists from universities and the companies behind the tools, with lessons from 2026. Free, and checked daily.
-            </p>
-          </div>
-          <Link to="/learn/courses" className="btn tonal state">
-            All courses
-          </Link>
-        </div>
-        <div className="grid cols-videos">
-          {featured.map((c) => (
-            <CourseCard key={c.id} course={c} compact />
-          ))}
-        </div>
-      </section>
-      )}
 
       <section className="section" aria-labelledby="lib-h">
         <div className="section-head">

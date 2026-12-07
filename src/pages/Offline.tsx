@@ -102,7 +102,7 @@ export function Offline() {
             <>
               <Link to="/offline/assistant" className="btn filled state">
                 <Icon name="chat_bubble" />
-                Open the offline assistant
+                Open the private assistant
               </Link>
               <button type="button" className="btn tonal state" onClick={openTutor}>
                 <Icon name="school" />

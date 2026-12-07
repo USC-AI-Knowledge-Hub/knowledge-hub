@@ -21,8 +21,8 @@ const stepCount = (id: string) => {
 export const faqs: Faq[] = [
   {
     q: "How do I start learning to use AI?",
-    a: `Pick the path that fits you: Student starter, Faculty path, Research path or Builder path. Each is a short sequence of guided lessons that starts with how AI works and ends with a small project you can use. If you only have half an hour, read “What generative AI actually is” first.`,
-    link: { to: "/learn", label: "See the learning paths" },
+    a: `Find your level first: five questions place you on the course and certification roadmap, with free courses to start with. Then pick a learning path: AI as your assistant, Faculty path, Research path or Builder path. Each is a short sequence of guided lessons that starts with how AI works and ends with a small project you can use. If you only have half an hour, read “What generative AI actually is” first.`,
+    link: { to: "/start", label: "Find your level" },
   },
   {
     q: "I'm a professor and new to AI. Where should I begin?",
@@ -31,8 +31,8 @@ export const faqs: Faq[] = [
   },
   {
     q: "How can students use AI for coursework without breaking the rules?",
-    a: `The Student starter walks through using AI to understand, draft and check your work, then ends with a lesson on integrity. Rules differ by course, so it teaches you to read your syllabus and use AI only in the ways your instructors allow.`,
-    link: { to: "/learn/path/student", label: "Open the Student starter" },
+    a: `The AI as your assistant path walks through using AI to understand, draft and check your work, with a lesson on integrity. Rules differ by course, so it teaches you to read your syllabus and use AI only in the ways your instructors allow.`,
+    link: { to: "/learn/path/student", label: "Open AI as your assistant" },
   },
   {
     q: "Which AI tools should I use?",

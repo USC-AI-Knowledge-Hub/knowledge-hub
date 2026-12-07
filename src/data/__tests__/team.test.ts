@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { BOARDS, BUCKETS, COURSE_BOARDS, COURSE_TOPICS, TOOLS_BOARD, TOOL_TOPICS, boardFor } from "../team";
+import { BOARDS, BOARD_GROUPS, COURSE_BOARDS, COURSE_TOPICS, TOOLS_BOARD, TOOL_TOPICS, boardFor, boardsIn } from "../team";
+import { ROADMAP } from "../roadmap";
 
 describe("AI Team boards", () => {
-  it("has a board for each of the 15 courses in the three buckets, and one for tools", () => {
-    expect(BUCKETS.map((b) => b.id)).toEqual([1, 2, 3]);
-    expect(BUCKETS.map((b) => COURSE_BOARDS.filter((c) => c.bucket === b.id).length)).toEqual([4, 6, 5]);
-    expect(BOARDS).toHaveLength(16);
+  it("has a board for every roadmap course, grouped by level, the two earlier courses, and one for tools", () => {
+    expect(BOARD_GROUPS.map((g) => boardsIn(g.id).length)).toEqual([8, 25, 10, 2]);
+    expect(COURSE_BOARDS.filter((b) => b.level).map((b) => b.id)).toEqual(ROADMAP.map((r) => r.id));
+    expect(boardsIn("earlier").map((b) => b.id).sort()).toEqual(["google-intro-genai", "hf-ai-agents"]);
+    expect(BOARDS).toHaveLength(46);
     expect(TOOLS_BOARD.kind).toBe("tools");
   });
 

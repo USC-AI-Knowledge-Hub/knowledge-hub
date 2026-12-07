@@ -31,9 +31,11 @@ describe("site sections", () => {
   });
 
   it("shows tabs on a section's own pages only, with the most specific one current", () => {
-    expect(tabsFor("/offline/assistant")?.current.label).toBe("Offline assistant");
+    expect(tabsFor("/offline/assistant")?.current.label).toBe("Private assistant");
     expect(tabsFor("/tools/compare/zapier-vs-n8n")?.current.label).toBe("Compare tools");
-    expect(tabsFor("/learn/courses/")?.current.label).toBe("Full courses");
+    expect(tabsFor("/watch/courses/")?.current.label).toBe("Full courses");
+    expect(tabsFor("/learn/careers")?.current.label).toBe("Stay relevant");
+    expect(tabsFor("/learn")?.current.label).toBe("Courses and certifications");
     expect(tabsFor("/tools/chatgpt")).toBeUndefined(); // a tool's page has its own way back
     expect(tabsFor("/learn/llms")).toBeUndefined();
     expect(tabsFor("/")).toBeUndefined();

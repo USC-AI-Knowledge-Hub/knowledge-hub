@@ -9,13 +9,15 @@ export const guidedPaths: GuidedPath[] = [
   {
     path: "student",
     welcome:
-      "For students who want to use AI confidently in their coursework, without shortcuts that backfire. Each lesson takes 30–60 minutes: read a short section at a time, ask the tutor about anything unclear, try it yourself, then pass a quick check. The tutor sits beside every lesson; use it as much as you like.",
+      "For students who want AI to be a dependable assistant for coursework and work, not a gimmick or a shortcut that backfires. Each lesson takes 30–60 minutes: read a short section at a time, ask the tutor about anything unclear, try it yourself, then pass a quick check. The tutor sits beside every lesson; use it as much as you like.",
     outcomes: [
       "Explain in plain words what a language model does, and why it makes mistakes.",
+      "Set up an assistant with a standing brief and hand it real, routine work.",
       "Brief an AI assistant well and improve its answers through feedback.",
       "Check AI output against real sources before you rely on it.",
       "Use AI in your own subject in ways your instructors allow.",
       "Build a personal set of prompts and habits for one of your courses.",
+      "Show an employer how you use AI, with a credential that fits and proof of a real task.",
     ],
     units: [
       {
@@ -24,14 +26,14 @@ export const guidedPaths: GuidedPath[] = [
         modules: ["what-is-genai", "limits"],
       },
       {
-        title: "Using AI well",
-        intro: "Now put it to work. You'll set up an assistant, learn to brief it properly, and build the checking habit that separates good use from risky use.",
-        modules: ["chat-assistants", "prompting", "research-verification"],
+        title: "Making it your assistant",
+        intro: "Now put it to work. You'll set up an assistant, give it a standing brief, hand it real tasks, and build the checking habit that separates good use from risky use.",
+        modules: ["chat-assistants", "ai-assistant", "prompting", "research-verification"],
       },
       {
-        title: "Making it yours",
-        intro: "Apply what you've learned to your writing and your major, and decide where the lines are. This unit is about judgment as much as technique.",
-        modules: ["writing", "ai-for-your-field", "ethics-integrity"],
+        title: "Making it count",
+        intro: "Apply what you've learned to your writing and your major, decide where the lines are, and learn how to show employers what you can do. This unit is about judgment as much as technique.",
+        modules: ["writing", "ai-for-your-field", "ethics-integrity", "stay-relevant"],
       },
     ],
     capstone: {

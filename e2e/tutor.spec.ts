@@ -248,8 +248,8 @@ test.describe("tutor without a model", () => {
     await setup(page);
     const sheet = await openTutor(page);
     await ask(page, "take me to the courses");
-    await expect(page).toHaveURL(/\/learn\/courses$/);
-    await expect(sheet.getByText(/Opened\s+Full courses/)).toBeVisible();
+    await expect(page).toHaveURL(/\/learn$/);
+    await expect(sheet.getByText(/Opened\s+Courses and certifications/)).toBeVisible();
     // The tutor stays open across navigation.
     await expect(sheet).toBeVisible();
     await ask(page, "open the prompting lesson");

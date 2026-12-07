@@ -12,14 +12,19 @@ import { useProgress } from "../lib/progress";
 import { SHAPES } from "../lib/shapes";
 import { WavyProgress } from "../components/WavyProgress";
 import { taskColor } from "../lib/watchMap";
+import { Level } from "../components/Level";
+import { LEVELS, ROADMAP, itemsAt } from "../data/roadmap";
+
+/** Matches RoadmapCard's mapping; kept here so the home page doesn't load the card's styles. */
+const LEVEL_DIFFICULTY = { 1: "beginner", 2: "intermediate", 3: "advanced" } as const;
 
 const PATH_SHAPES = [SHAPES.cookie9, SHAPES.clover4, SHAPES.sunny, SHAPES.cookie6];
 
 const HELP = [
-  { to: "/start", icon: "explore", title: "Find your level", text: "Four questions, then a short list of free courses that fit where you are." },
+  { to: "/learn/careers", icon: "work", title: "Stay relevant", text: "What employers ask for, and six habits that make AI a real assistant, not a gimmick." },
+  { to: "/offline/assistant", icon: "lock", title: "Private assistant", text: "Draft, summarize, plan your week and practice interviews with AI that runs on your device." },
   { to: "/prompts", icon: "edit_note", title: "Prompts that work", text: "Copyable prompts for studying, writing, research and code, each with what to check." },
   { to: "/ai-use", icon: "rule", title: "Using AI in your coursework", text: "What's usually fine, how to disclose it, and how to cite it in APA, MLA or Chicago." },
-  { to: "/tools/compare", icon: "compare_arrows", title: "Compare tools", text: "ChatGPT vs Claude vs Gemini and more, side by side, from our reviews." },
 ] as const;
 
 export function Home() {
@@ -35,17 +40,17 @@ export function Home() {
         <div className="hero-copy">
           <h1 className="display-l">Learn AI. Use AI. Understand what's next.</h1>
           <p className="body-l muted measure">
-            Short learning paths for students, professors and researchers, honest tool guides, and a video library that refreshes every
-            morning, sorted by tool and by how much you already know.
+            AI courses and certifications employers recognize, practical lessons on using AI as a real assistant, honest tool guides, and a
+            video library that refreshes every morning.
           </p>
           <div className="hero-actions">
-            <Link to="/learn" className="btn filled state">
-              <Icon name="route" />
-              Start a learning path
-            </Link>
-            <Link to="/start" className="btn tonal state">
+            <Link to="/start" className="btn filled state">
               <Icon name="explore" />
               Find your level
+            </Link>
+            <Link to="/learn" className="btn tonal state">
+              <Icon name="workspace_premium" />
+              Courses and certifications
             </Link>
             <Link to="/watch" className="btn outlined state">
               <Icon name="smart_display" />
@@ -76,15 +81,55 @@ export function Home() {
         </div>
       </section>
 
+      <section className="section" aria-labelledby="cert-h">
+        <div className="section-head">
+          <div>
+            <h2 id="cert-h" className="headline-m">
+              Earn a credential that counts
+            </h2>
+            <p className="body-m muted measure">
+              {ROADMAP.length} AI courses and certifications, from free first courses to the proctored exams employers ask for. Learn free, then
+              add one exam that fits your field.
+            </p>
+          </div>
+          <Link to="/learn/careers" className="btn text state">
+            What employers ask for
+          </Link>
+        </div>
+        <ul className="home-levels">
+          {LEVELS.map((l) => {
+            const list = itemsAt(l.id);
+            const free = list.filter((r) => r.price !== "paid").length;
+            const exams = list.filter((r) => r.signal === "exam").length;
+            const named = list.filter((r) => r.jobs).length;
+            return (
+              <li key={l.id}>
+                <Link to={`/learn?level=${l.id}`} className="home-level card state">
+                  <Level level={LEVEL_DIFFICULTY[l.id]} />
+                  <span className="title-l">{l.name}</span>
+                  <span className="body-m muted">{l.who}.</span>
+                  <span className="home-level-stats body-s">
+                    <span>{list.length} picks</span>
+                    {free > 0 && <span>{free} free to learn</span>}
+                    {exams > 0 && <span>{exams} proctored exams</span>}
+                    {named > 0 && <span>{named} named in job postings</span>}
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
       <section className="section" aria-labelledby="paths-h">
         <div className="section-head">
           <div>
             <h2 id="paths-h" className="headline-m">
-              Pick a path
+              AI at work
             </h2>
-            <p className="body-m muted">Short, ordered modules. Your progress stays in this browser.</p>
+            <p className="body-m muted">Guided lessons on using AI as a real assistant, with a tutor beside you. Your progress stays in this browser.</p>
           </div>
-          <Link to="/learn" className="btn text state">
+          <Link to="/learn/lessons" className="btn text state">
             All lessons
           </Link>
         </div>

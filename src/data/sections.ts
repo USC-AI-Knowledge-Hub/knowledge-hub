@@ -31,9 +31,10 @@ export const SECTIONS: Section[] = [
     label: "Learn",
     icon: "school",
     pages: [
-      { to: "/learn", label: "Paths and lessons" },
-      { to: "/learn/courses", label: "Full courses" },
-      { to: "/start", label: "Where to start" },
+      { to: "/learn", label: "Courses and certifications" },
+      { to: "/start", label: "Find your level" },
+      { to: "/learn/careers", label: "Stay relevant" },
+      { to: "/learn/lessons", label: "AI at work" },
       { to: "/prompts", label: "Prompts that work" },
       { to: "/ai-use", label: "Using AI in coursework" },
     ],
@@ -58,6 +59,7 @@ export const SECTIONS: Section[] = [
       { to: "/watch", label: "Lessons" },
       { to: "/watch", tab: "trends", label: "AI trends" },
       { to: "/watch", tab: "talks", label: "Talks and podcasts" },
+      { to: "/watch/courses", label: "Full courses" },
       { to: "/about", label: "How videos are chosen" },
     ],
   },
@@ -77,7 +79,7 @@ export const SECTIONS: Section[] = [
     pages: [
       { to: "/green", label: "Use AI lightly" },
       { to: "/offline", label: "Use AI offline" },
-      { to: "/offline/assistant", label: "Offline assistant" },
+      { to: "/offline/assistant", label: "Private assistant" },
     ],
   },
 ];
@@ -88,6 +90,7 @@ export const SECTIONS: Section[] = [
  */
 export const MOVED: Record<string, string> = {
   "/team/test": "/team/picks",
+  "/learn/courses": "/watch/courses",
   "/green/team": "/team",
 };
 

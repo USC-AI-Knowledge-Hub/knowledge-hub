@@ -8,10 +8,10 @@ test.describe("guided courses", () => {
 
   test("a path is a course with units, lessons and a capstone", async ({ page }) => {
     await page.goto("/learn/path/student");
-    await expect(page.getByRole("heading", { name: "Student starter" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "AI as your assistant" })).toBeVisible();
     await expect(page.getByRole("heading", { name: /By the end/ })).toBeVisible();
     await expect(page.locator(".course-unit")).toHaveCount(3);
-    await expect(page.locator(".course-unit .step")).toHaveCount(8);
+    await expect(page.locator(".course-unit .step")).toHaveCount(10);
     await expect(page.locator("#capstone")).toContainText("Capstone project");
     await page.locator("#capstone input[type=checkbox]").first().check();
     await page.reload();

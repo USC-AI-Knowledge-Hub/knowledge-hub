@@ -180,7 +180,7 @@ function Next({ item }: { item: Extract<Item, { kind: "next" }> }) {
     return (
       <div className="t-card">
         <p className="body-m">You've marked every lesson in every path as done. Try a full course next.</p>
-        <button type="button" className="btn tonal sm state" onClick={() => go("/learn/courses")}>
+        <button type="button" className="btn tonal sm state" onClick={() => go("/watch/courses")}>
           Browse full courses
         </button>
       </div>

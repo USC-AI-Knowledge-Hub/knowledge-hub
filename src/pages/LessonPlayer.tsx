@@ -181,7 +181,7 @@ export function LessonPlayer() {
 }
 
 const guidedCourseTitle = (pathId: string) =>
-  ({ student: "Student starter", faculty: "Faculty", researcher: "Research", builder: "Builder" })[pathId] ?? "Course";
+  ({ student: "AI as your assistant", faculty: "Faculty", researcher: "Research", builder: "Builder" })[pathId] ?? "Course";
 
 function stepTitle(step: Step): string {
   switch (step.kind) {

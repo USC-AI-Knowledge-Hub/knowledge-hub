@@ -11,7 +11,7 @@ test.describe("navigation", () => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto("/learn");
     const tabs = page.getByRole("navigation", { name: "Learn pages" });
-    await expect(tabs.getByRole("link", { name: "Paths and lessons" })).toHaveAttribute("aria-current", "page");
+    await expect(tabs.getByRole("link", { name: "Courses and certifications" })).toHaveAttribute("aria-current", "page");
     await tabs.getByRole("link", { name: "Prompts that work" }).click();
     await expect(page).toHaveURL(/\/prompts$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Prompts that work");
