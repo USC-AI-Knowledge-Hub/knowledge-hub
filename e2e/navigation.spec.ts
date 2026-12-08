@@ -1,13 +1,13 @@
 import { expect, test } from "@playwright/test";
 
-// The site's structure (src/data/sections.ts): sections in the rail, tabs for the pages inside each, and the
+// The site's structure (src/data/sections.ts): sections in the header, tabs for the pages inside each, and the
 // footer as a site map.
 test.describe("navigation", () => {
   test.beforeEach(async ({ page }) => {
     await page.route("https://i.ytimg.com/**", (route) => route.abort());
   });
 
-  test("a section's pages are tabs, and the rail keeps the section lit", async ({ page }) => {
+  test("a section's pages are tabs, and the header keeps the section lit", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto("/learn");
     const tabs = page.getByRole("navigation", { name: "Learn pages" });
@@ -15,9 +15,12 @@ test.describe("navigation", () => {
     await tabs.getByRole("link", { name: "Prompts that work" }).click();
     await expect(page).toHaveURL(/\/prompts$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Prompts that work");
-    const rail = page.getByRole("navigation", { name: "Primary" }).first();
-    await expect(rail.getByRole("link", { name: "Learn" })).toHaveAttribute("aria-current", "page");
-    await expect(rail.getByRole("link", { name: "Home", exact: true })).not.toHaveAttribute("aria-current", "page");
+    const header = page.getByRole("navigation", { name: "Primary" }).first();
+    await expect(header.getByRole("link", { name: "Learn" })).toHaveAttribute("aria-current", "page");
+    await expect(header.getByRole("link", { name: "Tools" })).not.toHaveAttribute("aria-current", "page");
+    // The logo is the way home.
+    await page.getByRole("link", { name: "USC AI Knowledge Hub home" }).first().click();
+    await expect(page).toHaveURL(/\/$/);
   });
 
   test("pages that were hard to find are one tap from their section", async ({ page }) => {

@@ -7,19 +7,37 @@ import { Icon } from "./Icon";
 import { PlayerProvider } from "./Player";
 import { Tutor } from "./tutor/Tutor";
 
-function Brand({ size = 40 }: { size?: number }) {
+/** The wordmark: USC in the serif face, then the Hub's name. */
+function Wordmark({ tagline = true }: { tagline?: boolean }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
-      <path
-        fill="var(--md-sys-color-primary-container)"
-        d="M50 4c7 0 10 7 16 9s13-1 17 5 0 12 2 18 9 10 9 16-7 10-9 16 2 12-2 18-11 3-17 5-9 9-16 9-10-7-16-9-13 1-17-5 0-12-2-18-9-10-9-16 7-10 9-16-2-12 2-18 11-3 17-5 9-9 16-9z"
-      />
-      <path fill="#FFCC00" d="M30 62h40v8H30zM38 50h24v8H38zM46 38h8v8h-8z" />
-    </svg>
+    <Link to="/" className="wordmark" aria-label="USC AI Knowledge Hub home">
+      <span className="wm-usc" aria-hidden="true">
+        USC
+      </span>
+      <span className="wm-text" aria-hidden="true">
+        <span className="wm-name">AI Knowledge Hub</span>
+        {tagline && <span className="wm-tag">Learn. Experiment. Discover.</span>}
+      </span>
+    </Link>
   );
 }
 
-/** The main sections. A section stays lit on all its pages: "Where to start" lights Learn, "Use AI offline" Green AI. */
+/** The main sections as text links in the header (desktop). The logo is the way home. */
+function TopNav() {
+  const { pathname } = useLocation();
+  const here = sectionOf(pathname);
+  return (
+    <nav className="topnav" aria-label="Primary">
+      {SECTIONS.filter((n) => n.to !== "/").map((n) => (
+        <Link key={n.to} to={n.to} className="topnav-link" aria-current={here === n ? "page" : undefined}>
+          {n.label}
+        </Link>
+      ))}
+    </nav>
+  );
+}
+
+/** The main sections in the bottom bar (phones). A section stays lit on all its pages: "Find your level" lights Learn, "Use AI offline" Green AI. */
 function NavItems() {
   const { pathname } = useLocation();
   const here = sectionOf(pathname);
@@ -105,26 +123,26 @@ export function Layout() {
       <a href="#main" className="skip">
         Skip to content
       </a>
-      <nav className="rail" aria-label="Primary">
-        <Link to="/" className="brand" aria-label="USC AI Knowledge Hub home">
-          <Brand size={48} />
-        </Link>
-        <NavItems />
-      </nav>
+      <div className="utility">
+        <div className="utility-in">
+          <span>University of Southern California</span>
+          <span className="utility-note">A student-powered initiative · Built for the USC community</span>
+        </div>
+      </div>
 
       <header className="topbar">
-        <Link to="/" className="wordmark" aria-label="USC AI Knowledge Hub home">
-          <Brand size={36} />
-          <span className="title-m">AI Knowledge Hub</span>
-        </Link>
-        <SearchBox />
-        <span className="spacer" />
-        <Link to="/search" className="icon-btn state mobile-only" aria-label="Search">
-          <Icon name="search" />
-        </Link>
-        <button type="button" className="icon-btn state" onClick={toggle} aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}>
-          <Icon name={isDark ? "light_mode" : "dark_mode"} />
-        </button>
+        <div className="topbar-in">
+          <Wordmark />
+          <TopNav />
+          <span className="spacer" />
+          <SearchBox />
+          <Link to="/search" className="icon-btn state search-btn" aria-label="Search">
+            <Icon name="search" />
+          </Link>
+          <button type="button" className="icon-btn state" onClick={toggle} aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}>
+            <Icon name={isDark ? "light_mode" : "dark_mode"} />
+          </button>
+        </div>
       </header>
 
       <main id="main" className="main">
@@ -133,28 +151,34 @@ export function Layout() {
       </main>
 
       <footer className="footer">
-        <div>
-          <p className="title-s">USC AI Knowledge Hub</p>
-          <p className="body-s muted">Learn AI. Use AI. Understand what's next. Built and reviewed by USC AI Knowledge Hub Fellows.</p>
-        </div>
-        <div className="footer-groups">
-          {SECTIONS.filter((sec) => sec.pages.length).map((sec) => (
-            <nav key={sec.to} className="footer-links body-s" aria-label={sec.label}>
-              <p className="label-l">{sec.label}</p>
-              {sec.pages.map((pg) => (
-                <Link key={hrefOf(pg)} to={hrefOf(pg)}>
-                  {pg.label}
-                </Link>
-              ))}
+        <div className="footer-in">
+          <div className="footer-brand">
+            <Wordmark tagline={false} />
+            <p className="body-m muted">Curiosity, shared. A practical guide to AI for the USC community, built and reviewed by USC AI Knowledge Hub Fellows.</p>
+          </div>
+          <div className="footer-groups">
+            {SECTIONS.filter((sec) => sec.pages.length).map((sec) => (
+              <nav key={sec.to} className="footer-links body-s" aria-label={sec.label}>
+                <p className="label-l">{sec.label}</p>
+                {sec.pages.map((pg) => (
+                  <Link key={hrefOf(pg)} to={hrefOf(pg)}>
+                    {pg.label}
+                  </Link>
+                ))}
+              </nav>
+            ))}
+            <nav className="footer-links body-s" aria-label="More">
+              <p className="label-l">More</p>
+              <a href="/feed.xml">RSS feed</a>
+              <a href="https://sites.usc.edu/ai-knowledge-hub/" target="_blank" rel="noreferrer">
+                Main Hub site
+              </a>
             </nav>
-          ))}
-          <nav className="footer-links body-s" aria-label="More">
-            <p className="label-l">More</p>
-            <a href="/feed.xml">RSS feed</a>
-            <a href="https://sites.usc.edu/ai-knowledge-hub/" target="_blank" rel="noreferrer">
-              Main Hub site
-            </a>
-          </nav>
+          </div>
+        </div>
+        <div className="footer-base body-s muted">
+          <span>© {new Date().getFullYear()} USC AI Knowledge Hub</span>
+          <span>Use AI responsibly. Follow your course policies. Verify what matters.</span>
         </div>
       </footer>
 

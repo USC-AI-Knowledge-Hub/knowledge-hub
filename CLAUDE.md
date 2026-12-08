@@ -22,6 +22,7 @@ A daily GitHub Action refreshes the YouTube video library.
   `placement.ts` (Find your level), `careers.ts` (Stay relevant habits),
   `learn.ts` (modules and learning paths), `courses.ts` (full video courses mapped to modules),
   `talks.ts` (talks, debates, keynotes and podcasts), `guided/` (guided lessons and course paths),
+  `landing.ts` (the home page: why a credential matters, starting points, featured courses, starter tools),
   `topics.ts`, `types.ts`.
 - `src/pages/`, `src/components/`, `src/lib/`: the app.
 - Learn section: `/learn` is Courses and certifications (`src/pages/Roadmap.tsx`, cards in `src/components/RoadmapCard.tsx`;
@@ -29,7 +30,7 @@ A daily GitHub Action refreshes the YouTube video library.
   progress). `/start` is Find your level, `/learn/careers` Stay relevant, `/learn/lessons` the AI at work lessons and paths.
   A roadmap item's id is stored with board posts and plans, so never change one; update `ROADMAP_CHECKED` when prices are
   re-checked. Full video courses live at `/watch/courses`.
-- `src/data/sections.ts`: the site's structure. The rail, the tabs at the top of a section's pages and the footer are
+- `src/data/sections.ts`: the site's structure. The header links (bottom bar on phones), the tabs at the top of a section's pages and the footer are
   built from it. A new page goes in a section (`sections.test.ts` fails if a page belongs to none).
 - `src/styles/`: `tokens.css` (generated), `base.css` (system and components), `pages.css`.
   Pages load on demand (`src/main.tsx`), and a page's own stylesheet (`prompts.css`, `compare.css`…) loads with it,
@@ -80,7 +81,7 @@ A daily GitHub Action refreshes the YouTube video library.
 
 ## Skills
 
-- `m3-expressive`: design system rules. Load before any UI change.
+- `m3-expressive`: design system rules (Material 3 roles in an editorial style: serif headlines, warm paper). Load before any UI change.
 - `frontend-design` (Anthropic): general visual design guidance.
 - `video-curation`: the pipeline. Load before changing it or the tool catalog.
 
