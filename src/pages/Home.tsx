@@ -51,7 +51,7 @@ export function Home() {
             </Link>
             <Link to="/learn" className="btn tonal state">
               <Icon name="workspace_premium" />
-              Browse courses and certifications
+              Browse all courses
             </Link>
           </div>
           <ul className="home-stats" aria-label="The roadmap in numbers">
