@@ -27,9 +27,17 @@ const router = createBrowserRouter(
       element: <Layout />,
       children: [
         { index: true, element: <Home /> },
-        { path: "learn", lazy: page(() => import("./pages/Learn"), "Learn") },
+        { path: "learn", lazy: page(() => import("./pages/Roadmap"), "Roadmap") },
         {
-          path: "learn/courses",
+          path: "learn/lessons",
+          lazy: page(() => import("./pages/Lessons"), "Lessons"),
+        },
+        {
+          path: "learn/careers",
+          lazy: page(() => import("./pages/Careers"), "Careers"),
+        },
+        {
+          path: "watch/courses",
           lazy: page(() => import("./pages/Courses"), "Courses"),
         },
         {

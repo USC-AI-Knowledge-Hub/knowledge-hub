@@ -11,7 +11,9 @@ import { STYLE_CHECKED, USES } from "../data/aiUse";
 import discoveredFile from "../../public/data/discovered.json";
 import { PROMPTS, PROMPT_CATEGORIES } from "../data/prompts";
 import { newItems } from "./whatsNew";
-import { BUCKETS, coursesIn } from "../data/buckets";
+import { LEVELS, PLAN_STEPS, ROADMAP, itemsAt } from "../data/roadmap";
+import { SELF_RATING } from "../data/placement";
+import { HABITS as CAREER_HABITS } from "../data/careers";
 import { PAIRS, differences, pairSlug, parsePair, summary, textRows, toolsFor } from "../data/compare";
 import { courses } from "../data/courses";
 import { faqs } from "../data/faq";
@@ -381,13 +383,59 @@ const STATIC: Record<string, () => PageMeta> = {
   "/": () => ({ ...HOME, jsonLd: homeLd() }),
   "/learn": () => ({
     path: "/learn",
-    title: `Learn AI: lessons and paths for every level${suffix}`,
-    description:
-      "Learn AI at your own pace. Each lesson answers three questions: what is it, why does it matter to me, and how do I use it. Follow a path or pick any lesson.",
-    heading: "Learn AI at your own pace",
+    title: `AI courses and certifications, by level${suffix}`,
+    description: clip(
+      `${ROADMAP.length} AI courses and certifications worth your time, from free first courses to the proctored exams employers ask for. Filter by level and field, and build a plan.`,
+    ),
+    heading: "AI courses and certifications",
     type: "website",
     content: [
-      { kind: "p", text: "Each lesson answers three questions: what is it, why does it matter to me, and how do I use it. Follow a path, or pick any lesson on its own." },
+      { kind: "p", text: "The courses and credentials worth your time, from a free first course to the exams employers ask for. Pick your level, add your field, and build a plan you can finish." },
+      { kind: "ol", items: PLAN_STEPS.map((st) => `${st.title}: ${st.body}`) },
+      ...LEVELS.flatMap<Block>((l) => [
+        { kind: "h2", text: `${l.name}: ${l.who}` },
+        { kind: "ul", items: itemsAt(l.id).map((r) => `${r.title} (${r.provider}). ${r.signal === "exam" ? "Proctored exam" : "Certificate"}; ${r.cost}.`) },
+      ]),
+    ],
+    links: [
+      { to: "/start", label: "Find your level" },
+      { to: "/learn/careers", label: "Stay relevant with AI" },
+      { to: "/learn/lessons", label: "AI at work lessons" },
+      { to: "/team", label: "AI Team discussion boards" },
+    ],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Courses and certifications", path: "/learn" }])],
+  }),
+  "/learn/careers": () => ({
+    path: "/learn/careers",
+    title: `Stay relevant with AI: what employers ask for${suffix}`,
+    description: clip(
+      "The AI credentials and skills real job postings name, six habits that make AI a dependable assistant rather than a gimmick, and how to show proof alongside a credential.",
+    ),
+    heading: "Stay relevant with AI",
+    type: "website",
+    content: [
+      { kind: "p", text: "AI skills now show up in ordinary job postings, not only in tech roles. What sets people apart is using AI as a dependable assistant, checking its work, and being able to show it." },
+      { kind: "h2", text: "Named in real job postings" },
+      { kind: "ul", items: ROADMAP.filter((r) => r.jobs).map((r) => `${r.title}: ${r.jobs}`) },
+      { kind: "h2", text: "Make AI a real assistant, not a gimmick" },
+      { kind: "ul", items: CAREER_HABITS.map((h) => `${h.title}. ${h.body}`) },
+    ],
+    links: [
+      { to: "/learn", label: "Courses and certifications" },
+      { to: "/start", label: "Find your level" },
+      { to: "/learn/lessons", label: "AI at work lessons" },
+    ],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Courses and certifications", path: "/learn" }, { name: "Stay relevant", path: "/learn/careers" }])],
+  }),
+  "/learn/lessons": () => ({
+    path: "/learn/lessons",
+    title: `AI at work: lessons on using AI as an assistant${suffix}`,
+    description:
+      "Short, practical lessons on making AI a real assistant for study and work: what to hand it, how to brief it, and how to check what comes back.",
+    heading: "AI at work",
+    type: "website",
+    content: [
+      { kind: "p", text: "Short, practical lessons on making AI a real assistant: what to hand it, how to brief it, and how to check what comes back. Follow a path, or pick any lesson on its own." },
       { kind: "h2", text: "Learning paths" },
       { kind: "ul", items: paths.map((p) => `${p.title} (${p.audience}): ${p.summary}`) },
       { kind: "h2", text: "All lessons" },
@@ -396,12 +444,12 @@ const STATIC: Record<string, () => PageMeta> = {
     links: [
       ...paths.map((p) => ({ to: `/learn/path/${p.id}`, label: p.title })),
       ...modules.map((m) => ({ to: `/learn/${m.id}`, label: m.title })),
-      { to: "/learn/courses", label: "Full courses" },
+      { to: "/watch/courses", label: "Full courses" },
     ],
-    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Learn", path: "/learn" }])],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Courses and certifications", path: "/learn" }, { name: "AI at work", path: "/learn/lessons" }])],
   }),
-  "/learn/courses": () => ({
-    path: "/learn/courses",
+  "/watch/courses": () => ({
+    path: "/watch/courses",
     title: `Free full AI courses, checked daily${suffix}`,
     description: clip(`${courses.length} complete AI courses from the people who made them, free on YouTube, matched to our lessons. Every course is checked daily so dead links drop off.`),
     heading: "Full courses",
@@ -410,8 +458,8 @@ const STATIC: Record<string, () => PageMeta> = {
       { kind: "p", text: `${courses.length} complete courses, free on YouTube, from their original publishers. Each lesson in Learn points to the ones that go deeper on it.` },
       { kind: "ul", items: courses.map((c) => `${c.title} (${c.org})`) },
     ],
-    links: [{ to: "/learn", label: "Learn" }],
-    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Learn", path: "/learn" }, { name: "Full courses", path: "/learn/courses" }])],
+    links: [{ to: "/watch", label: "Video library" }, { to: "/learn", label: "Courses and certifications" }],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Watch", path: "/watch" }, { name: "Full courses", path: "/watch/courses" }])],
   }),
   "/tools": () => ({
     path: "/tools",
@@ -534,41 +582,37 @@ const STATIC: Record<string, () => PageMeta> = {
     links: [
       { to: "/learn/ethics-integrity", label: "Ethics and academic integrity" },
       { to: "/learn/limits", label: "What AI gets wrong" },
-      { to: "/start", label: "Where to start" },
+      { to: "/learn", label: "Courses and certifications" },
     ],
     jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Using AI in coursework", path: "/ai-use" }])],
   }),
   "/start": () => ({
     path: "/start",
-    title: `Where to start with AI: find your level${suffix}`,
-    description: "Answer four questions to find your AI starting point, then work through a short list of free courses from Google, OpenAI, Anthropic and more.",
-    heading: "Where to start with AI",
+    title: `Find your AI level, and the courses to start with${suffix}`,
+    description: "Answer five quick questions and pick your field to find your level on the AI course and certification roadmap, with the courses to start with.",
+    heading: "Find your AI level",
     type: "website",
     content: [
-      { kind: "p", text: "Three buckets take you from first steps to building with AI. Each has a short list of free courses and takes roughly 7 to 10 hours. A four-question self-rating tells you where to begin." },
-      ...BUCKETS.flatMap<Block>((b) => [
-        { kind: "h2", text: `Bucket ${b.id}: ${b.name}` },
-        { kind: "p", text: `${b.who}. ${b.focus}.` },
-        { kind: "ul", items: coursesIn(b.id).map((c) => `${c.title} (${c.provider})`) },
-      ]),
+      { kind: "p", text: "Five yes or no questions and your field place you on the course and certification roadmap: Beginner, Intermediate or Advanced. Not sure counts as no, so you start lower." },
+      { kind: "ul", items: SELF_RATING.map((q) => q.question) },
     ],
     links: [
-      { to: "/learn", label: "Learn" },
+      { to: "/learn", label: "Courses and certifications" },
+      { to: "/learn/careers", label: "Stay relevant with AI" },
       { to: "/team", label: "AI Team discussion boards" },
-      { to: "/tools", label: "AI tool guides" },
     ],
-    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Where to start", path: "/start" }])],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Courses and certifications", path: "/learn" }, { name: "Find your level", path: "/start" }])],
   }),
   "/team": () => ({
     path: "/team",
     title: `AI Team: discussion boards for every course${suffix}`,
-    description: "A discussion board for each course in the three proficiency buckets, plus one for AI tools. Ask questions and share what you learn, no account needed.",
+    description: "A discussion board for every course and certification on the roadmap, plus one for AI tools. Ask questions and share what you learn, no account needed.",
     heading: "AI Team",
     type: "website",
     content: [
-      { kind: "p", text: "A board for each course in Foundations, Applied AI and Technical, and one general board for AI tools. Students add a name to post, reply and react, with no account. Posts are public." },
+      { kind: "p", text: "A board for every course and certification on the roadmap, grouped by Beginner, Intermediate and Advanced, and one general board for AI tools. Students add a name to post, reply and react, with no account. Posts are public." },
     ],
-    links: [{ to: "/learn", label: "Learn" }],
+    links: [{ to: "/learn", label: "Courses and certifications" }],
     jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "AI Team", path: "/team" }])],
   }),
   "/team/picks": () => ({
@@ -606,17 +650,17 @@ const STATIC: Record<string, () => PageMeta> = {
       },
     ],
     links: [
-      { to: "/offline/assistant", label: "Offline assistant" },
+      { to: "/offline/assistant", label: "Private assistant" },
       { to: "/learn", label: "Learn" },
     ],
     jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Use offline", path: "/offline" }])],
   }),
   "/offline/assistant": () => ({
     path: "/offline/assistant",
-    title: `Offline AI assistant that runs on your device${suffix}`,
+    title: `Private AI assistant that runs on your device${suffix}`,
     description:
-      "A private, general-purpose AI assistant that runs in your browser. Download a model once, then chat with no internet. Choose from compact to large models.",
-    heading: "Offline assistant",
+      "A private AI assistant for everyday work that runs in your browser: draft emails, summarize, plan your week, practice interviews. Works offline.",
+    heading: "Private assistant",
     type: "website",
     content: [
       {
@@ -629,7 +673,7 @@ const STATIC: Record<string, () => PageMeta> = {
       breadcrumbs([
         { name: "Home", path: "/" },
         { name: "Use offline", path: "/offline" },
-        { name: "Offline assistant", path: "/offline/assistant" },
+        { name: "Private assistant", path: "/offline/assistant" },
       ]),
     ],
   }),

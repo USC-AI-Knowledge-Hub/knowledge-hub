@@ -299,8 +299,11 @@ class MockEngine implements Engine {
     // The assistant has no notes: the mock answers with a fixed shape that includes the question and how much it remembers.
     const asked = [...messages].reverse().find((m) => m.role === "user")?.content ?? "";
     const remembered = messages.filter((m) => m.role === "user").length - 1;
+    // Which extra context reached the system prompt (the assistant's standing brief, a task), so tests can see it.
+    const system = messages.find((m) => m.role === "system")?.content ?? "";
+    const context = [system.includes("About the user") && "standing brief", /\n\nTask: /.test(system) && "task"].filter(Boolean).join(", ") || "none";
     const answer = profile === "chat"
-      ? `Mock reply to: ${asked}\n\n- **Remembered earlier questions:** ${remembered}\n- This is a stand-in for the on-device model.`
+      ? `Mock reply to: ${asked}\n\n- **Remembered earlier questions:** ${remembered}\n- **Context:** ${context}\n- This is a stand-in for the on-device model.`
       : body
       ? `Here's the short version. ${body}\n\n- **In one line:** ${(sentences[0] ?? "").trim()}\n- Ask a follow-up if any part is unclear.`
       : "My notes don't cover that. Try the **Learn** page, or ask me about tokens, attention or how to prompt well.";

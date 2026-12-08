@@ -13,18 +13,19 @@ const post = async (page: Page, name: string, body: string) => {
 };
 
 test.describe("AI Team boards", () => {
-  test("is in the side navigation and lists a board per course by bucket, plus tools", async ({ page }) => {
+  test("is in the side navigation and lists a board per roadmap course by level, plus tools", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 860 });
     await page.goto("/");
     await page.getByRole("navigation", { name: "Primary" }).first().getByRole("link", { name: "AI Team" }).click();
     await expect(page).toHaveURL(/\/team$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("AI Team");
-    for (const h of ["Tools", "Bucket 1: Foundations", "Bucket 2: Applied AI", "Bucket 3: Technical"]) await expect(page.getByRole("heading", { name: h })).toBeVisible();
-    await expect(page.locator(".team-tile")).toHaveCount(16);
+    for (const h of ["Tools", "Beginner", "Intermediate", "Advanced", "Earlier program courses"]) await expect(page.getByRole("heading", { name: h, exact: true })).toBeVisible();
+    await expect(page.locator(".team-tile")).toHaveCount(46);
     await page.getByRole("link", { name: /Claude 101/ }).click();
     await expect(page).toHaveURL(/board=claude-101/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Claude 101");
-    await expect(page.getByText("Anthropic · Bucket 1: Foundations")).toBeVisible();
+    await expect(page.getByText("Anthropic Academy · Beginner")).toBeVisible();
+    await expect(page.getByRole("link", { name: "See it on the roadmap" })).toHaveAttribute("href", "/learn#course-claude-101");
     await expect(page.getByRole("link", { name: "Open the course" })).toHaveAttribute("href", "https://academy.claude.com/courses/claude-101");
     await expect(page.getByRole("button", { name: "What I learned" })).toBeVisible();
   });
@@ -96,7 +97,7 @@ test.describe("AI Team boards", () => {
 
     await page.getByRole("button", { name: /Switch board/ }).click();
     const dialog = page.getByRole("dialog", { name: "Pick a board" });
-    await expect(dialog.getByRole("link")).toHaveCount(16);
+    await expect(dialog.getByRole("link")).toHaveCount(46);
     await dialog.getByRole("link", { name: /Vibe Coding 101 with Replit/ }).click();
     await expect(page).toHaveURL(/board=dlai-vibe-coding-replit/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Vibe Coding 101 with Replit");

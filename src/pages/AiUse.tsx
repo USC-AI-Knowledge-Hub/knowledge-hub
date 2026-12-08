@@ -308,7 +308,7 @@ export function AiUse() {
             <Link to="/learn/limits">What AI gets wrong</Link>, so you know what to check
           </li>
           <li>
-            <Link to="/start">Where to start</Link>, with free courses by level
+            <Link to="/learn">Courses and certifications</Link>, by level
           </li>
         </ul>
       </section>

@@ -107,8 +107,29 @@ export interface SiteHit {
 /** Top-level pages, with the words people use for them. */
 export const PAGES: { id: string; title: string; route: string; blurb: string; words: string[] }[] = [
   { id: "home", title: "Home", route: "/", blurb: "Start here.", words: ["home", "start", "main page"] },
-  { id: "learn", title: "Learn", route: "/learn", blurb: "Lessons and learning paths.", words: ["learn", "lessons", "modules", "paths", "learning"] },
-  { id: "courses", title: "Full courses", route: "/learn/courses", blurb: "Complete free courses on YouTube.", words: ["courses", "course", "playlists", "lectures", "university"] },
+  {
+    id: "learn",
+    title: "Courses and certifications",
+    route: "/learn",
+    blurb: "AI courses and credentials by level, from free courses to the exams employers ask for.",
+    words: ["learn", "courses", "course", "certification", "certifications", "certificate", "certificates", "credential", "credentials", "exam", "exams", "roadmap", "aws", "google cloud", "microsoft"],
+  },
+  { id: "lessons", title: "AI at work", route: "/learn/lessons", blurb: "Lessons and learning paths on using AI as a real assistant.", words: ["lessons", "modules", "paths", "learning", "ai at work", "assistant"] },
+  {
+    id: "careers",
+    title: "Stay relevant with AI",
+    route: "/learn/careers",
+    blurb: "What employers ask for, and how to show you use AI well.",
+    words: ["career", "careers", "job", "jobs", "employer", "employers", "resume", "cv", "interview", "relevant", "stay relevant", "skills", "hiring"],
+  },
+  {
+    id: "assistant",
+    title: "Private assistant",
+    route: "/offline/assistant",
+    blurb: "An AI assistant for everyday work that runs on your device.",
+    words: ["assistant", "private", "local", "local ai", "on device", "offline assistant", "draft email", "summarize"],
+  },
+  { id: "courses", title: "Full courses", route: "/watch/courses", blurb: "Complete free courses on YouTube.", words: ["video courses", "playlists", "lectures", "university", "youtube courses"] },
   { id: "tools", title: "Tools", route: "/tools", blurb: "The AI tool map and reviews.", words: ["tools", "tool map", "map", "reviews", "compare tools", "which ai"] },
   { id: "watch", title: "Watch", route: "/watch", blurb: "Videos refreshed every morning.", words: ["watch", "videos", "video library", "new videos", "youtube"] },
   {
@@ -141,10 +162,10 @@ export const PAGES: { id: string; title: string; route: string; blurb: string; w
   },
   {
     id: "start",
-    title: "Where to start",
+    title: "Find your level",
     route: "/start",
-    blurb: "Find your level and a short list of free courses.",
-    words: ["start", "where to start", "beginner", "level", "bucket", "buckets", "placement", "proficiency", "self rating", "free courses", "new to ai"],
+    blurb: "Five questions place you on the course and certification roadmap.",
+    words: ["start", "where to start", "beginner", "level", "find my level", "placement", "proficiency", "self rating", "quiz", "new to ai"],
   },
   {
     id: "ai-use",
@@ -185,7 +206,7 @@ export function searchSite(q: string, limit = 8): SiteHit[] {
   }
   for (const c of courses) {
     const s = fieldScore(c.title, terms, 8) + fieldScore(`${c.org} ${c.channel}`, terms, 6) + fieldScore(c.summary, terms, 2);
-    if (s) out.push({ kind: "course", id: c.id, title: c.title, route: `/learn/courses?course=${c.id}`, blurb: `${c.org}. ${c.summary}`, score: s });
+    if (s) out.push({ kind: "course", id: c.id, title: c.title, route: `/watch/courses?course=${c.id}`, blurb: `${c.org}. ${c.summary}`, score: s });
   }
   for (const p of paths) {
     const s = fieldScore(`${p.title} ${p.audience}`, terms, 8) + fieldScore(p.summary, terms, 2);

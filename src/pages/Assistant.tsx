@@ -3,6 +3,7 @@ import { Icon } from "../components/Icon";
 import { Markdown } from "../components/tutor/Markdown";
 import { WavyProgress } from "../components/WavyProgress";
 import { loadChat, saveChat, type Message } from "../lib/assistant";
+import { ASSISTANT_TASKS, BRIEF_MAX, MATERIAL_MAX, loadBrief, ready, saveBrief, type AssistantTask } from "../lib/assistantTasks";
 import { useOffline } from "../lib/offline";
 import { buildChatMessages } from "../lib/tutor/prompt";
 import { assistantModelsFor, mbLabel, sizeTier, type Device, type SizeTier } from "../lib/tutor/registry";
@@ -18,7 +19,111 @@ const TIERS: { tier: SizeTier; title: string; blurb: string }[] = [
   { tier: "large", title: "Large", blurb: "The closest to a full assistant that runs in a browser. Big download, and it needs a recent graphics chip with plenty of memory." },
 ];
 
-const STARTERS = ["Explain a tricky idea in plain words", "Help me draft a polite email", "Check my code for bugs", "Give me a study plan for next week"];
+/** A task's short form. Its answers become a clear brief for the model. */
+function TaskForm({ task, onRun, onCancel, disabled }: { task: AssistantTask; onRun: (text: string) => void; onCancel: () => void; disabled: boolean }) {
+  const [values, setValues] = useState<Record<string, string>>(() => Object.fromEntries(task.fields.filter((f) => f.options).map((f) => [f.id, f.options![0]])));
+  const set = (id: string, v: string) => setValues((x) => ({ ...x, [id]: v }));
+  return (
+    <form
+      className="as-task card outlined"
+      aria-label={task.label}
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (ready(task, values)) onRun(task.build(values));
+      }}
+    >
+      <div className="as-task-head">
+        <h2 className="title-m">
+          <Icon name={task.icon} size={22} />
+          {task.label}
+        </h2>
+        <button type="button" className="icon-btn state" aria-label="Close this task" onClick={onCancel}>
+          <Icon name="close" />
+        </button>
+      </div>
+      {task.fields.map((f) => {
+        const id = `as-f-${task.id}-${f.id}`;
+        const v = values[f.id] ?? "";
+        return (
+          <div key={f.id} className="as-field">
+            <label htmlFor={id} className="label-l">
+              {f.label}
+              {f.required || f.kind === "select" ? "" : " (optional)"}
+            </label>
+            {f.kind === "area" ? (
+              <>
+                <textarea id={id} rows={5} maxLength={MATERIAL_MAX} placeholder={f.placeholder} value={v} onChange={(e) => set(f.id, e.target.value)} />
+                <span className="body-s muted as-count">
+                  {v.length} / {MATERIAL_MAX} characters
+                </span>
+              </>
+            ) : f.kind === "select" ? (
+              <select id={id} value={v} onChange={(e) => set(f.id, e.target.value)}>
+                {f.options!.map((o) => (
+                  <option key={o}>{o}</option>
+                ))}
+              </select>
+            ) : (
+              <input id={id} type="text" maxLength={200} placeholder={f.placeholder} value={v} onChange={(e) => set(f.id, e.target.value)} />
+            )}
+          </div>
+        );
+      })}
+      <div className="as-actions">
+        <button type="submit" className="btn filled state" disabled={disabled || !ready(task, values)}>
+          <Icon name="play_arrow" />
+          Start
+        </button>
+        <button type="button" className="btn text state" onClick={onCancel}>
+          Cancel
+        </button>
+      </div>
+      <p className="body-s muted">It starts a new chat for this task. Follow up in the box below, for example “make it shorter”.</p>
+    </form>
+  );
+}
+
+/** The standing brief: a few lines about you, added to every chat, so answers fit your work. */
+function Brief({ brief, onSave }: { brief: string; onSave: (t: string) => void }) {
+  const [draft, setDraft] = useState(brief);
+  const [open, setOpen] = useState(false);
+  return (
+    <details className="as-brief" open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
+      <summary className="btn text sm state">
+        <Icon name="badge" />
+        Your standing brief{brief ? " (on)" : ""}
+      </summary>
+      <div className="as-brief-body">
+        <label htmlFor="as-brief" className="body-m">
+          A few lines about you that every chat starts from: your role, who you write for, and how you like answers. It stays in this browser.
+        </label>
+        <textarea
+          id="as-brief"
+          rows={3}
+          maxLength={BRIEF_MAX}
+          value={draft}
+          placeholder="I'm a second-year public health student and part-time clinic receptionist. Keep answers short and plain, and ask before assuming."
+          onChange={(e) => setDraft(e.target.value)}
+        />
+        <div className="as-actions">
+          <button
+            type="button"
+            className="btn tonal sm state"
+            onClick={() => {
+              onSave(draft);
+              setOpen(false);
+            }}
+          >
+            Save brief
+          </button>
+          <span className="body-s muted">
+            {draft.length} / {BRIEF_MAX}
+          </span>
+        </div>
+      </div>
+    </details>
+  );
+}
 
 const gb = (mb: number) => `${(mb / 1000).toFixed(1)} GB`;
 const mbOf = (bytes: number) => Math.round(bytes / 1e6);
@@ -196,6 +301,11 @@ function Chat({ engine }: { engine: TutorEngine }) {
   const [messages, setMessages] = useState<Message[]>(() => loadChat());
   const [draft, setDraft] = useState("");
   const [failed, setFailed] = useState<string | null>(null);
+  const [task, setTask] = useState<AssistantTask | null>(null);
+  const [picking, setPicking] = useState(false);
+  // The running task's instruction, kept for follow-ups in the same chat.
+  const [taskSystem, setTaskSystem] = useState("");
+  const [brief, setBrief] = useState(loadBrief);
   const end = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
   const { busy } = engine;
@@ -215,16 +325,19 @@ function Chat({ engine }: { engine: TutorEngine }) {
 
   if (phase.name !== "ready") return null;
 
-  const send = async (text: string) => {
+  const send = async (text: string, fresh?: { system: string }) => {
     const question = text.trim();
     if (!question || busy) return;
     setFailed(null);
     setDraft("");
-    const history = messages;
+    // A task starts its own chat, so earlier talk doesn't pull it off course.
+    const history = fresh ? [] : messages;
+    const system = fresh ? fresh.system : taskSystem;
+    if (fresh) setTaskSystem(fresh.system);
     setMessages([...history, { role: "user", content: question }, { role: "assistant", content: "" }]);
     try {
       const result = await engine.generate(
-        buildChatMessages(history, question),
+        buildChatMessages(history, question, new Date(), { brief, task: system }),
         (t) => setMessages((m) => [...m.slice(0, -1), { role: "assistant", content: t }]),
         undefined,
         "chat",
@@ -265,11 +378,25 @@ function Chat({ engine }: { engine: TutorEngine }) {
             onClick={() => {
               setMessages([]);
               setFailed(null);
+              setTaskSystem("");
+              setTask(null);
               input.current?.focus();
             }}
           >
             <Icon name="add_comment" />
             New chat
+          </button>
+          <button
+            type="button"
+            className="btn text sm state"
+            disabled={busy}
+            onClick={() => {
+              setTask(null);
+              setPicking(true);
+            }}
+          >
+            <Icon name="task_alt" />
+            Tasks
           </button>
           <button type="button" className="btn text sm state" disabled={busy} onClick={() => void engine.remove()} title="Removes the downloaded model so you can pick another">
             <Icon name="swap_horiz" />
@@ -278,19 +405,51 @@ function Chat({ engine }: { engine: TutorEngine }) {
         </div>
       </div>
 
+      <Brief
+        brief={brief}
+        onSave={(t) => {
+          saveBrief(t);
+          setBrief(loadBrief());
+        }}
+      />
+
       <div className="as-thread" role="log" aria-live="polite" aria-label="Messages">
-        {messages.length === 0 && (
+        {(messages.length === 0 || picking) && !task && (
           <div className="as-empty">
-            <p className="title-m">Ask anything</p>
+            <p className="title-m">{picking && messages.length ? "Start a task" : "Pick a task, or ask anything below"}</p>
             <p className="body-m muted measure">It runs on your device, so it works offline and nothing you type is sent anywhere.</p>
-            <div className="as-starters">
-              {STARTERS.map((s) => (
-                <button key={s} type="button" className="btn tonal sm state" onClick={() => void send(s)}>
-                  {s}
-                </button>
+            <ul className="as-tasks" aria-label="Everyday tasks">
+              {ASSISTANT_TASKS.map((t) => (
+                <li key={t.id}>
+                  <button
+                    type="button"
+                    className="as-task-pick state"
+                    onClick={() => {
+                      setTask(t);
+                      setPicking(false);
+                    }}
+                  >
+                    <Icon name={t.icon} size={24} />
+                    <span className="title-s">{t.label}</span>
+                    <span className="body-s muted">{t.blurb}</span>
+                  </button>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
+        )}
+        {task && (
+          <TaskForm
+            key={task.id}
+            task={task}
+            disabled={busy}
+            onCancel={() => setTask(null)}
+            onRun={(text) => {
+              const t = task;
+              setTask(null);
+              void send(text, { system: t.system });
+            }}
+          />
         )}
         {messages.map((m, i) => {
           const streaming = busy && i === messages.length - 1 && m.role === "assistant";
@@ -314,7 +473,7 @@ function Chat({ engine }: { engine: TutorEngine }) {
         <div ref={end} />
       </div>
 
-      <form className="as-composer" onSubmit={onSubmit}>
+      <form className="as-composer" onSubmit={onSubmit} hidden={!!task}>
         <label htmlFor="as-input" className="visually-hidden">
           Message the assistant
         </label>
@@ -359,10 +518,10 @@ export function Assistant() {
   return (
     <>
       <header className="page-head">
-        <h1 className="display-s">Offline assistant</h1>
+        <h1 className="display-s">Private assistant</h1>
         <p className="body-l muted measure">
-          A general-purpose AI assistant that runs on your own device. After a one-time download it works with no internet, and what you type never leaves your
-          browser. It isn't tied to the lessons, so use it for writing, studying, coding or any question.
+          An AI assistant for everyday work that runs on your own device. After a one-time download it works with no internet, and what you type never leaves
+          your browser. Pick a task, like drafting an email or turning notes into actions, or ask anything. Save a standing brief so every answer fits your work.
         </p>
         <p className={`as-net label-l ${off.online ? "online" : "offline"}`} role="status">
           <Icon name={off.online ? "wifi" : "wifi_off"} size={20} />

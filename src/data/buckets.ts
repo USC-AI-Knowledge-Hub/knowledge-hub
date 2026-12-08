@@ -1,41 +1,19 @@
 /**
- * The program's three proficiency buckets and the free courses in each, from the program's overview.
- * One source for the Start page (find your bucket, tick off courses) and the AI Team boards (a board
- * per course). A course's id is stored with board posts and progress, so don't rename one once it's in use.
+ * The program's first course list (three "proficiency buckets"), kept for its ids. The course and certification
+ * roadmap (roadmap.ts) replaced it: 13 of these 15 courses are on the roadmap under the same id, so their board
+ * posts and visitors' ticks carry over, and the other two keep their boards (team.ts) so their posts stay reachable.
+ * A course's id is stored with board posts and progress, so don't rename one.
  */
-
-export interface Bucket {
-  id: 1 | 2 | 3;
-  name: string;
-  who: string;
-  focus: string;
-  /** Rough time for the core courses, from the overview. */
-  hours: string;
-}
-
-export const BUCKETS: readonly Bucket[] = [
-  { id: 1, name: "Foundations", who: "New to AI, or has only used ChatGPT casually", focus: "What generative AI is, and how to use the main tools", hours: "7 to 10 hours" },
-  { id: 2, name: "Applied AI", who: "Uses AI regularly but not systematically", focus: "Prompting, workflows, agents and responsible use", hours: "7 to 10 hours" },
-  {
-    id: 3,
-    name: "Technical",
-    who: "An advanced AI user who wants to build with AI; some courses assume basic Python or command-line familiarity",
-    focus: "Vibe coding, coding agents and agent skills",
-    hours: "7 to 10 hours",
-  },
-];
-
-export const bucketById = new Map(BUCKETS.map((b) => [b.id, b]));
 
 export interface BucketCourse {
   id: string;
   title: string;
   provider: string;
   url: string;
-  bucket: Bucket["id"];
+  bucket: 1 | 2 | 3;
 }
 
-const c = (bucket: Bucket["id"], id: string, title: string, provider: string, url: string): BucketCourse => ({ id, title, provider, url, bucket });
+const c = (bucket: BucketCourse["bucket"], id: string, title: string, provider: string, url: string): BucketCourse => ({ id, title, provider, url, bucket });
 
 export const BUCKET_COURSES: readonly BucketCourse[] = [
   c(1, "google-intro-genai", "Introduction to Generative AI", "Google", "https://www.skills.google/course_templates/536"),
@@ -54,34 +32,3 @@ export const BUCKET_COURSES: readonly BucketCourse[] = [
   c(3, "dlai-agent-skills", "Agent Skills with Anthropic", "Anthropic and DeepLearning.AI", "https://www.deeplearning.ai/courses/agent-skills-with-anthropic"),
   c(3, "dlai-vibe-coding-replit", "Vibe Coding 101 with Replit", "Replit and DeepLearning.AI", "https://www.deeplearning.ai/courses/vibe-coding-101-with-replit"),
 ];
-
-export const coursesIn = (bucket: Bucket["id"]) => BUCKET_COURSES.filter((x) => x.bucket === bucket);
-
-/** The four self-rating questions. A "yes" to each shows what the second column says. */
-export const SELF_RATING = [
-  { id: "weekly", question: "Do you use an AI tool like ChatGPT, Gemini or Claude at least weekly for school or work?", shows: "Regular use (Bucket 2 or higher)" },
-  { id: "prompting", question: "When you prompt, do you give context, examples and a desired format, and then refine the answer?", shows: "Deliberate prompting (Bucket 2 or higher)" },
-  { id: "critical", question: "Do you check AI answers for errors or made-up facts, and know when not to trust them?", shows: "Critical, responsible use (Bucket 2 or higher)" },
-  { id: "advanced", question: "Have you used AI for multi-step work, such as research workflows, data analysis, custom assistants or automations?", shows: "Advanced use (Bucket 3)" },
-] as const;
-
-export type RatingId = (typeof SELF_RATING)[number]["id"];
-/** "unsure" counts as "no": if you're between two buckets, start with the lower one. */
-export type Answer = "yes" | "unsure" | "no";
-export type Answers = Partial<Record<RatingId, Answer>>;
-
-export interface Placement {
-  bucket: Bucket["id"];
-  /** Why, in a sentence. */
-  reason: string;
-}
-
-/** Where to start, or null until all four questions are answered. */
-export function placeFor(a: Answers): Placement | null {
-  if (SELF_RATING.some((q) => !a[q.id])) return null;
-  const yes = (id: RatingId) => a[id] === "yes";
-  if (!yes("weekly")) return { bucket: 1, reason: "You don't use an AI tool every week yet, so start with the foundations." };
-  if (yes("advanced") && (yes("prompting") || yes("critical")))
-    return { bucket: 3, reason: "You use AI for multi-step work and prompt or check answers carefully, so you're ready to build with it." };
-  return { bucket: 2, reason: "You use AI regularly, so the next step is using it systematically, with better prompts, workflows and judgment." };
-}

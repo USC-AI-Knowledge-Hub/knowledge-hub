@@ -1,5 +1,5 @@
 /**
- * AI Team: the discussion boards. There is one board for each course in the three proficiency buckets,
+ * AI Team: the discussion boards. There is one board for each course and certification on the roadmap,
  * and one general board for AI tools. Posts live on the site's own database (supabase/schema.sql, set up
  * as described in supabase/README.md); until a database is connected the boards work on each visitor's own
  * device, so nothing is shared. A board's id is stored with every post, so don't change one once it's in use.
@@ -32,10 +32,20 @@ export const TOOL_TOPICS: readonly Topic[] = [
 
 export const topicById = new Map<string, Topic>([...COURSE_TOPICS, ...TOOL_TOPICS].map((t) => [t.id, t]));
 
-import { BUCKETS, BUCKET_COURSES, type Bucket } from "./buckets";
+import { BUCKET_COURSES } from "./buckets";
+import { LEVELS, ROADMAP, type RoadmapLevel } from "./roadmap";
 
-export { BUCKETS };
-export type { Bucket };
+/** How the course boards are grouped on the AI Team page: by roadmap level, then the earlier courses. */
+export interface BoardGroup {
+  id: string;
+  title: string;
+  note: string;
+}
+
+export const BOARD_GROUPS: readonly BoardGroup[] = [
+  ...LEVELS.map((l) => ({ id: `level-${l.id}`, title: l.name, note: l.who })),
+  { id: "earlier", title: "Earlier program courses", note: "Courses from the program's first list that aren't on the roadmap. Their boards stay open" },
+];
 
 export interface BoardDef {
   id: string;
@@ -43,7 +53,10 @@ export interface BoardDef {
   title: string;
   /** Who runs the course. */
   provider?: string;
-  bucket?: Bucket["id"];
+  /** The course's roadmap level, if it's on the roadmap. */
+  level?: RoadmapLevel;
+  /** Which group of boards it's listed in (BOARD_GROUPS). */
+  group?: string;
   /** The course's own page. Course pages can change, so students are told to check them. */
   url?: string;
   topics: readonly Topic[];
@@ -51,16 +64,33 @@ export interface BoardDef {
 
 export const TOOLS_BOARD: BoardDef = { id: "tools", kind: "tools", title: "AI tools", topics: TOOL_TOPICS };
 
-/** One board per course in the three buckets (the course list is in buckets.ts). */
-export const COURSE_BOARDS: readonly BoardDef[] = BUCKET_COURSES.map((c) => ({
-  id: c.id,
-  kind: "course" as const,
-  title: c.title,
-  provider: c.provider,
-  bucket: c.bucket,
-  url: c.url,
-  topics: COURSE_TOPICS,
-}));
+/**
+ * One board per course or certification on the roadmap (roadmap.ts), plus the earlier bucket courses that aren't
+ * on it, so their posts stay reachable. Board ids are the course ids, which the roadmap shares with the bucket list.
+ */
+export const COURSE_BOARDS: readonly BoardDef[] = [
+  ...ROADMAP.map((r) => ({
+    id: r.id,
+    kind: "course" as const,
+    title: r.title,
+    provider: r.provider,
+    level: r.level,
+    group: `level-${r.level}`,
+    url: r.url,
+    topics: COURSE_TOPICS,
+  })),
+  ...BUCKET_COURSES.filter((c) => !ROADMAP.some((r) => r.id === c.id)).map((c) => ({
+    id: c.id,
+    kind: "course" as const,
+    title: c.title,
+    provider: c.provider,
+    group: "earlier",
+    url: c.url,
+    topics: COURSE_TOPICS,
+  })),
+];
+
+export const boardsIn = (group: string) => COURSE_BOARDS.filter((b) => b.group === group);
 
 export const BOARDS: readonly BoardDef[] = [TOOLS_BOARD, ...COURSE_BOARDS];
 export const boardById = new Map(BOARDS.map((b) => [b.id, b]));

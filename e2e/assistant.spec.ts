@@ -26,6 +26,33 @@ async function ask(page: Page, text: string) {
 }
 
 test.describe("offline assistant", () => {
+  test("runs an everyday task from a short form, with the standing brief, and follows up on it", async ({ page }) => {
+    await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
+    await page.goto("/offline/assistant/");
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+
+    // Save a standing brief.
+    await page.getByText(/Your standing brief/).click();
+    await page.getByLabel(/A few lines about you/).fill("I'm a nursing student. Keep it short.");
+    await page.getByRole("button", { name: "Save brief" }).click();
+    await expect(page.getByText("Your standing brief (on)")).toBeVisible();
+
+    // Pick a task: the form waits for the required field.
+    await page.getByRole("list", { name: "Everyday tasks" }).getByRole("button", { name: /Summarize something/ }).click();
+    const form = page.getByRole("form", { name: "Summarize something" });
+    await expect(form.getByRole("button", { name: "Start" })).toBeDisabled();
+    await form.getByLabel("Paste the text").fill("The clinic moves to Building B on May 3. Bring your badge.");
+    await form.getByRole("button", { name: "Start" }).click();
+    await expect(page.getByText(/Mock reply to: Summarize this as 5 bullet points/)).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText("Context: standing brief, task")).toBeVisible();
+
+    // A follow-up stays on the task, in the same chat.
+    await expect(page.getByRole("button", { name: "Send", exact: true })).toBeVisible({ timeout: 15_000 });
+    await ask(page, "Make it shorter");
+    await expect(page.getByText("Remembered earlier questions: 1")).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText("Context: standing brief, task")).toHaveCount(2);
+  });
+
   test("suggests a model that fits the memory the device reports, and warns about one that doesn't", async ({ page }) => {
     await setup(page);
     await page.addInitScript(() => Object.defineProperty(navigator, "deviceMemory", { value: 4, configurable: true }));
@@ -44,7 +71,7 @@ test.describe("offline assistant", () => {
   test("offers models from compact to large, downloads one, then chats and remembers", async ({ page }) => {
     await setup(page);
     await page.goto("/offline/assistant/");
-    await expect(page.getByRole("heading", { level: 1, name: "Offline assistant" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Private assistant" })).toBeVisible();
 
     // All three sizes are offered, with the memory each needs.
     for (const tier of ["Compact", "Standard", "Large"]) await expect(page.getByRole("group", { name: tier })).toBeVisible();
@@ -67,10 +94,10 @@ test.describe("offline assistant", () => {
     await expect(page.getByText("Mock reply to: What is photosynthesis?")).toBeVisible({ timeout: 15_000 });
     await expect(page.getByText("Remembered earlier questions: 0")).toBeVisible();
     // While an answer is streaming the button says Stop; ask the next question once it's done.
-    await expect(page.getByRole("button", { name: "Send" })).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByRole("button", { name: "Send", exact: true })).toBeVisible({ timeout: 15_000 });
     await ask(page, "And chlorophyll?");
     await expect(page.getByText("Remembered earlier questions: 1")).toBeVisible({ timeout: 15_000 });
-    await expect(page.getByRole("button", { name: "Send" })).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByRole("button", { name: "Send", exact: true })).toBeVisible({ timeout: 15_000 });
 
     // The conversation and the model are still there on return.
     await page.reload();
@@ -80,13 +107,13 @@ test.describe("offline assistant", () => {
 
     await page.getByRole("button", { name: "New chat" }).click();
     await expect(page.getByText("Mock reply to: What is photosynthesis?")).toHaveCount(0);
-    await expect(page.getByText("Ask anything")).toBeVisible();
+    await expect(page.getByText("Pick a task, or ask anything below")).toBeVisible();
     await page.reload();
     await expect(box(page)).toBeVisible({ timeout: 20_000 });
-    await expect(page.getByText("Ask anything")).toBeVisible();
+    await expect(page.getByText("Pick a task, or ask anything below")).toBeVisible();
   });
 
-  test("a starter question sends itself, and Shift+Enter writes a new line instead of sending", async ({ page }) => {
+  test("a task starts from its form, and Shift+Enter writes a new line instead of sending", async ({ page }) => {
     await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
     await page.goto("/offline/assistant/");
     await expect(box(page)).toBeVisible({ timeout: 20_000 });
@@ -95,11 +122,13 @@ test.describe("offline assistant", () => {
     await box(page).type("line two");
     await expect(box(page)).toHaveValue("line one\nline two");
     await expect(page.getByText(/Mock reply to:/)).toHaveCount(0);
-    await page.getByRole("button", { name: "Send" }).click();
+    await page.getByRole("button", { name: "Send", exact: true }).click();
     await expect(page.getByText(/Mock reply to: line one/)).toBeVisible({ timeout: 15_000 });
     await page.getByRole("button", { name: "New chat" }).click();
-    await page.getByRole("button", { name: "Help me draft a polite email" }).click();
-    await expect(page.getByText("Mock reply to: Help me draft a polite email")).toBeVisible({ timeout: 15_000 });
+    await page.getByRole("list", { name: "Everyday tasks" }).getByRole("button", { name: /Draft an email/ }).click();
+    await page.getByLabel("What it needs to say").fill("Ask for a one-week extension");
+    await page.getByRole("button", { name: "Start" }).click();
+    await expect(page.getByText(/Mock reply to: Draft an email\./)).toBeVisible({ timeout: 15_000 });
   });
 
   test("changing the model goes back to the list", async ({ page }) => {
@@ -138,8 +167,8 @@ test.describe("offline assistant", () => {
     await page.goto("/offline/");
     await page.getByRole("button", { name: "Save for offline use" }).click();
     await expect(page.getByText("Saved. It works offline.")).toBeVisible({ timeout: 30_000 });
-    await page.getByRole("link", { name: "Open the offline assistant" }).click();
+    await page.getByRole("link", { name: "Open the private assistant" }).click();
     await expect(page).toHaveURL(/\/offline\/assistant\/?$/);
-    await expect(page.getByRole("heading", { level: 1, name: "Offline assistant" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Private assistant" })).toBeVisible();
   });
 });

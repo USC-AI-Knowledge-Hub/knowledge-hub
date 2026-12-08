@@ -1,54 +1,103 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 
-test.describe("where to start", () => {
+// Find your level (/start) and the course and certification roadmap (/learn) it places visitors on.
+const ask = async (page: Page, q: RegExp, answer: string) => page.getByRole("radiogroup", { name: q }).getByRole("radio", { name: answer, exact: true }).click();
+
+test.describe("find your level", () => {
   test("is reachable from the home page and the footer", async ({ page }) => {
     await page.goto("/");
-    await page.getByRole("link", { name: "Find your level", exact: true }).click();
+    await page.getByRole("link", { name: "Find your level", exact: true }).first().click();
     await expect(page).toHaveURL(/\/start$/);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Where to start with AI");
-    await expect(page.getByRole("navigation", { name: "Learn pages" }).getByRole("link", { name: "Where to start" })).toHaveAttribute("aria-current", "page");
-    await expect(page.getByRole("contentinfo").getByRole("link", { name: "Where to start" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Find your AI level");
+    await expect(page.getByRole("navigation", { name: "Learn pages" }).getByRole("link", { name: "Find your level" })).toHaveAttribute("aria-current", "page");
+    await expect(page.getByRole("contentinfo").getByRole("link", { name: "Find your level" })).toBeVisible();
   });
 
-  test("places a visitor in a bucket, remembers it, and tracks courses", async ({ page }) => {
+  test("places a visitor on the roadmap with courses to start with, and opens their filtered list", async ({ page }) => {
     await page.goto("/start");
-    const ask = async (q: RegExp, answer: string) => page.getByRole("radiogroup", { name: q }).getByRole("radio", { name: answer }).click();
-    await ask(/at least weekly/, "Yes");
-    await ask(/context, examples/, "Yes");
-    await ask(/check AI answers/, "Not sure");
+    await ask(page, /at least weekly/, "Yes");
+    await ask(page, /context, examples/, "Yes");
+    await ask(page, /check AI answers/, "Not sure");
+    await ask(page, /multi-step work/, "Yes");
     await expect(page.getByText("Your starting point")).toHaveCount(0);
-    await ask(/multi-step work/, "Yes");
-    await expect(page.getByRole("heading", { name: "Bucket 3: Technical" }).first()).toBeVisible();
-    await expect(page.locator(".start-result")).toContainText("ready to build with it");
-    await page.getByRole("button", { name: "Save this as my bucket" }).click();
-    await expect(page.getByText("Your bucket: 3, Technical")).toBeVisible();
+    await ask(page, /work experience/, "Yes");
+    // Professional experience and careful prompting: Advanced.
+    await expect(page.locator(".start-result h3")).toHaveText("Advanced");
 
-    // Unsure counts as no: changing the prompting answer drops the visitor to Bucket 2.
-    await ask(/context, examples/, "Not sure");
-    await expect(page.locator(".start-result")).toContainText("Bucket 2: Applied AI");
+    // Not sure counts as no: without careful prompting or checking, it's Intermediate.
+    await ask(page, /context, examples/, "Not sure");
+    await expect(page.locator(".start-result h3")).toHaveText("Intermediate");
+    await page.getByLabel(/Your field/).selectOption("Finance");
+    const first = page.locator(".start-first li");
+    await expect(first).toHaveCount(3);
+    await expect(first.last()).toContainText("Proctored exam");
 
-    // Tick off a course; progress and the choice survive a reload.
-    const bucket1 = page.locator("section", { has: page.getByRole("heading", { name: "Bucket 1: Foundations" }) });
-    await bucket1.getByLabel("Mark Claude 101 as done").check();
-    await expect(bucket1.getByText("1 of 4 courses done")).toBeVisible();
+    await page.getByRole("button", { name: "Show my courses" }).click();
+    await expect(page).toHaveURL(/\/learn\?level=2&field=Finance$/);
+    await expect(page.getByRole("heading", { level: 2, name: "Intermediate" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 2, name: "Beginner" })).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "AI Finance Professional (AIFP) Certification" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "AI in Healthcare Specialization" })).toHaveCount(0);
+
+    // The level and field are remembered.
+    await page.goto("/learn");
+    await expect(page.getByRole("radio", { name: /Intermediate/ })).toHaveAttribute("aria-checked", "true");
+    await expect(page.getByLabel("Your field")).toHaveValue("Finance");
+  });
+});
+
+test.describe("courses and certifications", () => {
+  test("filters by proctored exams and job postings, and builds a plan that survives a reload", async ({ page }) => {
+    await page.goto("/learn?level=all&field=any");
+    await expect(page.getByText("43 of 43 courses and certifications")).toBeVisible();
+    await page.getByRole("button", { name: "Named in job postings" }).click();
+    await expect(page.locator(".rm-card")).toHaveCount(await page.locator(".rm-jobs").count());
+    await expect(page.locator(".rm-card").first()).toContainText("Named in job postings");
+    await page.getByRole("button", { name: "Show everything" }).first().click();
+
+    const card = page.locator("#course-claude-101");
+    await expect(card.getByRole("link", { name: /Go to course/ })).toHaveAttribute("href", "https://academy.claude.com/courses/claude-101");
+    await card.getByRole("button", { name: /Add to my plan/ }).click();
+    const plan = page.getByRole("region", { name: "My plan" });
+    await expect(plan).toContainText("Claude 101");
+    await expect(plan).toContainText("0 of 1 finished");
+    await card.getByLabel(/Finished/).check();
+    await expect(plan).toContainText("1 of 1 finished");
     await page.reload();
-    await expect(page.getByText("Your bucket: 3, Technical")).toBeVisible();
-    await expect(bucket1.getByLabel("Mark Claude 101 as done")).toBeChecked();
+    await expect(page.getByRole("region", { name: "My plan" })).toContainText("1 of 1 finished");
+
+    await card.getByRole("link", { name: /Discuss/ }).click();
+    await expect(page).toHaveURL(/\/team\?board=claude-101$/);
   });
 
-  test("links each course to its own page and to its discussion board", async ({ page }) => {
-    await page.goto("/start");
-    const link = page.getByRole("link", { name: /^Claude 101/ });
-    await expect(link).toHaveAttribute("href", "https://academy.claude.com/courses/claude-101");
-    await expect(link).toHaveAttribute("rel", /noopener/);
-    const row = page.locator(".start-course", { hasText: "Claude 101" });
-    await row.getByRole("link", { name: "Discuss" }).click();
-    await expect(page).toHaveURL(/\/team\?board=claude-101$/);
+  test("picks up progress from the older bucket list", async ({ page }) => {
+    await page.addInitScript(() => {
+      if (!localStorage.getItem("kh-plan")) localStorage.setItem("kh-buckets", JSON.stringify({ bucket: 2, done: ["claude-101", "google-intro-genai"] }));
+    });
+    await page.goto("/learn");
+    await expect(page.getByRole("region", { name: "My plan" })).toContainText("1 of 1 finished");
+    await expect(page.getByRole("radio", { name: /Intermediate/ })).toHaveAttribute("aria-checked", "true");
+  });
+
+  test("Stay relevant shows the credentials job postings name", async ({ page }) => {
+    await page.goto("/learn/careers");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Stay relevant with AI");
+    await expect(page.getByRole("heading", { name: /Artificial Intelligence Governance Professional/ })).toBeVisible();
+    await expect(page.getByText(/Tampa General Hospital/)).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Make AI a real assistant, not a gimmick" })).toBeVisible();
+  });
+
+  test("the old full courses address leads to Watch", async ({ page }) => {
+    await page.goto("/learn/courses");
+    await expect(page).toHaveURL(/\/watch\/courses$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Full courses");
   });
 
   test("fits a phone without sideways scrolling", async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 800 });
-    await page.goto("/start");
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+    for (const u of ["/start", "/learn", "/learn/careers", "/learn/lessons"]) {
+      await page.goto(u);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), u).toBeLessThanOrEqual(0);
+    }
   });
 });

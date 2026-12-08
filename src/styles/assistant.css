@@ -53,8 +53,52 @@
 .as-thread { display: grid; gap: 12px; min-height: 240px; align-content: start; }
 .as-empty { display: grid; gap: 8px; padding: 24px; border-radius: var(--md-shape-xl); background: var(--md-sys-color-surface-container-low); }
 .as-empty p { margin: 0; }
-.as-starters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.as-starters .btn { height: auto; min-height: 36px; padding-block: 6px; white-space: normal; text-align: left; }
+/* Everyday tasks: a grid of task buttons, then a short form for the one picked. */
+.as-tasks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 8px; }
+.as-task-pick {
+  display: grid;
+  gap: 4px;
+  justify-items: start;
+  width: 100%;
+  height: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: var(--md-shape-lg);
+  background: var(--md-sys-color-surface);
+  box-shadow: inset 0 0 0 1px var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-radius var(--md-spring-fast);
+}
+.as-task-pick:hover { border-radius: var(--md-shape-xl); }
+.as-task-pick > .icon { color: var(--md-sys-color-primary); }
+.as-task { display: grid; gap: 14px; padding: 20px; }
+.as-task-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.as-task-head h2 { display: inline-flex; align-items: center; gap: 8px; margin: 0; }
+.as-task-head h2 .icon { color: var(--md-sys-color-primary); }
+.as-field { display: grid; gap: 6px; }
+.as-field textarea,
+.as-field input,
+.as-field select,
+.as-brief textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--md-sys-color-outline);
+  border-radius: var(--md-shape-sm);
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font: inherit;
+  resize: vertical;
+}
+.as-count { justify-self: end; }
+.as-brief { border-radius: var(--md-shape-lg); }
+.as-brief[open] { padding: 0 0 12px; }
+.as-brief summary { list-style: none; width: fit-content; }
+.as-brief summary::-webkit-details-marker { display: none; }
+.as-brief-body { display: grid; gap: 8px; padding: 8px 4px 0; max-width: 70ch; }
 
 .as-msg { display: flex; }
 .as-msg.user { justify-content: flex-end; }
@@ -107,3 +151,4 @@
 .as-foot { margin: 0; }
 .as-fit { color: var(--md-sys-color-on-surface-variant); }
 .as-fit.heavy { color: var(--md-sys-color-error); }
+.as-composer[hidden] { display: none; }

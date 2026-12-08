@@ -30,7 +30,7 @@ test.describe("offline mode", () => {
     await setup(page);
     await save(page);
     await expect(page.getByRole("button", { name: "Open the lesson tutor" })).toBeVisible();
-    await expect(page.getByRole("link", { name: "Open the offline assistant" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Open the private assistant" })).toBeVisible();
 
     await context.setOffline(true);
     await page.goto("/offline/");
@@ -59,7 +59,7 @@ test.describe("offline mode", () => {
     await save(page);
     await context.setOffline(true);
     await page.goto("/offline/assistant/");
-    await expect(page.getByRole("heading", { level: 1, name: "Offline assistant" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Private assistant" })).toBeVisible();
     await expect(page.getByRole("status").filter({ hasText: "You're offline" })).toBeVisible();
     // The model saved earlier loads from the browser, with no download.
     const box = page.getByRole("textbox", { name: "Message the assistant" });

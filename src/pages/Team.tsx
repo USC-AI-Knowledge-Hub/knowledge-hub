@@ -2,24 +2,24 @@ import { useMemo, useRef } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Board } from "../components/board/Board";
 import { Icon } from "../components/Icon";
-import { BUCKETS, COURSE_BOARDS, DATABASE, TOOLS_BOARD, boardFor, type BoardDef } from "../data/team";
+import { BOARD_GROUPS, DATABASE, TOOLS_BOARD, boardFor, boardsIn, type BoardDef } from "../data/team";
 import { makeStore } from "../lib/board/store";
 import "../styles/team.css";
 
 const href = (id: string) => `/team?board=${id}`;
-const bucketOf = (id: number) => BUCKETS.find((b) => b.id === id);
+const groupOf = (board: BoardDef) => BOARD_GROUPS.find((g) => g.id === board.group);
 
 /** The retro pop-up for jumping to another board without going back to the list. */
 function Switcher({ current }: { current: BoardDef }) {
   const ref = useRef<HTMLDialogElement>(null);
-  const bucket = current.bucket ? bucketOf(current.bucket) : undefined;
+  const group = groupOf(current);
   return (
     <>
       <button type="button" className="team-switch state" onClick={() => ref.current?.showModal()} aria-haspopup="dialog">
         <span className="team-switch-text">
           <span className="body-s muted">Now viewing</span>
           <span className="title-m">{current.title}</span>
-          {bucket && <span className="body-s muted">Bucket {bucket.id}: {bucket.name}</span>}
+          {group && <span className="body-s muted">{group.title}</span>}
         </span>
         <span className="btn sm outlined team-switch-cta">
           <Icon name="swap_horiz" size={20} />
@@ -45,13 +45,13 @@ function Switcher({ current }: { current: BoardDef }) {
                 </Link>
               </li>
             </ul>
-            {BUCKETS.map((b) => (
-              <section key={b.id} aria-labelledby={`pick-b${b.id}`}>
-                <h3 id={`pick-b${b.id}`} className="title-s">
-                  Bucket {b.id}: {b.name}
+            {BOARD_GROUPS.map((g) => (
+              <section key={g.id} aria-labelledby={`pick-${g.id}`}>
+                <h3 id={`pick-${g.id}`} className="title-s">
+                  {g.title}
                 </h3>
                 <ul className="team-picks">
-                  {COURSE_BOARDS.filter((c) => c.bucket === b.id).map((c) => (
+                  {boardsIn(g.id).map((c) => (
                     <li key={c.id}>
                       <Link to={href(c.id)} className="team-pick state" aria-current={current.id === c.id ? "true" : undefined} onClick={() => ref.current?.close()}>
                         <span className="label-l">{c.title}</span>
@@ -90,7 +90,7 @@ export function Team() {
   const store = useMemo(() => makeStore(DATABASE), []);
 
   if (board) {
-    const bucket = board.bucket ? bucketOf(board.bucket) : undefined;
+    const group = groupOf(board);
     return (
       <div className="team-page">
         <header className="page-head team-hero">
@@ -102,7 +102,7 @@ export function Team() {
             <>
               <p className="body-l">
                 {board.provider}
-                {bucket && ` · Bucket ${bucket.id}: ${bucket.name}`}
+                {group && ` · ${group.title}`}
               </p>
               <p className="body-l measure">Ask questions, share what you learn and swap resources with other students taking this course.</p>
               {board.url && (
@@ -111,7 +111,9 @@ export function Team() {
                   Open the course
                 </a>
               )}
-              <p className="body-s muted">Course pages can change, so check the link before you begin. Courses are free, but some charge for certificates.</p>
+              <p className="body-s muted">
+                Course pages and prices change, so check the link before you begin. <Link to={`/learn#course-${board.id}`}>See it on the roadmap</Link>.
+              </p>
             </>
           ) : (
             <p className="body-l measure">Share what's worked, ask questions and trade tips about any AI tool, from ChatGPT to the newest one you've found.</p>
@@ -144,8 +146,8 @@ export function Team() {
       <header className="page-head team-hero">
         <h1 className="display-l">AI Team</h1>
         <p className="body-l measure">
-          Ask questions and share what you learn. There's a board for each course in the program, grouped by bucket, and one for AI tools in
-          general. No account needed: just add a name.
+          Ask questions and share what you learn. There's a board for every course and certification on the{" "}
+          <Link to="/learn">roadmap</Link>, grouped by level, and one for AI tools in general. No account needed: just add a name.
         </p>
       </header>
 
@@ -158,16 +160,14 @@ export function Team() {
         </ul>
       </section>
 
-      {BUCKETS.map((b) => (
-        <section key={b.id} className="team-section" aria-labelledby={`team-b${b.id}-h`}>
-          <h2 id={`team-b${b.id}-h`} className="title-l">
-            Bucket {b.id}: {b.name}
+      {BOARD_GROUPS.map((g) => (
+        <section key={g.id} className="team-section" aria-labelledby={`team-${g.id}-h`}>
+          <h2 id={`team-${g.id}-h`} className="title-l">
+            {g.title}
           </h2>
-          <p className="body-m muted measure">
-            {b.who}. {b.focus}.
-          </p>
+          <p className="body-m muted measure">{g.note}.</p>
           <ul className="team-tiles">
-            {COURSE_BOARDS.filter((c) => c.bucket === b.id).map((c) => (
+            {boardsIn(g.id).map((c) => (
               <BoardTile key={c.id} board={c} />
             ))}
           </ul>
