@@ -17,6 +17,7 @@ import { HABITS as CAREER_HABITS } from "../data/careers";
 import { PAIRS, differences, pairSlug, parsePair, summary, textRows, toolsFor } from "../data/compare";
 import { courses } from "../data/courses";
 import { faqs } from "../data/faq";
+import { FEATURED, WHY } from "../data/landing";
 import { guidedPathById, guidedPaths, pathModules } from "../data/guided/paths";
 import { lessonByModule } from "../data/guided";
 import { moduleById, modules, pathById, paths } from "../data/learn";
@@ -116,16 +117,20 @@ function breadcrumbs(trail: { name: string; path: string }[]) {
 
 const HOME: Omit<PageMeta, "jsonLd"> = {
   path: "/",
-  title: `${SITE_NAME}: learn how to use AI, for students and professors`,
+  title: `${SITE_NAME}: AI certifications and how to use AI`,
   description:
-    "Grow your AI knowledge with learning paths for students, professors and researchers, honest guides to AI tools, and a video library refreshed every morning.",
-  heading: "Learn AI. Use AI. Understand what's next.",
+    "Put AI on your resume, whatever your major: AI courses and certifications employers name, and lessons on using AI well, for students and professors.",
+  heading: "Put AI on your resume, whatever your major.",
   type: "website",
   content: [
     {
       kind: "p",
-      text: "Short learning paths for students, professors and researchers, honest tool guides, and a video library that refreshes every morning, sorted by tool and by how much you already know.",
+      text: "Employers now name AI skills in postings for marketing, finance, HR, healthcare and law, not just tech. Earn a credential they recognize, learn to use AI as a real assistant, and show proof you can.",
     },
+    { kind: "h2", text: "Why an AI credential matters now" },
+    { kind: "ul", items: WHY.map((w) => `${w.title}. ${w.body}`) },
+    { kind: "h2", text: "Courses to start with" },
+    { kind: "ul", items: FEATURED.map((r) => `${r.title} (${r.provider}): ${r.why}`) },
     { kind: "h2", text: "Pick a path" },
     { kind: "ul", items: paths.map((p) => `${p.title} (${p.audience}): ${p.summary}`) },
     { kind: "h2", text: "Questions people ask about learning AI" },

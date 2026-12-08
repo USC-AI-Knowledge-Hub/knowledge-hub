@@ -46,7 +46,7 @@ test.describe("search engines", () => {
 
   test("the title and tags follow the page as someone clicks around", async ({ page }) => {
     await page.goto("/");
-    await expect(page).toHaveTitle(/learn how to use AI/);
+    await expect(page).toHaveTitle(/AI certifications and how to use AI/);
     await page.getByRole("link", { name: "Tools", exact: true }).first().click();
     await expect(page).toHaveTitle(/AI tool guides for students and professors/);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://studentslearningai.com/tools/");
