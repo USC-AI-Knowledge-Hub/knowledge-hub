@@ -1,5 +1,5 @@
-import { useMemo } from "react";
-import { Link, useSearchParams } from "react-router";
+import { useEffect, useMemo } from "react";
+import { Link, useLocation, useSearchParams } from "react-router";
 import { Icon } from "../components/Icon";
 import { RoadmapCard } from "../components/RoadmapCard";
 import { Segmented } from "../components/Segmented";
@@ -64,6 +64,13 @@ function Plan() {
  */
 export function Roadmap() {
   const [params, setParams] = useSearchParams();
+  const { hash } = useLocation();
+  // A link to one course (#course-<id>, from the home page or a board) scrolls to its card once the page has drawn.
+  useEffect(() => {
+    if (!hash.startsWith("#course-")) return;
+    const t = setTimeout(() => document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView({ block: "start" }), 50);
+    return () => clearTimeout(t);
+  }, [hash]);
   const { level: myLevel, field: myField, setLevel, setField } = usePlan();
   const levelParam = params.get("level");
   const level: LevelFilter = levelParam === "1" || levelParam === "2" || levelParam === "3" ? levelParam : levelParam === "all" ? "all" : myLevel ? (String(myLevel) as LevelFilter) : "all";

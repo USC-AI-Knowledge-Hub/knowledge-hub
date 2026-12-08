@@ -1,6 +1,7 @@
 /* Courses and certifications: the roadmap cards (RoadmapCard), the plan, the filters, and Find your level. */
 
-.rm-card { display: grid; gap: 12px; align-content: start; padding: 20px; }
+.rm-card { display: grid; gap: 12px; align-content: start; padding: 20px; scroll-margin-top: 96px; }
+.rm-card:target { outline: 3px solid var(--md-sys-color-tertiary-fixed-dim); outline-offset: 2px; }
 .rm-card.is-done { background: color-mix(in srgb, var(--kh-beginner-container) 28%, var(--md-sys-color-surface)); }
 .rm-card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .rm-title { margin: 2px 0 2px; }

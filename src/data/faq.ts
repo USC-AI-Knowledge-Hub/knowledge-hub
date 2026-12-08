@@ -20,6 +20,11 @@ const stepCount = (id: string) => {
 
 export const faqs: Faq[] = [
   {
+    q: "Do I need an AI certification if I'm not studying tech?",
+    a: `It helps whatever your field. Job postings now name AI tools and credentials in marketing, finance, HR, healthcare and compliance roles, not only in tech. A free course shows you learned AI properly; a proctored exam carries the most weight. Pair it with a real example of how you used AI, and you stand out from applicants who only write "familiar with AI".`,
+    link: { to: "/learn", label: "See courses and certifications" },
+  },
+  {
     q: "How do I start learning to use AI?",
     a: `Find your level first: five questions place you on the course and certification roadmap, with free courses to start with. Then pick a learning path: AI as your assistant, Faculty path, Research path or Builder path. Each is a short sequence of guided lessons that starts with how AI works and ends with a small project you can use. If you only have half an hour, read “What generative AI actually is” first.`,
     link: { to: "/start", label: "Find your level" },
