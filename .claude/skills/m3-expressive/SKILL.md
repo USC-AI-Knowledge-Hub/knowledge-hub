@@ -1,24 +1,32 @@
 ---
 name: m3-expressive
-description: The Hub's Material 3 Expressive design system — color roles, type, shape, motion and component rules. Load before adding or restyling any page or component in src/.
+description: The Hub's design system — Material 3 roles and components in an editorial style (serif headlines, warm paper, hairlines). Color roles, type, shape, motion and component rules. Load before adding or restyling any page or component in src/.
 ---
 
-# Material 3 Expressive in the Knowledge Hub
+# The Knowledge Hub design system
 
-The site hand-rolls Material 3 Expressive instead of using a component
-library, so every component shares one token set and stays small. Read this
-before touching `src/styles/` or adding UI.
+The site hand-rolls Material 3 color roles and components instead of using a
+component library, so every component shares one token set and stays small.
+Since December 2026 it is set in an editorial style, after the Hub's own concept
+site: Libre Caslon Display headlines, DM Sans text, warm cream paper, white
+cards with hairline borders, small radii and cardinal accents. Read this before
+touching `src/styles/` or adding UI.
 
 ## Color
 
 - Roles are generated, never hand-written: `npm run theme` runs
   `scripts/gen-theme.ts` and rewrites `src/styles/tokens.css`.
 - The seed is USC Cardinal `#990000` with the Fidelity scheme and the 2025
-  spec. Three overrides: secondary is a quiet cardinal-tinted neutral (selection
-  states), tertiary is USC Gold, and neutrals have low chroma so surfaces read
-  as paper, not pink.
-- Use `--md-sys-color-*` roles only. `primary-container` is true cardinal and
-  is the fill for primary actions; text on it is white.
+  spec. Three overrides: secondary is a quiet warm beige (selection
+  states), tertiary is USC Gold, and neutrals use a warm paper hue (`PAPER_HUE`) at low
+  chroma so surfaces read as cream stock, not pink.
+- Use `--md-sys-color-*` roles and the few `--kh-*` aliases in `base.css`:
+  `--kh-sheet` (card white), `--kh-line` (hairline), `--kh-accent` (cardinal as
+  text or icon color; it lightens in dark mode). `primary-container` is true
+  cardinal and is the fill for primary actions; text on it is white. Never set
+  text in `primary-container` directly: use `--kh-accent`.
+- The home page's pastel icon tiles (`.tone-sage`, `-clay`, `-lavender`,
+  `-sand`, `-teal`) are fixed colors with dark ink in both themes.
 - Difficulty has its own harmonized palette: `--kh-beginner`, `--kh-intermediate`,
   `--kh-advanced`, each with `-container` and `on-` variants. Use it only to mean
   difficulty.
@@ -32,17 +40,23 @@ invent another difficulty indicator.
 
 ## Type
 
-One family: Google Sans Flex. Expressive headlines use the width (`font-stretch`)
-and roundness (`"ROND"`) axes; see the `.display-l` … `.label-m` classes in
-`base.css`. Sentence case everywhere. No all-caps labels, no eyebrow text above
-headings.
+Two families. `.display-l` … `.headline-s` and `.title-l` are Libre Caslon
+Display at weight 400 (it has no bold; never fake one); `.title-m` and below,
+body and controls are DM Sans. The wordmark's "USC" is Libre Caslon Text 700.
+Sentence case everywhere. The one exception is `.kicker`: a short cardinal
+label in tracked capitals above a headline, used sparingly (a section, a
+feature, a banner), never on every heading. The utility band at the top is the
+other place capitals appear.
 
 ## Shape
 
-- Scale tokens: `--md-shape-xs` … `--md-shape-2xl`, `--md-shape-full`.
-- Buttons and chips are pills that square off on press (`:active`), the
-  Expressive shape morph. Cards round further on hover.
-- Path cards and course covers use the shape library in `src/lib/shapes.ts`
+- Scale tokens: `--md-shape-xs` (2px) … `--md-shape-2xl` (10px), nearly
+  square. `--md-shape-full` is for badges, level pills, switches, avatars and
+  progress only, never buttons or cards.
+- Buttons are 4px rectangles: `filled` cardinal, `outlined` and `tonal` white
+  with a hairline. Cards are white sheets with a 1px `--kh-line` border that
+  darkens (plus a soft shadow) on hover. No shape morphs.
+- Course covers and the tutor use the shape library in `src/lib/shapes.ts`
   (cookies, clover, sunny).
 - Tools are identified by their logos as 8-bit pixel art (`ToolMark` /
   `PixelMark`, data in `src/data/pixelLogos.ts`), always next to the tool's
@@ -59,12 +73,14 @@ headings.
 
 - `--md-spring-fast` / `--md-spring` for spatial changes, `--md-effect*` for
   color and opacity. All collapse to ~0 under `prefers-reduced-motion`.
-- One orchestrated moment only: the ladder cells on the home page. Don't add
+- Keep motion quiet: hover states, the tool map, the tutor. Don't add
   fade-in-on-scroll to sections.
 
 ## Layout
 
-- Navigation rail at ≥ 840px, bottom navigation bar below.
+- A dark university band, then a sticky white header (wordmark, the sections
+  as text links, search, theme) at ≥ 840px; below that, the header keeps the
+  wordmark and the bottom navigation bar carries the sections.
 - Content max width 1240px; 16px gutters on mobile, 32px on desktop.
 - Every page must work at 360px wide with no horizontal page scroll.
 
@@ -72,7 +88,7 @@ headings.
 
 `Icon` (Material Symbols Rounded), `Level`/`Bars`, `ToolMark`, `Segmented`
 (connected button group, radio semantics), `WavyProgress`, `VideoCard`/`VideoRow`,
-`Player` (dialog with youtube-nocookie embed), `Ladder`, `Layout`.
+`Player` (dialog with youtube-nocookie embed), `Layout`.
 Reuse these before writing new ones.
 
 ## Accessibility floor

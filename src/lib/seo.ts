@@ -17,7 +17,7 @@ import { HABITS as CAREER_HABITS } from "../data/careers";
 import { PAIRS, differences, pairSlug, parsePair, summary, textRows, toolsFor } from "../data/compare";
 import { courses } from "../data/courses";
 import { faqs } from "../data/faq";
-import { FEATURED, WHY } from "../data/landing";
+import { FEATURED, START_PATHS, WHY } from "../data/landing";
 import { guidedPathById, guidedPaths, pathModules } from "../data/guided/paths";
 import { lessonByModule } from "../data/guided";
 import { moduleById, modules, pathById, paths } from "../data/learn";
@@ -120,18 +120,20 @@ const HOME: Omit<PageMeta, "jsonLd"> = {
   title: `${SITE_NAME}: AI certifications and how to use AI`,
   description:
     "Put AI on your resume, whatever your major: AI courses and certifications employers name, and lessons on using AI well, for students and professors.",
-  heading: "Put AI on your resume, whatever your major.",
+  heading: "Learn AI. Use AI. Put it on your resume.",
   type: "website",
   content: [
     {
       kind: "p",
-      text: "Employers now name AI skills in postings for marketing, finance, HR, healthcare and law, not just tech. Earn a credential they recognize, learn to use AI as a real assistant, and show proof you can.",
+      text: "Your guide to AI courses, certifications, tools and skills, whatever your major. Employers now name AI skills in postings for marketing, finance, HR, healthcare and law, not just tech. Built for students and faculty by a community of curious minds.",
     },
-    { kind: "h2", text: "Why an AI credential matters now" },
+    { kind: "h2", text: "Where would you like to start?" },
+    { kind: "ul", items: START_PATHS.map((p) => `${p.title}: ${p.body}`) },
+    { kind: "h2", text: "An AI credential belongs on your resume, whatever your field" },
     { kind: "ul", items: WHY.map((w) => `${w.title}. ${w.body}`) },
     { kind: "h2", text: "Courses to start with" },
     { kind: "ul", items: FEATURED.map((r) => `${r.title} (${r.provider}): ${r.why}`) },
-    { kind: "h2", text: "Pick a path" },
+    { kind: "h2", text: "Learning paths" },
     { kind: "ul", items: paths.map((p) => `${p.title} (${p.audience}): ${p.summary}`) },
     { kind: "h2", text: "Questions people ask about learning AI" },
     ...faqs.flatMap<Block>((f) => [

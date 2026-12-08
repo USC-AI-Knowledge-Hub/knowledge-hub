@@ -1,88 +1,162 @@
 import { Link } from "react-router";
 import { Icon } from "../components/Icon";
-import { Ladder } from "../components/Ladder";
-import { TrendCard } from "../components/TrendCard";
 import { VideoCard } from "../components/VideoCard";
 import { faqs } from "../data/faq";
-import { moduleById, paths } from "../data/learn";
+import { moduleById } from "../data/learn";
 import { useCatalog } from "../lib/catalogStore";
 import { useFeed } from "../lib/feed";
-import { longDate, minutesLabel } from "../lib/format";
-import { useProgress } from "../lib/progress";
-import { SHAPES } from "../lib/shapes";
-import { WavyProgress } from "../components/WavyProgress";
-import { taskColor } from "../lib/watchMap";
+import { longDate } from "../lib/format";
+import { ToolMark } from "../components/ToolMark";
 import { Level } from "../components/Level";
-import { LEVELS, itemsAt } from "../data/roadmap";
-import { EXAMPLE_RESUME, FEATURED, FIELD_TILES, ROADMAP_STATS, WHY } from "../data/landing";
+import { EXAMPLE_RESUME, FEATURED, FIELD_ICONS, FIELD_TILES, ROADMAP_STATS, START_PATHS, STARTER_TOOLS, WHY } from "../data/landing";
 
 /** Matches RoadmapCard's mapping; kept here so the home page doesn't load the card's styles. */
 const LEVEL_DIFFICULTY = { 1: "beginner", 2: "intermediate", 3: "advanced" } as const;
 
-const PATH_SHAPES = [SHAPES.cookie9, SHAPES.clover4, SHAPES.sunny, SHAPES.cookie6];
-
-const HELP = [
-  { to: "/learn/careers", icon: "work", title: "Stay relevant", text: "What employers ask for, and six habits that make AI a real assistant, not a gimmick." },
-  { to: "/offline/assistant", icon: "lock", title: "Private assistant", text: "Draft, summarize, plan your week and practice interviews with AI that runs on your device." },
-  { to: "/prompts", icon: "edit_note", title: "Prompts that work", text: "Copyable prompts for studying, writing, research and code, each with what to check." },
-  { to: "/ai-use", icon: "rule", title: "Using AI in your coursework", text: "What's usually fine, how to disclose it, and how to cite it in APA, MLA or Chicago." },
-] as const;
+/** The featured guide ("A closer look"): the lesson on making AI a real assistant. */
+const GUIDE = moduleById.get("ai-assistant");
 
 export function Home() {
-  const { feed, today, trends } = useFeed();
-  const { isDone } = useProgress();
+  const { feed, today } = useFeed();
   const videos = feed?.videos ?? [];
   const picks = (today.length ? today : [...videos].sort((a, b) => b.score - a.score)).slice(0, 3);
   const catalog = useCatalog();
+  const starters = STARTER_TOOLS.map((s) => ({ ...s, tool: catalog.toolById.get(s.id) })).filter((s) => s.tool);
 
   return (
     <>
-      <section className="hero">
+      <section className="hero home-hero">
         <div className="hero-copy">
-          <h1 className="display-l">Put AI on your resume, whatever your major.</h1>
-          <p className="body-l muted measure">
-            Employers now name AI skills in postings for marketing, finance, HR, healthcare and law, not just tech. Earn a credential they
-            recognize, learn to use AI as a real assistant, and show proof you can.
+          <span className="kicker dot">Curiosity starts here</span>
+          <h1 className="display-l home-title">
+            Learn AI. Use AI. <em>Put it on your resume.</em>
+          </h1>
+          <p className="body-l muted home-lead">
+            Your guide to AI courses, certifications, tools and skills, whatever your major. Employers now name AI skills in postings
+            for marketing, finance, HR, healthcare and law, not just tech. Built for students and faculty by a community of curious minds.
           </p>
           <div className="hero-actions">
             <Link to="/start" className="btn filled state">
-              <Icon name="explore" />
               Find your level
+              <Icon name="arrow_forward" />
             </Link>
-            <Link to="/learn" className="btn tonal state">
-              <Icon name="workspace_premium" />
-              Browse all courses
+            <Link to="/tools" className="btn outlined state">
+              Find an AI tool
+              <Icon name="north_east" />
             </Link>
           </div>
-          <ul className="home-stats" aria-label="The roadmap in numbers">
-            <li>
-              <strong className="headline-s">{ROADMAP_STATS.total}</strong>
-              <span className="body-s muted">courses and certifications</span>
-            </li>
-            <li>
-              <strong className="headline-s">{ROADMAP_STATS.free}</strong>
-              <span className="body-s muted">free to learn</span>
-            </li>
-            <li>
-              <strong className="headline-s">{ROADMAP_STATS.exams}</strong>
-              <span className="body-s muted">proctored exams</span>
-            </li>
-            <li>
-              <strong className="headline-s">{ROADMAP_STATS.named}</strong>
-              <span className="body-s muted">named in job postings</span>
-            </li>
-          </ul>
+          <p className="home-values body-s muted">
+            <Icon name="verified_user" size={16} />
+            <span>Practical learning</span>
+            <span aria-hidden="true">·</span>
+            <span>Critical thinking</span>
+            <span aria-hidden="true">·</span>
+            <span>Responsible AI</span>
+          </p>
         </div>
 
-        <figure className="hero-panel home-resume" aria-labelledby="resume-h">
-          <figcaption className="label-l muted">Example: your resume, with AI</figcaption>
-          <h2 id="resume-h" className="title-l">
-            Licenses and certifications
+        <figure className="home-hero-art">
+          <img
+            src="/images/home-hero-1200.webp"
+            srcSet="/images/home-hero-720.webp 720w, /images/home-hero-1200.webp 1200w"
+            sizes="(min-width: 1000px) 560px, 100vw"
+            width={1200}
+            height={900}
+            alt="An ivory sculpture and ruby glass forms in warm sunlight"
+            fetchPriority="high"
+          />
+          <figcaption className="home-hero-note">
+            <Icon name="hub" size={22} />
+            <span>
+              <span className="title-l">Human curiosity. New possibilities.</span>
+              <span className="body-s muted">AI is changing work in every field. Let's understand it together.</span>
+            </span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <ul className="home-stats" aria-label="The course roadmap in numbers">
+        <li>
+          <strong className="headline-m">{ROADMAP_STATS.total}</strong>
+          <span className="body-s muted">courses and certifications</span>
+        </li>
+        <li>
+          <strong className="headline-m">{ROADMAP_STATS.free}</strong>
+          <span className="body-s muted">free to learn</span>
+        </li>
+        <li>
+          <strong className="headline-m">{ROADMAP_STATS.exams}</strong>
+          <span className="body-s muted">proctored exams</span>
+        </li>
+        <li>
+          <strong className="headline-m">{ROADMAP_STATS.named}</strong>
+          <span className="body-s muted">named in job postings</span>
+        </li>
+      </ul>
+
+      <section className="section" aria-labelledby="start-h">
+        <div className="section-head">
+          <h2 id="start-h" className="headline-l">
+            Where would you like to start?
           </h2>
+          <span className="body-s muted home-head-note">
+            Choose your own path <Icon name="south" size={16} />
+          </span>
+        </div>
+        <ul className="home-paths">
+          {START_PATHS.map((p) => (
+            <li key={p.to}>
+              <Link to={p.to} className="home-path card">
+                <span className="home-path-top">
+                  <span className={`home-tile tone-${p.tone}`}>
+                    <Icon name={p.icon} size={22} />
+                  </span>
+                  <Icon name="north_east" size={18} className="muted" />
+                </span>
+                <span className="headline-s">{p.title}</span>
+                <span className="body-s muted">{p.body}</span>
+                <span className="home-path-cta label-m">
+                  {p.cta}
+                  <Icon name="arrow_forward" size={16} />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="section home-why-section" aria-labelledby="why-h">
+        <div className="home-why-copy">
+          <span className="kicker">Why it matters now</span>
+          <h2 id="why-h" className="display-s">
+            An AI credential belongs on your resume, whatever your field.
+          </h2>
+          <ul className="home-why">
+            {WHY.map((w) => (
+              <li key={w.title} className="home-why-item">
+                <Icon name={w.icon} size={22} />
+                <span>
+                  <h3 className="title-m">{w.title}</h3>
+                  <p className="body-m muted">{w.body}</p>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <Link to="/learn/careers" className="home-link label-l">
+            What employers ask for
+            <Icon name="arrow_forward" size={18} />
+          </Link>
+        </div>
+
+        <figure className="home-resume card" aria-labelledby="resume-h">
+          <figcaption className="kicker">Example: your resume, with AI</figcaption>
+          <h3 id="resume-h" className="headline-s">
+            Licenses and certifications
+          </h3>
           <ul className="home-resume-list">
             {EXAMPLE_RESUME.map((r) => (
               <li key={r.id}>
-                <Icon name={r.signal === "exam" ? "verified" : "workspace_premium"} size={24} />
+                <Icon name={r.signal === "exam" ? "verified" : "workspace_premium"} size={22} />
                 <span>
                   <span className="title-s">{r.title}</span>
                   <span className="body-s muted">
@@ -94,97 +168,42 @@ export function Home() {
               </li>
             ))}
           </ul>
-          <h2 className="title-l">Projects</h2>
+          <h3 className="headline-s">Projects</h3>
           <ul className="home-resume-list">
             <li>
-              <Icon name="timer" size={24} />
+              <Icon name="timer" size={22} />
               <span>
                 <span className="title-s">AI-assisted weekly report</span>
                 <span className="body-s muted">Cut a 90-minute task to 25, including checking. Caught and fixed a double-count.</span>
               </span>
             </li>
           </ul>
-          <Link to="/learn/careers" className="btn text sm state">
-            Why proof matters
-            <Icon name="arrow_forward" size={18} />
-          </Link>
         </figure>
-      </section>
-
-      <section className="section" aria-labelledby="why-h">
-        <div className="section-head">
-          <div>
-            <h2 id="why-h" className="headline-m">
-              Why an AI credential matters now
-            </h2>
-            <p className="body-m muted measure">From the job postings and courses our roadmap tracks.</p>
-          </div>
-          <Link to="/learn/careers" className="btn text state">
-            What employers ask for
-          </Link>
-        </div>
-        <ul className="home-why">
-          {WHY.map((w) => (
-            <li key={w.title} className="home-why-item">
-              <Icon name={w.icon} size={28} />
-              <h3 className="title-m">{w.title}</h3>
-              <p className="body-m muted">{w.body}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="section" aria-labelledby="field-h">
-        <div className="section-head">
-          <div>
-            <h2 id="field-h" className="headline-m">
-              Whatever your field
-            </h2>
-            <p className="body-m muted measure">Pick yours to see the courses useful anywhere, plus the credentials made for it.</p>
-          </div>
-        </div>
-        <ul className="home-fields">
-          {FIELD_TILES.map((f) => (
-            <li key={f.field}>
-              <Link to={`/learn?level=all&field=${encodeURIComponent(f.field)}`} className="home-field state">
-                <span className="title-s">{f.field}</span>
-                <span className="body-s muted">
-                  {f.own} for {f.field.toLowerCase()} · {f.total} in all
-                </span>
-              </Link>
-            </li>
-          ))}
-          <li>
-            <Link to="/learn?level=all&field=any" className="home-field state any">
-              <span className="title-s">Any field</span>
-              <span className="body-s muted">All {ROADMAP_STATS.total}</span>
-            </Link>
-          </li>
-        </ul>
       </section>
 
       <section className="section" aria-labelledby="start-courses-h">
         <div className="section-head">
           <div>
-            <h2 id="start-courses-h" className="headline-m">
+            <h2 id="start-courses-h" className="headline-l">
               Courses to start with
             </h2>
             <p className="body-m muted measure">Free first courses to learn, then credentials employers name in their job postings.</p>
           </div>
-          <Link to="/learn" className="btn tonal state">
+          <Link to="/learn" className="home-link label-l">
             All {ROADMAP_STATS.total} courses
+            <Icon name="arrow_forward" size={18} />
           </Link>
         </div>
         <ul className="home-courses">
           {FEATURED.map((r) => (
             <li key={r.id}>
-              <Link to={`/learn?level=all&field=any#course-${r.id}`} className="home-course card outlined state">
+              <Link to={`/learn?level=all&field=any#course-${r.id}`} className="home-course card">
                 <span className="home-course-top">
                   <Level level={LEVEL_DIFFICULTY[r.level]} />
                   <span className={`home-chip ${r.signal}`}>{r.signal === "exam" ? "Proctored exam" : "Certificate"}</span>
                   {r.price !== "paid" && <span className="home-chip free">Free to learn</span>}
                 </span>
-                <span className="title-m">{r.title}</span>
+                <span className="headline-s">{r.title}</span>
                 <span className="body-s muted">
                   {r.provider} · {r.time}
                 </span>
@@ -200,160 +219,171 @@ export function Home() {
         </ul>
       </section>
 
-      <section className="section" aria-labelledby="cert-h">
+      <section className="section" aria-labelledby="field-h">
         <div className="section-head">
           <div>
-            <h2 id="cert-h" className="headline-m">
-              Pick your level
+            <h2 id="field-h" className="headline-l">
+              AI meets your field
             </h2>
-            <p className="body-m muted measure">Not sure? Five quick questions place you and suggest where to begin.</p>
+            <p className="body-m muted measure">Courses useful anywhere, plus the credentials made for yours.</p>
           </div>
-          <Link to="/start" className="btn text state">
-            Find your level
+          <Link to="/learn?level=all&field=any" className="home-link label-l">
+            All fields
+            <Icon name="arrow_forward" size={18} />
           </Link>
         </div>
-        <ul className="home-levels">
-          {LEVELS.map((l) => {
-            const list = itemsAt(l.id);
-            const free = list.filter((r) => r.price !== "paid").length;
-            const exams = list.filter((r) => r.signal === "exam").length;
-            const named = list.filter((r) => r.jobs).length;
-            return (
-              <li key={l.id}>
-                <Link to={`/learn?level=${l.id}`} className="home-level card state">
-                  <Level level={LEVEL_DIFFICULTY[l.id]} />
-                  <span className="title-l">{l.name}</span>
-                  <span className="body-m muted">{l.who}.</span>
-                  <span className="home-level-stats body-s">
-                    <span>{list.length} picks</span>
-                    {free > 0 && <span>{free} free to learn</span>}
-                    {exams > 0 && <span>{exams} proctored exams</span>}
-                    {named > 0 && <span>{named} named in job postings</span>}
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
-      <section className="section" aria-labelledby="paths-h">
-        <div className="section-head">
-          <div>
-            <h2 id="paths-h" className="headline-m">
-              AI at work
-            </h2>
-            <p className="body-m muted">Guided lessons on using AI as a real assistant, with a tutor beside you. Your progress stays in this browser.</p>
-          </div>
-          <Link to="/learn/lessons" className="btn text state">
-            All lessons
-          </Link>
-        </div>
-        <div className="paths">
-          {paths.map((p, i) => {
-            const total = p.steps.reduce((s, st) => s + (moduleById.get(st.module)?.minutes ?? 0), 0);
-            const done = p.steps.filter((s) => isDone(s.module)).length;
-            return (
-              <Link key={p.id} to={`/learn/path/${p.id}`} className={`path-card card state tone-${i}`}>
-                <svg className="path-shape" viewBox="0 0 100 100" aria-hidden="true">
-                  <path d={PATH_SHAPES[i % PATH_SHAPES.length]} />
-                </svg>
-                <Icon name={p.icon} className="path-icon" size={32} />
-                <span className="label-l path-aud">{p.audience}</span>
-                <h3 className="headline-s">{p.title}</h3>
-                <p className="body-m">{p.summary}</p>
-                <span className="path-foot">
-                  <span className="label-m">
-                    {p.steps.length} modules, {minutesLabel(total)}
-                  </span>
-                  {done > 0 && <WavyProgress value={done / p.steps.length} label={`${p.title} progress`} />}
-                </span>
+        <ul className="home-fields">
+          {FIELD_TILES.map((f) => (
+            <li key={f.field}>
+              <Link
+                to={`/learn?level=all&field=${encodeURIComponent(f.field)}`}
+                className="home-field"
+                aria-label={`${f.field}: ${f.own} for ${f.field.toLowerCase()}, ${f.total} in all`}
+              >
+                <Icon name={FIELD_ICONS[f.field] ?? "work"} size={18} />
+                <span className="label-l">{f.field}</span>
+                <span className="body-s muted">{f.total}</span>
+                <Icon name="north_east" size={14} className="muted" />
               </Link>
-            );
-          })}
-        </div>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="section" aria-labelledby="task-h">
         <div className="section-head">
           <div>
-            <h2 id="task-h" className="headline-m">
-              What are you trying to do?
+            <h2 id="task-h" className="headline-l">
+              The right tool for your next idea
             </h2>
-            <p className="body-m muted">Start from the job, and we'll show you the tools that fit it.</p>
+            <p className="body-m muted">Start with what you want to do. We'll help you explore.</p>
           </div>
+          <Link to="/tools" className="home-link label-l">
+            Explore the tool finder
+            <Icon name="arrow_forward" size={18} />
+          </Link>
         </div>
-        <div className="tasks">
+        <ul className="home-tools">
+          {starters.map(({ id, job, tool }) => (
+            <li key={id}>
+              <Link to={`/tools/${id}`} className="home-tool card">
+                <ToolMark tool={tool!} size={32} />
+                <span>
+                  <span className="title-s">{tool!.name}</span>
+                  <span className="body-s muted">{job}</span>
+                </span>
+                <Icon name="north_east" size={16} className="muted" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="body-s muted home-note">Starter selection. Check current features, pricing and USC access with the provider.</p>
+        <h3 className="title-m home-tasks-h">Or start from the job</h3>
+        <div className="home-tasks">
           {catalog.roots.map((c) => (
-            <Link key={c.id} to={`/tools?view=list&task=${c.id}`} className={`task state ${taskColor(c.id)}`}>
-              <Icon name={c.icon} size={28} />
-              <span className="title-s">{c.label}</span>
+            <Link key={c.id} to={`/tools?view=list&task=${c.id}`} className="home-task">
+              <Icon name={c.icon} size={18} />
+              <span className="label-l">{c.label}</span>
               <span className="body-s muted">{catalog.toolsIn(c.id).length} tools</span>
             </Link>
           ))}
         </div>
       </section>
 
-      <section className="section" aria-labelledby="help-h">
-        <div className="section-head">
-          <div>
-            <h2 id="help-h" className="headline-m">
-              Practical help
-            </h2>
-            <p className="body-m muted">Short tools for the questions people ask first.</p>
-          </div>
-        </div>
-        <div className="help-grid">
-          {HELP.map((h) => (
-            <Link key={h.to} to={h.to} className="help-card card outlined state">
-              <Icon name={h.icon} size={28} />
-              <h3 className="title-l">{h.title}</h3>
-              <p className="body-m muted">{h.text}</p>
+      {GUIDE && (
+        <section className="section" aria-labelledby="guide-h">
+          <div className="section-head">
+            <h2 className="headline-l">A closer look</h2>
+            <Link to="/learn/lessons" className="home-link label-l">
+              Browse AI at work lessons
+              <Icon name="arrow_forward" size={18} />
             </Link>
-          ))}
+          </div>
+          <article className="home-guide">
+            <img
+              src="/images/home-guide-1200.webp"
+              srcSet="/images/home-guide-720.webp 720w, /images/home-guide-1200.webp 1200w"
+              sizes="(min-width: 1000px) 640px, 100vw"
+              width={1200}
+              height={675}
+              loading="lazy"
+              alt="A notebook with data diagrams beside a red glass cube and silver sphere"
+            />
+            <div className="home-guide-copy">
+              <span className="kicker">Featured lesson · AI at work</span>
+              <h3 id="guide-h" className="display-s">
+                Make AI an assistant. Not a gimmick.
+              </h3>
+              <p className="body-m muted">{GUIDE.why}</p>
+              <p className="home-guide-meta body-s muted">
+                <span>
+                  <Icon name="schedule" size={16} /> {GUIDE.minutes} min lesson
+                </span>
+                <span>{GUIDE.summary}</span>
+              </p>
+              <Link to={`/learn/${GUIDE.id}`} className="home-link label-l accent">
+                {GUIDE.title}
+                <Icon name="arrow_forward" size={18} />
+              </Link>
+            </div>
+          </article>
+        </section>
+      )}
+
+      <section className="section home-reality" aria-labelledby="reality-h">
+        <Icon name="shield" size={36} />
+        <div>
+          <span className="kicker">AI reality check</span>
+          <h2 id="reality-h" className="display-s">
+            Powerful doesn't mean perfect.
+          </h2>
+          <p className="body-m">Learn what AI gets wrong, and how to catch it. A little skepticism goes a long way.</p>
         </div>
+        <Link to="/learn/limits" className="btn outlined state">
+          Think critically
+          <Icon name="arrow_forward" />
+        </Link>
       </section>
 
-      <section className="section home-library" aria-labelledby="lib-h">
-        <div className="hero-panel">
-          <div className="hero-panel-head">
-            <div>
-              <h2 id="lib-h" className="title-l">
-                The video library today
-              </h2>
-              <p className="body-s muted">
-                {feed?.runDate
-                  ? // Counts every video first seen that day, not just the last run's additions.
-                    `Updated ${longDate(feed.runDate)}. ${today.length} new, ${videos.length} in total.`
-                  : "The first daily update hasn't run yet."}
-              </p>
-            </div>
-            <Link to="/about" className="icon-btn state" aria-label="How videos are chosen">
-              <Icon name="info" />
-            </Link>
-          </div>
-          <Ladder videos={videos} runDate={feed?.runDate ?? null} />
-          <p className="body-s muted ladder-legend">
-            <span className="ladder-dot static" aria-hidden="true" /> grew today. Pick any cell to watch.
+      <section className="section home-community" aria-labelledby="team-h">
+        <div>
+          <span className="kicker">Student-powered. Community-minded.</span>
+          <h2 id="team-h" className="display-s">
+            Your curiosity could help the whole campus.
+          </h2>
+          <p className="body-m muted measure">
+            Every course on the roadmap has a discussion board. Share what worked, ask before you pay for an exam, and recommend the
+            videos that taught you most. No account needed.
           </p>
         </div>
+        <Link to="/team" className="btn outlined state">
+          Join the AI Team
+          <Icon name="north_east" />
+        </Link>
       </section>
 
       <section className="section" aria-labelledby="today-h">
         <div className="section-head">
           <div>
-            <h2 id="today-h" className="headline-m">
+            <h2 id="today-h" className="headline-l">
               {today.length ? "New today" : "Top picks"}
             </h2>
             <p className="body-m muted">
-              {today.length
-                ? "Picked up by this morning's run and ranked for teaching value, not hype."
+              {feed?.runDate
+                ? // Counts every video first seen that day, not just the last run's additions.
+                  `From the video library, updated ${longDate(feed.runDate)}: ${today.length} new, ${videos.length} in total, ranked for teaching value, not hype.`
                 : "The highest-rated videos in the library right now."}
             </p>
           </div>
-          <Link to={today.length ? "/watch?new=1" : "/watch"} className="btn text state">
-            See all
-          </Link>
+          <div className="section-links">
+            <Link to="/new" className="home-link label-l">
+              What's new on the Hub
+            </Link>
+            <Link to={today.length ? "/watch?new=1" : "/watch"} className="home-link label-l">
+              All videos
+              <Icon name="arrow_forward" size={18} />
+            </Link>
+          </div>
         </div>
         {picks.length ? (
           <div className="grid cols-videos">
@@ -368,43 +398,17 @@ export function Home() {
             <p className="body-m muted measure">
               The pipeline runs every morning in GitHub Actions. Until then, each lesson in Learn has hand-picked videos to start with.
             </p>
-            <Link to="/learn" className="btn tonal sm state">
+            <Link to="/learn/lessons" className="btn tonal sm state">
               Go to lessons
             </Link>
           </div>
         )}
       </section>
 
-      {trends.length > 0 && (
-        <section className="section" aria-labelledby="trends-h">
-          <div className="section-head">
-            <div>
-              <h2 id="trends-h" className="headline-m">
-                What's new in AI
-              </h2>
-              <p className="body-m muted">Launches, research, talks and news from the last three weeks, official channels first.</p>
-            </div>
-            <div className="section-links">
-              <Link to="/new" className="btn text state">
-                What's new on the Hub
-              </Link>
-              <Link to="/watch?tab=trends" className="btn text state">
-                All trends
-              </Link>
-            </div>
-          </div>
-          <div className="grid cols-videos">
-            {trends.slice(0, 3).map((t) => (
-              <TrendCard key={t.id} trend={t} />
-            ))}
-          </div>
-        </section>
-      )}
-
       <section className="section" aria-labelledby="faq-h">
         <div className="section-head">
           <div>
-            <h2 id="faq-h" className="headline-m">
+            <h2 id="faq-h" className="headline-l">
               Questions people ask about learning AI
             </h2>
             <p className="body-m muted">Quick answers, and where to go next.</p>

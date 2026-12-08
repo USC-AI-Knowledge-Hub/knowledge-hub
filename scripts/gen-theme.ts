@@ -21,6 +21,8 @@ import { clusters } from "../src/data/toolMap";
 
 const CARDINAL = "#990000";
 const GOLD = "#FFCC00";
+/** Warm paper: the hue of the neutrals, so surfaces read as cream stock and borders as pencil. */
+const PAPER_HUE = 100;
 
 /** Difficulty palette: hue families picked for meaning, then harmonized to cardinal. */
 const CUSTOM = {
@@ -169,9 +171,9 @@ function clusterVars(isDark: boolean, contrast: number): string[] {
 
 /**
  * Fidelity keeps cardinal true in primaryContainer. Three deliberate overrides:
- * secondary is a quiet cardinal-tinted neutral for selection states,
+ * secondary is a quiet warm beige for selection states,
  * tertiary is USC gold (the default would be a computed blue complement), and
- * neutrals are pulled down to a whisper of cardinal so surfaces read as paper,
+ * neutrals are a low-chroma warm paper hue so surfaces read as cream stock,
  * not pink.
  */
 function block(isDark: boolean, contrast: number): string[] {
@@ -183,10 +185,10 @@ function block(isDark: boolean, contrast: number): string[] {
     contrastLevel: contrast,
     isDark,
     specVersion: "2025",
-    secondaryPalette: TonalPalette.fromHueAndChroma(source.hue, 14),
+    secondaryPalette: TonalPalette.fromHueAndChroma(PAPER_HUE, 12),
     tertiaryPalette: TonalPalette.fromHueAndChroma(gold.hue, gold.chroma),
-    neutralPalette: TonalPalette.fromHueAndChroma(source.hue, 3),
-    neutralVariantPalette: TonalPalette.fromHueAndChroma(source.hue, 7),
+    neutralPalette: TonalPalette.fromHueAndChroma(PAPER_HUE, 3),
+    neutralVariantPalette: TonalPalette.fromHueAndChroma(PAPER_HUE, 7),
   });
   return [...schemeVars(scheme), ...customVars(isDark), ...greenVars(isDark, contrast), ...clusterVars(isDark, contrast)];
 }
