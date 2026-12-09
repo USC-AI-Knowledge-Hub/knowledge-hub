@@ -1,16 +1,103 @@
 {
- "generatedAt": "2026-12-08T19:29:35.435Z",
- "runDate": "2026-12-08",
+ "generatedAt": "2026-12-09T22:24:22.861Z",
+ "runDate": "2026-12-09",
  "mode": "api",
  "classifier": "heuristic",
  "stats": {
-  "candidates": 1167,
-  "kept": 574,
-  "added": 12,
+  "candidates": 1183,
+  "kept": 573,
+  "added": 10,
   "trends": 48,
   "talks": 60
  },
  "videos": [
+  {
+   "id": "qUVKp7LT0Y4",
+   "title": "NEW Gemini for Construction is Impressive (Full Guide)",
+   "channel": "Construction AI Accelerator",
+   "channelId": "UC0ZljuKyWa36CpHp972Hgqw",
+   "publishedAt": "2026-12-09T18:42:01Z",
+   "duration": 567,
+   "views": 378,
+   "likes": 17,
+   "tools": [
+    "gemini"
+   ],
+   "topics": [
+    "prompting"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 63,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0,
+   "comments": 0
+  },
+  {
+   "id": "mIIqpQvEkH8",
+   "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+   "channel": "freeCodeCamp.org",
+   "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
+   "publishedAt": "2026-12-09T17:29:20Z",
+   "duration": 11084,
+   "views": 39212,
+   "likes": 843,
+   "tools": [],
+   "topics": [
+    "agents",
+    "coding"
+   ],
+   "difficulty": "advanced",
+   "difficultySource": "heuristic",
+   "score": 84,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0.06,
+   "comments": 18
+  },
+  {
+   "id": "DEelesnFrsQ",
+   "title": "Neuralese Explained: Why AI Agents Would Skip English",
+   "channel": "Jason Lowe on AI",
+   "channelId": "UCCPudlL4CJltN2dpIco_3mQ",
+   "publishedAt": "2026-12-09T16:22:17Z",
+   "duration": 178,
+   "views": 2773,
+   "likes": 173,
+   "tools": [],
+   "topics": [
+    "agents",
+    "presenting"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 70,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0,
+   "comments": 9
+  },
+  {
+   "id": "M4AEsP5EX4Y",
+   "title": "Claude Code for Beginners: Full Tutorial",
+   "channel": "Luke Barousse",
+   "channelId": "UCLLw7jmFsvfIVaUFsLs8mlQ",
+   "publishedAt": "2026-12-09T13:00:08Z",
+   "duration": 2449,
+   "views": 7953,
+   "likes": 122,
+   "tools": [
+    "claude-code"
+   ],
+   "topics": [
+    "prompting",
+    "coding"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 68,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0.38,
+   "comments": 8
+  },
   {
    "id": "p_URTSQ23CA",
    "title": "Midjourney Tutorial: From Zero to Great Images",
@@ -18,46 +105,18 @@
    "channelId": "UC5AjsPc3RMAFEpc_35yVbuw",
    "publishedAt": "2026-12-08T18:00:14Z",
    "duration": 605,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "tools": [
     "midjourney"
    ],
-   "topics": [
-    "prompting",
-    "automation"
-   ],
+   "topics": [],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 35,
+   "score": 37,
    "firstSeen": "2026-12-08",
    "sentiment": 0,
    "comments": 0
-  },
-  {
-   "id": "YgfF2JhrOU0",
-   "title": "Don’t Buy an AI Course Before Watching This!",
-   "channel": "Ishan Sharma",
-   "channelId": "UCY6N8zZhs2V7gNTUxPuKWoQ",
-   "publishedAt": "2026-12-08T14:24:27Z",
-   "duration": 728,
-   "views": 10591,
-   "likes": 310,
-   "tools": [
-    "chatgpt"
-   ],
-   "topics": [
-    "multimodal",
-    "agents",
-    "prompting",
-    "coding"
-   ],
-   "difficulty": "intermediate",
-   "difficultySource": "heuristic",
-   "score": 72,
-   "firstSeen": "2026-12-08",
-   "sentiment": 0.2,
-   "comments": 10
   },
   {
    "id": "IkuyGV7D9UQ",
@@ -66,7 +125,7 @@
    "channelId": "UCgnr2Lkl1LZf0IOKRDAoJ2g",
    "publishedAt": "2026-12-08T05:00:09Z",
    "duration": 363,
-   "views": 330,
+   "views": 398,
    "likes": 3,
    "tools": [
     "cursor"
@@ -78,10 +137,32 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 51,
+   "score": 49,
    "firstSeen": "2026-12-08",
    "sentiment": 0,
    "comments": 1
+  },
+  {
+   "id": "GisFENhkUJ8",
+   "title": "How to Make a VIRAL Roblox Game With ONE Prompt (Claude AI Full Tutorial)",
+   "channel": "Yxii",
+   "channelId": "UCDHSuYNAX6y6bOIfLiUqcuQ",
+   "publishedAt": "2026-12-08T02:00:29Z",
+   "duration": 428,
+   "views": 16293,
+   "likes": 178,
+   "tools": [
+    "claude"
+   ],
+   "topics": [
+    "prompting"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 64,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0.06,
+   "comments": 16
   },
   {
    "id": "XkU0D_nMHM8",
@@ -90,7 +171,7 @@
    "channelId": "UCQUSg_8-U38WdMUzWh4GV9A",
    "publishedAt": "2026-12-07T18:06:53Z",
    "duration": 366,
-   "views": 375,
+   "views": 648,
    "likes": 40,
    "tools": [
     "pika"
@@ -112,21 +193,41 @@
    "channelId": "UCDltSF8JO91OitYpEEyVpWw",
    "publishedAt": "2026-12-07T18:06:33Z",
    "duration": 396,
-   "views": 5990,
-   "likes": 457,
+   "views": 12094,
+   "likes": 463,
+   "tools": [
+    "chatgpt"
+   ],
+   "topics": [],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 78,
+   "firstSeen": "2026-12-08",
+   "sentiment": 0.65,
+   "comments": 20
+  },
+  {
+   "id": "5QFm5Yyg9Wc",
+   "title": "How to Write Literature Review with AI in Minutes (0% AI Hallucinations)",
+   "channel": "Muhammad Irfan",
+   "channelId": "UCUjDQgufeSsHFRatlAuauQg",
+   "publishedAt": "2026-12-07T15:00:17Z",
+   "duration": 483,
+   "views": 3070,
+   "likes": 96,
    "tools": [
     "chatgpt"
    ],
    "topics": [
-    "prompting",
-    "automation"
+    "limits",
+    "research"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 79,
-   "firstSeen": "2026-12-08",
-   "sentiment": 0.65,
-   "comments": 20
+   "score": 68,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0.33,
+   "comments": 6
   },
   {
    "id": "ZMCwOIqCli8",
@@ -135,8 +236,8 @@
    "channelId": "UCtevzRsHEKhs-RK8pAqwSyQ",
    "publishedAt": "2026-12-07T12:00:37Z",
    "duration": 1987,
-   "views": 3113,
-   "likes": 33,
+   "views": 3846,
+   "likes": 39,
    "tools": [
     "claude-code"
    ],
@@ -148,7 +249,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 58,
+   "score": 57,
    "firstSeen": "2026-12-07",
    "sentiment": 0.5,
    "comments": 2
@@ -160,15 +261,15 @@
    "channelId": "UC16Hy0D3KBn9xeMyL7jQAjw",
    "publishedAt": "2026-12-07T11:07:31Z",
    "duration": 381,
-   "views": 4619,
-   "likes": 37,
+   "views": 5685,
+   "likes": 41,
    "tools": [
     "kling"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 57,
    "firstSeen": "2026-12-07",
    "sentiment": -0.25,
    "comments": 4
@@ -180,8 +281,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-12-07T08:00:13Z",
    "duration": 391,
-   "views": 40440,
-   "likes": 494,
+   "views": 58143,
+   "likes": 642,
    "tools": [
     "claude"
    ],
@@ -191,7 +292,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 82,
+   "score": 81,
    "firstSeen": "2026-12-07",
    "sentiment": 0.25,
    "comments": 16
@@ -203,19 +304,17 @@
    "channelId": "UClXAalunTPaX1YV185DWUeg",
    "publishedAt": "2026-12-07T07:51:53Z",
    "duration": 161,
-   "views": 23409,
-   "likes": 774,
+   "views": 27645,
+   "likes": 857,
    "tools": [
     "gemini"
    ],
    "topics": [
-    "agents",
-    "limits",
-    "research"
+    "agents"
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 58,
+   "score": 57,
    "firstSeen": "2026-12-07",
    "sentiment": 0,
    "comments": 5
@@ -227,8 +326,8 @@
    "channelId": "UCY6N8zZhs2V7gNTUxPuKWoQ",
    "publishedAt": "2026-12-06T15:51:13Z",
    "duration": 4008,
-   "views": 113177,
-   "likes": 1589,
+   "views": 135423,
+   "likes": 1820,
    "tools": [
     "claude",
     "gemini",
@@ -239,7 +338,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 72,
+   "score": 71,
    "firstSeen": "2026-12-07",
    "sentiment": 0.1,
    "comments": 20
@@ -251,15 +350,15 @@
    "channelId": "UCsvqVGtbbyHaMoevxPAq9Fg",
    "publishedAt": "2026-12-06T15:30:32Z",
    "duration": 1444,
-   "views": 4684,
-   "likes": 27,
+   "views": 4854,
+   "likes": 28,
    "tools": [],
    "topics": [
     "agents"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 55,
    "firstSeen": "2026-12-07",
    "sentiment": 0,
    "comments": 3
@@ -271,8 +370,8 @@
    "channelId": "UCWY245kx1bNwuxSqiSwdzxA",
    "publishedAt": "2026-12-06T15:20:03Z",
    "duration": 384,
-   "views": 1864,
-   "likes": 37,
+   "views": 3114,
+   "likes": 122,
    "tools": [
     "descript"
    ],
@@ -281,7 +380,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 66,
    "firstSeen": "2026-12-06",
    "sentiment": 0,
    "comments": 0
@@ -293,15 +392,18 @@
    "channelId": "UC-hxTcyMK6e8aKwZxMQ6rGA",
    "publishedAt": "2026-12-06T12:45:14Z",
    "duration": 547,
-   "views": 2944,
-   "likes": 54,
+   "views": 3352,
+   "likes": 58,
    "tools": [
     "suno"
    ],
-   "topics": [],
+   "topics": [
+    "prompting",
+    "presenting"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-12-07",
    "sentiment": 0.22,
    "comments": 9
@@ -313,8 +415,8 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-12-06T12:00:05Z",
    "duration": 444,
-   "views": 104467,
-   "likes": 1105,
+   "views": 110122,
+   "likes": 1180,
    "tools": [],
    "topics": [
     "llms",
@@ -322,7 +424,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 83,
+   "score": 82,
    "firstSeen": "2026-12-06",
    "sentiment": 0.22,
    "comments": 18
@@ -334,15 +436,15 @@
    "channelId": "UC0yHbz4OxdQFwmVX2BBQqLg",
    "publishedAt": "2026-12-05T17:38:37Z",
    "duration": 5729,
-   "views": 6353,
-   "likes": 126,
+   "views": 6820,
+   "likes": 141,
    "tools": [
     "higgsfield"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-12-07",
    "sentiment": 0.33,
    "comments": 3
@@ -354,7 +456,7 @@
    "channelId": "UC3s66E-whkRhoXgqwudksdQ",
    "publishedAt": "2026-12-05T16:00:39Z",
    "duration": 540,
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "tools": [
     "zapier"
@@ -374,15 +476,12 @@
    "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
    "publishedAt": "2026-12-05T14:46:03Z",
    "duration": 1767,
-   "views": 107842,
-   "likes": 2370,
+   "views": 126908,
+   "likes": 2729,
    "tools": [
     "higgsfield"
    ],
-   "topics": [
-    "multimodal",
-    "prompting"
-   ],
+   "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
    "score": 72,
@@ -417,8 +516,8 @@
    "channelId": "UCjzWsRM05uCgkSEELJZWciA",
    "publishedAt": "2026-12-05T14:00:00Z",
    "duration": 898,
-   "views": 8301,
-   "likes": 108,
+   "views": 8631,
+   "likes": 110,
    "tools": [
     "chatgpt",
     "claude",
@@ -426,12 +525,11 @@
    ],
    "topics": [
     "agents",
-    "coding",
     "automation"
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 60,
+   "score": 46,
    "firstSeen": "2026-12-05",
    "sentiment": 0,
    "comments": 3
@@ -443,7 +541,7 @@
    "channelId": "UCBYaqTVeO-oQW2AlmZVj-Fg",
    "publishedAt": "2026-12-05T08:52:34Z",
    "duration": 2900,
-   "views": 222,
+   "views": 228,
    "likes": 5,
    "tools": [
     "github-copilot"
@@ -451,7 +549,7 @@
    "topics": [],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 51,
+   "score": 50,
    "firstSeen": "2026-12-05",
    "sentiment": 0,
    "comments": 0
@@ -463,8 +561,8 @@
    "channelId": "UCelfWQr9sXVMTvBzviPGlFw",
    "publishedAt": "2026-12-04T18:47:44Z",
    "duration": 1639,
-   "views": 30413,
-   "likes": 348,
+   "views": 34081,
+   "likes": 377,
    "tools": [
     "claude-code"
    ],
@@ -475,7 +573,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 63,
+   "score": 62,
    "firstSeen": "2026-12-05",
    "sentiment": 0.33,
    "comments": 3
@@ -487,15 +585,15 @@
    "channelId": "UCuZX9eOIjKxQnF--t4eCe2Q",
    "publishedAt": "2026-12-04T18:43:11Z",
    "duration": 1519,
-   "views": 2464,
-   "likes": 63,
+   "views": 2744,
+   "likes": 71,
    "tools": [
     "adobe-firefly"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-12-05",
    "sentiment": 0.67,
    "comments": 3
@@ -507,15 +605,15 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-12-04T18:00:05Z",
    "duration": 316,
-   "views": 355939,
-   "likes": 4461,
+   "views": 387170,
+   "likes": 4729,
    "tools": [
     "chatgpt"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 86,
+   "score": 85,
    "firstSeen": "2026-12-05",
    "sentiment": 0.2,
    "comments": 20
@@ -527,8 +625,8 @@
    "channelId": "UCXjJHDUDF8vWVHiFq91qyfg",
    "publishedAt": "2026-12-04T16:34:17Z",
    "duration": 902,
-   "views": 3878,
-   "likes": 823,
+   "views": 4529,
+   "likes": 830,
    "tools": [
     "claude-code"
    ],
@@ -549,7 +647,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-12-04T16:15:00Z",
    "duration": 953,
-   "views": 33126,
+   "views": 38796,
    "tools": [
     "claude-code"
    ],
@@ -572,8 +670,8 @@
    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
    "publishedAt": "2026-12-04T15:25:01Z",
    "duration": 2441,
-   "views": 105110,
-   "likes": 1211,
+   "views": 111581,
+   "likes": 1277,
    "tools": [
     "claude-code"
    ],
@@ -583,7 +681,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 68,
+   "score": 67,
    "firstSeen": "2026-12-04",
    "sentiment": 0.13,
    "comments": 8
@@ -595,15 +693,15 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-12-04T15:00:34Z",
    "duration": 2092,
-   "views": 9567,
-   "likes": 97,
+   "views": 9821,
+   "likes": 102,
    "tools": [],
    "topics": [
     "agents"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 58,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 0
@@ -615,7 +713,7 @@
    "channelId": "UCT-e-F0_XApTBEQbtFM0Z6g",
    "publishedAt": "2026-12-04T14:00:33Z",
    "duration": 219,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "tools": [
     "copilot"
@@ -637,11 +735,14 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-12-04T13:54:19Z",
    "duration": 350,
-   "views": 24297,
+   "views": 31437,
    "tools": [
     "meshy"
    ],
-   "topics": [],
+   "topics": [
+    "prompting",
+    "coding"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
    "score": 65,
@@ -656,18 +757,15 @@
    "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
    "publishedAt": "2026-12-04T13:24:06Z",
    "duration": 913,
-   "views": 108348,
-   "likes": 782,
+   "views": 127786,
+   "likes": 861,
    "tools": [],
    "topics": [
-    "llms",
-    "agents",
-    "prompting",
-    "coding"
+    "agents"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 68,
+   "score": 67,
    "firstSeen": "2026-12-08",
    "sentiment": 0.2,
    "comments": 20
@@ -679,18 +777,17 @@
    "channelId": "UC2ojq-nuP8ceeHqiroeKhBA",
    "publishedAt": "2026-12-04T13:00:47Z",
    "duration": 1052,
-   "views": 63087,
-   "likes": 1096,
+   "views": 67354,
+   "likes": 1147,
    "tools": [
     "claude-code"
    ],
    "topics": [
-    "coding",
-    "automation"
+    "coding"
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 72,
+   "score": 71,
    "firstSeen": "2026-12-05",
    "sentiment": 0.4,
    "comments": 20
@@ -702,15 +799,15 @@
    "channelId": "UCWvQv9DA0IQkrqTD0vkQjUA",
    "publishedAt": "2026-12-04T10:01:18Z",
    "duration": 1251,
-   "views": 47698,
-   "likes": 1554,
+   "views": 53119,
+   "likes": 1605,
    "tools": [],
    "topics": [
     "prompting"
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 75,
+   "score": 73,
    "firstSeen": "2026-12-06",
    "sentiment": 0.25,
    "comments": 20
@@ -722,15 +819,15 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-12-04T08:00:18Z",
    "duration": 373,
-   "views": 28675,
-   "likes": 254,
+   "views": 30343,
+   "likes": 263,
    "tools": [
     "copilot"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 73,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 6
@@ -742,15 +839,15 @@
    "channelId": "UCHA_YWNcz4_NND9YCm9oKNA",
    "publishedAt": "2026-12-04T07:38:54Z",
    "duration": 1771,
-   "views": 497,
-   "likes": 16,
+   "views": 561,
+   "likes": 17,
    "tools": [
     "elevenlabs"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 55,
    "firstSeen": "2026-12-05",
    "sentiment": 0,
    "comments": 2
@@ -762,8 +859,8 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-12-04T07:00:38Z",
    "duration": 207,
-   "views": 9193,
-   "likes": 138,
+   "views": 9791,
+   "likes": 144,
    "tools": [
     "chatgpt"
    ],
@@ -784,8 +881,8 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-12-04T07:00:26Z",
    "duration": 196,
-   "views": 6867,
-   "likes": 106,
+   "views": 7262,
+   "likes": 109,
    "tools": [
     "chatgpt"
    ],
@@ -794,7 +891,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 76,
+   "score": 75,
    "firstSeen": "2026-12-04",
    "sentiment": 0.5,
    "comments": 8
@@ -806,8 +903,8 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-12-04T07:00:15Z",
    "duration": 194,
-   "views": 20461,
-   "likes": 230,
+   "views": 21017,
+   "likes": 232,
    "tools": [
     "chatgpt"
    ],
@@ -816,7 +913,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 73,
+   "score": 72,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 5
@@ -828,14 +925,13 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-12-04T07:00:10Z",
    "duration": 220,
-   "views": 57823,
-   "likes": 724,
+   "views": 61084,
+   "likes": 763,
    "tools": [
     "chatgpt"
    ],
    "topics": [
-    "chat-basics",
-    "coding"
+    "chat-basics"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
@@ -851,8 +947,8 @@
    "channelId": "UCDHSuYNAX6y6bOIfLiUqcuQ",
    "publishedAt": "2026-12-04T01:26:26Z",
    "duration": 507,
-   "views": 41425,
-   "likes": 531,
+   "views": 46229,
+   "likes": 576,
    "tools": [
     "claude"
    ],
@@ -861,7 +957,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 65,
+   "score": 64,
    "firstSeen": "2026-12-05",
    "sentiment": 0.05,
    "comments": 20
@@ -873,8 +969,8 @@
    "channelId": "UC5deKm1RRbcoUIuLuSCFprg",
    "publishedAt": "2026-12-03T19:44:52Z",
    "duration": 1620,
-   "views": 41149,
-   "likes": 856,
+   "views": 46316,
+   "likes": 940,
    "tools": [
     "claude-code"
    ],
@@ -895,7 +991,7 @@
    "channelId": "UCaNk22cLid93kifuVbVapcQ",
    "publishedAt": "2026-12-03T16:51:06Z",
    "duration": 611,
-   "views": 18682,
+   "views": 19965,
    "tools": [
     "gemini"
    ],
@@ -904,7 +1000,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 64,
+   "score": 63,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 2
@@ -916,7 +1012,7 @@
    "channelId": "UCn_rJDS87-2sGMWql_JqTdA",
    "publishedAt": "2026-12-03T15:23:46Z",
    "duration": 721,
-   "views": 678,
+   "views": 779,
    "likes": 10,
    "tools": [
     "adobe-firefly"
@@ -924,7 +1020,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 51,
+   "score": 49,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 2
@@ -936,8 +1032,8 @@
    "channelId": "UCUBqu_z5uP0AZhYtuyFZB3g",
    "publishedAt": "2026-12-03T14:41:39Z",
    "duration": 982,
-   "views": 5327,
-   "likes": 105,
+   "views": 5985,
+   "likes": 116,
    "tools": [
     "runway"
    ],
@@ -978,8 +1074,8 @@
    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
    "publishedAt": "2026-12-03T13:42:36Z",
    "duration": 2584,
-   "views": 304603,
-   "likes": 4164,
+   "views": 316850,
+   "likes": 4300,
    "tools": [
     "n8n"
    ],
@@ -1002,18 +1098,17 @@
    "channelId": "UCoAVxHBNK52DksuzSs5e4jw",
    "publishedAt": "2026-12-03T09:08:26Z",
    "duration": 1396,
-   "views": 2514,
+   "views": 2619,
    "likes": 37,
    "tools": [
     "higgsfield"
    ],
    "topics": [
-    "genai-basics",
-    "multimodal"
+    "genai-basics"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-12-07",
    "sentiment": 0.2,
    "comments": 5
@@ -1025,8 +1120,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-12-03T08:00:38Z",
    "duration": 717,
-   "views": 18794,
-   "likes": 209,
+   "views": 19709,
+   "likes": 215,
    "tools": [
     "claude"
    ],
@@ -1036,7 +1131,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 73,
+   "score": 72,
    "firstSeen": "2026-12-03",
    "sentiment": 0.06,
    "comments": 17
@@ -1048,7 +1143,7 @@
    "channelId": "UC_Gz-8R2G8jBs20ro9AL9hA",
    "publishedAt": "2026-12-02T20:45:02Z",
    "duration": 607,
-   "views": 468,
+   "views": 502,
    "likes": 4,
    "tools": [
     "copilot"
@@ -1070,8 +1165,8 @@
    "channelId": "UCkNhmae8tDUcSZIlnwzgSOw",
    "publishedAt": "2026-12-02T20:39:09Z",
    "duration": 409,
-   "views": 49822,
-   "likes": 1399,
+   "views": 49974,
+   "likes": 1396,
    "tools": [
     "elevenlabs"
    ],
@@ -1081,7 +1176,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 75,
+   "score": 74,
    "firstSeen": "2026-12-03",
    "sentiment": 0.55,
    "comments": 20
@@ -1093,7 +1188,7 @@
    "channelId": "UCm85VUgZyONBCie0rZIrguw",
    "publishedAt": "2026-12-02T20:28:15Z",
    "duration": 484,
-   "views": 893,
+   "views": 987,
    "likes": 9,
    "tools": [
     "elevenlabs"
@@ -1101,7 +1196,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 49,
+   "score": 48,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 1
@@ -1113,18 +1208,15 @@
    "channelId": "UCoy6cTJ7Tg0dqS-DI-_REsA",
    "publishedAt": "2026-12-02T19:19:00Z",
    "duration": 589,
-   "views": 59351,
-   "likes": 759,
+   "views": 63603,
+   "likes": 788,
    "tools": [
     "claude"
    ],
-   "topics": [
-    "prompting",
-    "coding"
-   ],
+   "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 67,
+   "score": 66,
    "firstSeen": "2026-12-03",
    "sentiment": 0.25,
    "comments": 8
@@ -1136,8 +1228,8 @@
    "channelId": "UC0yHbz4OxdQFwmVX2BBQqLg",
    "publishedAt": "2026-12-02T18:48:46Z",
    "duration": 1074,
-   "views": 16237,
-   "likes": 130,
+   "views": 21027,
+   "likes": 142,
    "tools": [
     "claude",
     "claude-code"
@@ -1161,7 +1253,7 @@
    "channelId": "UCdR7eGozLjafYMTd2BFnJaQ",
    "publishedAt": "2026-12-02T17:02:15Z",
    "duration": 818,
-   "views": 18203,
+   "views": 18865,
    "tools": [
     "higgsfield"
    ],
@@ -1170,7 +1262,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 63,
+   "score": 62,
    "firstSeen": "2026-12-03",
    "sentiment": 0.5,
    "comments": 2
@@ -1182,15 +1274,15 @@
    "channelId": "UClXAalunTPaX1YV185DWUeg",
    "publishedAt": "2026-12-02T15:29:00Z",
    "duration": 830,
-   "views": 70708,
-   "likes": 645,
+   "views": 71629,
+   "likes": 652,
    "tools": [
     "claude"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 65,
+   "score": 64,
    "firstSeen": "2026-12-04",
    "sentiment": 0.1,
    "comments": 20
@@ -1202,8 +1294,8 @@
    "channelId": "UCt4j-YechMCKZrp6KgiZSIw",
    "publishedAt": "2026-12-02T14:58:37Z",
    "duration": 1080,
-   "views": 42267,
-   "likes": 577,
+   "views": 46230,
+   "likes": 613,
    "tools": [],
    "topics": [
     "agents"
@@ -1222,15 +1314,16 @@
    "channelId": "UCmxKkv3HQUNbTCshLwwDu3g",
    "publishedAt": "2026-12-02T14:20:26Z",
    "duration": 168,
-   "views": 1483,
-   "likes": 23,
+   "views": 1512,
+   "likes": 24,
    "tools": [],
    "topics": [
-    "rag"
+    "rag",
+    "coding"
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 53,
+   "score": 52,
    "firstSeen": "2026-12-04",
    "sentiment": 0,
    "comments": 2
@@ -1242,15 +1335,15 @@
    "channelId": "UCeLvlbC754U6FyFQbKc0UnQ",
    "publishedAt": "2026-12-02T13:22:47Z",
    "duration": 4787,
-   "views": 50711,
-   "likes": 1019,
+   "views": 53793,
+   "likes": 1066,
    "tools": [],
    "topics": [
     "agents"
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 71,
+   "score": 70,
    "firstSeen": "2026-12-03",
    "sentiment": 0.43,
    "comments": 7
@@ -1262,7 +1355,7 @@
    "channelId": "UCcgaIJ0Y12mXD6VPct5VTeA",
    "publishedAt": "2026-12-02T12:00:30Z",
    "duration": 455,
-   "views": 5743,
+   "views": 5758,
    "likes": 130,
    "tools": [
     "kling"
@@ -1272,7 +1365,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 60,
+   "score": 59,
    "firstSeen": "2026-12-03",
    "sentiment": 0,
    "comments": 3
@@ -1284,15 +1377,15 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-12-02T08:00:15Z",
    "duration": 571,
-   "views": 13337,
-   "likes": 105,
+   "views": 14274,
+   "likes": 113,
    "tools": [
     "claude"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 70,
+   "score": 69,
    "firstSeen": "2026-12-04",
    "sentiment": 0.08,
    "comments": 12
@@ -1304,8 +1397,8 @@
    "channelId": "UCQM_HxoKmza1simMUchYfVA",
    "publishedAt": "2026-12-02T06:54:49Z",
    "duration": 909,
-   "views": 192295,
-   "likes": 1431,
+   "views": 202053,
+   "likes": 1438,
    "tools": [
     "claude"
    ],
@@ -1314,7 +1407,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 66,
+   "score": 65,
    "firstSeen": "2026-12-03",
    "sentiment": 0,
    "comments": 5
@@ -1336,7 +1429,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-12-02",
    "sentiment": 0,
    "comments": 0
@@ -1348,7 +1441,7 @@
    "channelId": "UCgoJjdR6-7AMu9fDitb6nVw",
    "publishedAt": "2026-12-01T19:07:37Z",
    "duration": 5669,
-   "views": 3389,
+   "views": 3495,
    "likes": 73,
    "tools": [
     "replit"
@@ -1358,7 +1451,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-12-02",
    "sentiment": 0,
    "comments": 4
@@ -1390,8 +1483,8 @@
    "channelId": "UCNHY_bgEFYj3bNc5r6t1qNw",
    "publishedAt": "2026-12-01T17:29:25Z",
    "duration": 845,
-   "views": 42147,
-   "likes": 320,
+   "views": 44441,
+   "likes": 330,
    "tools": [
     "claude"
    ],
@@ -1400,7 +1493,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 50,
+   "score": 49,
    "firstSeen": "2026-12-02",
    "sentiment": 0.4,
    "comments": 5
@@ -1412,8 +1505,8 @@
    "channelId": "UCVj9dwfXRmwyYmiWnk-qCCQ",
    "publishedAt": "2026-12-01T14:57:08Z",
    "duration": 481,
-   "views": 3587,
-   "likes": 101,
+   "views": 3728,
+   "likes": 104,
    "tools": [
     "claude-code"
    ],
@@ -1434,7 +1527,7 @@
    "channelId": "UCY8kgTLO7GitoKuxz4Cw3uQ",
    "publishedAt": "2026-12-01T14:00:31Z",
    "duration": 856,
-   "views": 12086,
+   "views": 12306,
    "likes": 186,
    "tools": [
     "meshy"
@@ -1442,7 +1535,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-12-03",
    "sentiment": 0.06,
    "comments": 16
@@ -1454,7 +1547,7 @@
    "channelId": "UC2_X9JyHWEPtSatHfVmglcA",
    "publishedAt": "2026-12-01T13:00:31Z",
    "duration": 243,
-   "views": 491,
+   "views": 495,
    "likes": 16,
    "tools": [],
    "topics": [
@@ -1462,7 +1555,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 55,
+   "score": 54,
    "firstSeen": "2026-12-02",
    "sentiment": 0,
    "comments": 0
@@ -1474,8 +1567,8 @@
    "channelId": "UCAp3b6zIvS8ct4yci-GwxIg",
    "publishedAt": "2026-12-01T11:00:27Z",
    "duration": 519,
-   "views": 63480,
-   "likes": 768,
+   "views": 66122,
+   "likes": 790,
    "tools": [
     "gemini"
    ],
@@ -1484,7 +1577,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 67,
+   "score": 66,
    "firstSeen": "2026-12-02",
    "sentiment": 0.33,
    "comments": 6
@@ -1496,7 +1589,7 @@
    "channelId": "UCEvsxF4Z12vwpwDUaU02yiA",
    "publishedAt": "2026-11-30T15:00:15Z",
    "duration": 411,
-   "views": 386,
+   "views": 392,
    "likes": 2,
    "tools": [
     "zapier"
@@ -1506,7 +1599,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 43,
+   "score": 42,
    "firstSeen": "2026-12-02",
    "sentiment": 0,
    "comments": 0
@@ -1518,8 +1611,8 @@
    "channelId": "UCiHVTkJtWSdc9N3h0nUGWLg",
    "publishedAt": "2026-11-30T13:30:08Z",
    "duration": 599,
-   "views": 3766,
-   "likes": 64,
+   "views": 3878,
+   "likes": 66,
    "tools": [
     "n8n"
    ],
@@ -1540,8 +1633,8 @@
    "channelId": "UCcJQ96WlEhJ0Ve0SLmU310Q",
    "publishedAt": "2026-11-30T13:00:36Z",
    "duration": 1351,
-   "views": 5462,
-   "likes": 49,
+   "views": 5894,
+   "likes": 53,
    "tools": [
     "cursor"
    ],
@@ -1562,8 +1655,8 @@
    "channelId": "UClXAalunTPaX1YV185DWUeg",
    "publishedAt": "2026-11-29T15:26:05Z",
    "duration": 1243,
-   "views": 178799,
-   "likes": 2271,
+   "views": 185069,
+   "likes": 2337,
    "tools": [
     "claude"
    ],
@@ -1582,8 +1675,8 @@
    "channelId": "UCXyUDRQ7UYrZQAe_TC-i4Xg",
    "publishedAt": "2026-11-29T14:27:10Z",
    "duration": 773,
-   "views": 535,
-   "likes": 10,
+   "views": 565,
+   "likes": 11,
    "tools": [
     "adobe-firefly"
    ],
@@ -1602,8 +1695,8 @@
    "channelId": "UC4JEKOK-3XpXO_BNmaxgCHQ",
    "publishedAt": "2026-11-29T13:30:30Z",
    "duration": 1075,
-   "views": 38153,
-   "likes": 429,
+   "views": 45009,
+   "likes": 493,
    "tools": [
     "copilot"
    ],
@@ -1615,7 +1708,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 64,
+   "score": 63,
    "firstSeen": "2026-12-02",
    "sentiment": 0.33,
    "comments": 9
@@ -1627,15 +1720,15 @@
    "channelId": "UCxXFH5nJmB9LhIHEZ0b_U_g",
    "publishedAt": "2026-11-29T13:00:39Z",
    "duration": 392,
-   "views": 4578,
-   "likes": 269,
+   "views": 4648,
+   "likes": 271,
    "tools": [
     "tripo"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 66,
+   "score": 65,
    "firstSeen": "2026-12-04",
    "sentiment": 0.21,
    "comments": 19
@@ -1647,7 +1740,7 @@
    "channelId": "UCLw78juKiPI8YjpSK7sJ_eg",
    "publishedAt": "2026-11-29T07:46:56Z",
    "duration": 993,
-   "views": 4353,
+   "views": 4383,
    "likes": 47,
    "tools": [
     "perplexity"
@@ -1655,7 +1748,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 53,
+   "score": 52,
    "firstSeen": "2026-11-29",
    "sentiment": 0,
    "comments": 0
@@ -1667,7 +1760,7 @@
    "channelId": "UCiXWW08nfh0-5JfU8PUOmYQ",
    "publishedAt": "2026-11-29T02:16:26Z",
    "duration": 467,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "tools": [
     "descript"
@@ -1687,15 +1780,18 @@
    "channelId": "UCwgS-By8lgsG1WF47nqvLrA",
    "publishedAt": "2026-11-28T15:48:23Z",
    "duration": 215,
-   "views": 7318,
+   "views": 7365,
    "likes": 501,
    "tools": [
     "kling"
    ],
-   "topics": [],
+   "topics": [
+    "prompting",
+    "coding"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 65,
+   "score": 64,
    "firstSeen": "2026-11-28",
    "sentiment": 0,
    "comments": 2
@@ -1707,7 +1803,7 @@
    "channelId": "UCZ3KGRwOA_uONNE_6VGG2bA",
    "publishedAt": "2026-11-28T15:06:31Z",
    "duration": 597,
-   "views": 37586,
+   "views": 38434,
    "tools": [],
    "topics": [
     "agents",
@@ -1727,15 +1823,15 @@
    "channelId": "UCjzWsRM05uCgkSEELJZWciA",
    "publishedAt": "2026-11-28T14:00:17Z",
    "duration": 481,
-   "views": 49619,
-   "likes": 600,
+   "views": 50388,
+   "likes": 604,
    "tools": [
     "gemini"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 60,
    "firstSeen": "2026-11-28",
    "sentiment": 0.75,
    "comments": 4
@@ -1769,16 +1865,12 @@
    "channelId": "UCUjDQgufeSsHFRatlAuauQg",
    "publishedAt": "2026-11-28T13:49:08Z",
    "duration": 978,
-   "views": 14807,
-   "likes": 229,
+   "views": 15490,
+   "likes": 234,
    "tools": [
     "claude"
    ],
-   "topics": [
-    "chat-basics",
-    "research",
-    "automation"
-   ],
+   "topics": [],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
    "score": 58,
@@ -1793,8 +1885,8 @@
    "channelId": "UCaMgVy3LRuJpTfvkq6z8NtA",
    "publishedAt": "2026-11-28T08:29:16Z",
    "duration": 472,
-   "views": 6004,
-   "likes": 67,
+   "views": 6316,
+   "likes": 72,
    "tools": [],
    "topics": [
     "rag",
@@ -1835,7 +1927,7 @@
    "channelId": "UCICnxPFcVpogxFPSIkF3DoA",
    "publishedAt": "2026-11-28T01:57:45Z",
    "duration": 277,
-   "views": 305,
+   "views": 311,
    "likes": 5,
    "tools": [
     "elevenlabs"
@@ -1843,7 +1935,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 45,
+   "score": 44,
    "firstSeen": "2026-11-30",
    "sentiment": 1,
    "comments": 1
@@ -1855,8 +1947,8 @@
    "channelId": "UCO59_5OmxcBkKfG412X9uiw",
    "publishedAt": "2026-11-27T23:55:14Z",
    "duration": 368,
-   "views": 17946,
-   "likes": 1025,
+   "views": 22247,
+   "likes": 1246,
    "tools": [],
    "topics": [
     "presenting"
@@ -1875,8 +1967,8 @@
    "channelId": "UCJZ7zr9a6AT6STkyOFztgiQ",
    "publishedAt": "2026-11-27T21:14:36Z",
    "duration": 1573,
-   "views": 64663,
-   "likes": 1957,
+   "views": 70634,
+   "likes": 2140,
    "tools": [
     "claude"
    ],
@@ -1895,8 +1987,8 @@
    "channelId": "UCXjJHDUDF8vWVHiFq91qyfg",
    "publishedAt": "2026-11-27T14:48:07Z",
    "duration": 767,
-   "views": 2588,
-   "likes": 595,
+   "views": 2637,
+   "likes": 596,
    "tools": [
     "claude-code"
    ],
@@ -1917,8 +2009,8 @@
    "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
    "publishedAt": "2026-11-27T09:55:37Z",
    "duration": 650,
-   "views": 300351,
-   "likes": 4373,
+   "views": 316996,
+   "likes": 4583,
    "tools": [
     "claude-code"
    ],
@@ -1940,7 +2032,7 @@
    "channelId": "UC4ay94l73_FLJ_WJkIqLnSw",
    "publishedAt": "2026-11-27T07:20:56Z",
    "duration": 591,
-   "views": 3483,
+   "views": 3501,
    "likes": 62,
    "tools": [
     "notebooklm"
@@ -1979,8 +2071,8 @@
    "channelId": "UCXNK0IHTX0BoktdtKjqIWoA",
    "publishedAt": "2026-11-26T15:00:00Z",
    "duration": 1024,
-   "views": 52923,
-   "likes": 1141,
+   "views": 54021,
+   "likes": 1164,
    "tools": [
     "seedance"
    ],
@@ -1989,7 +2081,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 64,
+   "score": 63,
    "firstSeen": "2026-11-26",
    "sentiment": 1,
    "comments": 3
@@ -2001,8 +2093,8 @@
    "channelId": "UCiHVTkJtWSdc9N3h0nUGWLg",
    "publishedAt": "2026-11-26T14:00:14Z",
    "duration": 526,
-   "views": 7202,
-   "likes": 126,
+   "views": 7386,
+   "likes": 129,
    "tools": [
     "n8n"
    ],
@@ -2012,7 +2104,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 58,
    "firstSeen": "2026-11-29",
    "sentiment": 0.33,
    "comments": 6
@@ -2024,15 +2116,15 @@
    "channelId": "UCXaOCH5VB0s-fZAzFFFE5nA",
    "publishedAt": "2026-11-26T13:30:06Z",
    "duration": 179,
-   "views": 2852,
-   "likes": 120,
+   "views": 2884,
+   "likes": 121,
    "tools": [],
    "topics": [
     "data"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 60,
    "firstSeen": "2026-12-05",
    "sentiment": 0.33,
    "comments": 3
@@ -2044,7 +2136,7 @@
    "channelId": "UCg_jCDmpxYbwv6PIikLUe-Q",
    "publishedAt": "2026-11-26T13:10:12Z",
    "duration": 160,
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "tools": [
     "quillbot"
@@ -2052,7 +2144,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 36,
+   "score": 35,
    "firstSeen": "2026-11-26",
    "sentiment": 0,
    "comments": 0,
@@ -2065,7 +2157,7 @@
    "channelId": "UCtevzRsHEKhs-RK8pAqwSyQ",
    "publishedAt": "2026-11-26T12:01:28Z",
    "duration": 1049,
-   "views": 10188,
+   "views": 10478,
    "likes": 99,
    "tools": [
     "n8n"
@@ -2076,7 +2168,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-11-26",
    "sentiment": 0.5,
    "comments": 2
@@ -2096,7 +2188,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 33,
+   "score": 32,
    "firstSeen": "2026-11-26",
    "sentiment": 0,
    "comments": 0
@@ -2108,8 +2200,8 @@
    "channelId": "UCgscS8mBsQZ5sFRkJIFWD7Q",
    "publishedAt": "2026-11-26T03:09:23Z",
    "duration": 347,
-   "views": 228450,
-   "likes": 2433,
+   "views": 252005,
+   "likes": 2619,
    "tools": [
     "claude"
    ],
@@ -2131,8 +2223,8 @@
    "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
    "publishedAt": "2026-11-25T20:00:15Z",
    "duration": 256,
-   "views": 41928,
-   "likes": 596,
+   "views": 42329,
+   "likes": 604,
    "tools": [
     "gemini"
    ],
@@ -2145,36 +2237,13 @@
    "comments": 14
   },
   {
-   "id": "pXro0-ijFhM",
-   "title": "How To Turn a GPT 6.2 Astra + Sol Swarm Into Your Own 3D Studio",
-   "channel": "Chase AI",
-   "channelId": "UCoy6cTJ7Tg0dqS-DI-_REsA",
-   "publishedAt": "2026-11-25T18:02:43Z",
-   "duration": 852,
-   "views": 95293,
-   "likes": 1116,
-   "tools": [
-    "claude-code"
-   ],
-   "topics": [
-    "agents",
-    "coding"
-   ],
-   "difficulty": "advanced",
-   "difficultySource": "heuristic",
-   "score": 64,
-   "firstSeen": "2026-12-08",
-   "sentiment": 0.2,
-   "comments": 20
-  },
-  {
    "id": "UpMK-RCPKCs",
    "title": "Perplexity AI Tutorial 2026: Research Faster With Real Sources",
    "channel": "AI Made Simple with Ibrahim Elsayed",
    "channelId": "UCos5bLwwqJu3a9uixHiTItA",
    "publishedAt": "2026-11-25T17:00:06Z",
    "duration": 670,
-   "views": 68,
+   "views": 70,
    "likes": 1,
    "tools": [
     "perplexity"
@@ -2194,7 +2263,7 @@
    "channelId": "UCdR7eGozLjafYMTd2BFnJaQ",
    "publishedAt": "2026-11-25T16:11:11Z",
    "duration": 720,
-   "views": 134861,
+   "views": 141029,
    "tools": [
     "chatgpt"
    ],
@@ -2213,7 +2282,7 @@
    "channelId": "UCGQ2e-iocKJn9tVEnO_OQbg",
    "publishedAt": "2026-11-25T15:35:25Z",
    "duration": 512,
-   "views": 30645,
+   "views": 31054,
    "tools": [
     "claude-code"
    ],
@@ -2223,7 +2292,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 60,
    "firstSeen": "2026-11-25",
    "sentiment": 0,
    "comments": 1
@@ -2235,7 +2304,7 @@
    "channelId": "UCg60QRUSvLZMF4zHv2ajBqA",
    "publishedAt": "2026-11-25T15:07:51Z",
    "duration": 1113,
-   "views": 3741,
+   "views": 3818,
    "likes": 98,
    "tools": [
     "higgsfield"
@@ -2255,7 +2324,7 @@
    "channelId": "UCSN7QVDxygun1gXHgtPYD9Q",
    "publishedAt": "2026-11-25T15:07:44Z",
    "duration": 399,
-   "views": 65590,
+   "views": 65626,
    "likes": 770,
    "tools": [
     "chatgpt"
@@ -2263,7 +2332,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 67,
+   "score": 66,
    "firstSeen": "2026-11-26",
    "sentiment": 0.65,
    "comments": 20
@@ -2275,8 +2344,8 @@
    "channelId": "UClXAalunTPaX1YV185DWUeg",
    "publishedAt": "2026-11-25T15:05:45Z",
    "duration": 1024,
-   "views": 164674,
-   "likes": 1608,
+   "views": 165794,
+   "likes": 1614,
    "tools": [],
    "topics": [
     "agents"
@@ -2295,8 +2364,8 @@
    "channelId": "UCjzWsRM05uCgkSEELJZWciA",
    "publishedAt": "2026-11-25T14:00:57Z",
    "duration": 581,
-   "views": 227285,
-   "likes": 2235,
+   "views": 232132,
+   "likes": 2265,
    "tools": [
     "gemini"
    ],
@@ -2305,7 +2374,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 70,
+   "score": 69,
    "firstSeen": "2026-11-25",
    "sentiment": 0.57,
    "comments": 7
@@ -2317,15 +2386,15 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-11-25T14:00:28Z",
    "duration": 170,
-   "views": 48127,
-   "likes": 612,
+   "views": 48426,
+   "likes": 614,
    "tools": [
     "chatgpt"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 72,
+   "score": 71,
    "firstSeen": "2026-11-25",
    "sentiment": 0,
    "comments": 14
@@ -2337,8 +2406,8 @@
    "channelId": "UCesguRPi-VQ4tJEHVOfMumg",
    "publishedAt": "2026-11-25T10:30:26Z",
    "duration": 665,
-   "views": 324383,
-   "likes": 8188,
+   "views": 332478,
+   "likes": 8339,
    "tools": [
     "gemini"
    ],
@@ -2357,8 +2426,8 @@
    "channelId": "UC2W4eGqCpFuKwKnAX9eLlpA",
    "publishedAt": "2026-11-25T09:12:41Z",
    "duration": 242,
-   "views": 9850,
-   "likes": 167,
+   "views": 9914,
+   "likes": 168,
    "tools": [
     "seedance"
    ],
@@ -2367,7 +2436,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 56,
+   "score": 55,
    "firstSeen": "2026-11-26",
    "sentiment": 0,
    "comments": 10
@@ -2379,7 +2448,7 @@
    "channelId": "UCr764KJPRkGqHtSAYGnq3Ew",
    "publishedAt": "2026-11-25T08:57:20Z",
    "duration": 721,
-   "views": 4363,
+   "views": 4380,
    "likes": 21,
    "tools": [
     "seedance"
@@ -2387,7 +2456,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 50,
+   "score": 49,
    "firstSeen": "2026-11-26",
    "sentiment": 0.13,
    "comments": 8
@@ -2399,7 +2468,7 @@
    "channelId": "UCwZbxd4AD1LLBad-5SV_dGw",
    "publishedAt": "2026-11-25T06:26:37Z",
    "duration": 539,
-   "views": 195737,
+   "views": 196092,
    "tools": [
     "chatgpt"
    ],
@@ -2415,34 +2484,14 @@
    "comments": 5
   },
   {
-   "id": "u5wtC0HSkOo",
-   "title": "Gamma 5 AI Tutorial – Create Professional Presentations in Minutes",
-   "channel": "Money4Life",
-   "channelId": "UC0LsRSf6q1V3gUDcayTDMhg",
-   "publishedAt": "2026-11-25T03:17:09Z",
-   "duration": 215,
-   "views": 2153,
-   "tools": [],
-   "topics": [
-    "agents",
-    "presenting"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 52,
-   "firstSeen": "2026-12-08",
-   "sentiment": 0,
-   "comments": 1
-  },
-  {
    "id": "7OVjG3eDY7c",
    "title": "Every Gemini Model & Plan Explained: Don't Waste Your Money!",
    "channel": "Evan Burger",
    "channelId": "UCP5kzvp_AUuNLdCFWoQjLFw",
    "publishedAt": "2026-11-25T01:15:22Z",
    "duration": 518,
-   "views": 83042,
-   "likes": 657,
+   "views": 84689,
+   "likes": 674,
    "tools": [
     "gemini"
    ],
@@ -2461,8 +2510,8 @@
    "channelId": "UC2vFDuD4KUxbtQKnprKDQRQ",
    "publishedAt": "2026-11-24T17:10:53Z",
    "duration": 378,
-   "views": 9397,
-   "likes": 431,
+   "views": 10145,
+   "likes": 430,
    "tools": [
     "chatgpt",
     "kling"
@@ -2508,7 +2557,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-11-24T16:11:31Z",
    "duration": 777,
-   "views": 214695,
+   "views": 227966,
    "tools": [
     "claude"
    ],
@@ -2529,15 +2578,15 @@
    "channelId": "UC0T6MVd3wQDB5ICAe45OxaQ",
    "publishedAt": "2026-11-24T15:00:38Z",
    "duration": 569,
-   "views": 9332,
-   "likes": 115,
+   "views": 9511,
+   "likes": 117,
    "tools": [
     "claude"
    ],
    "topics": [],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-11-24",
    "sentiment": 0,
    "comments": 1
@@ -2549,8 +2598,8 @@
    "channelId": "UCXjJHDUDF8vWVHiFq91qyfg",
    "publishedAt": "2026-11-24T14:17:06Z",
    "duration": 739,
-   "views": 6899,
-   "likes": 610,
+   "views": 7045,
+   "likes": 612,
    "tools": [
     "claude-code"
    ],
@@ -2559,7 +2608,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 63,
+   "score": 62,
    "firstSeen": "2026-11-24",
    "sentiment": 0,
    "comments": 0
@@ -2571,8 +2620,8 @@
    "channelId": "UCnpBg7yqNauHtlNSpOl5-cg",
    "publishedAt": "2026-11-24T14:00:07Z",
    "duration": 1037,
-   "views": 275524,
-   "likes": 3900,
+   "views": 287247,
+   "likes": 4030,
    "tools": [
     "gemini"
    ],
@@ -2581,7 +2630,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 69,
+   "score": 68,
    "firstSeen": "2026-11-24",
    "sentiment": 0.29,
    "comments": 7
@@ -2593,16 +2642,14 @@
    "channelId": "UCFgnrkpWLcGjSWDucCHhTmQ",
    "publishedAt": "2026-11-24T13:54:50Z",
    "duration": 672,
-   "views": 42524,
+   "views": 42740,
    "tools": [
     "higgsfield"
    ],
-   "topics": [
-    "multimodal"
-   ],
+   "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 66,
+   "score": 65,
    "firstSeen": "2026-11-29",
    "sentiment": 0.42,
    "comments": 12
@@ -2614,15 +2661,17 @@
    "channelId": "UCT_QjKWWJX40J1Rg61PAB_Q",
    "publishedAt": "2026-11-24T12:59:31Z",
    "duration": 330,
-   "views": 12154,
-   "likes": 1027,
+   "views": 12346,
+   "likes": 1029,
    "tools": [
     "tripo"
    ],
-   "topics": [],
+   "topics": [
+    "prompting"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 65,
+   "score": 64,
    "firstSeen": "2026-11-25",
    "sentiment": 0.25,
    "comments": 4
@@ -2634,11 +2683,13 @@
    "channelId": "UC-YGaGkNY-aiWs_-ZdcjG1w",
    "publishedAt": "2026-11-24T12:54:00Z",
    "duration": 500,
-   "views": 1197,
+   "views": 1209,
    "tools": [
     "tripo"
    ],
-   "topics": [],
+   "topics": [
+    "prompting"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
    "score": 49,
@@ -2653,15 +2704,15 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-11-24T12:00:16Z",
    "duration": 522,
-   "views": 24805,
-   "likes": 306,
+   "views": 24921,
+   "likes": 307,
    "tools": [],
    "topics": [
     "agents"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 72,
+   "score": 71,
    "firstSeen": "2026-11-24",
    "sentiment": 0.31,
    "comments": 13
@@ -2673,8 +2724,8 @@
    "channelId": "UCO66zvpQorlNfs_7hFCfmaw",
    "publishedAt": "2026-11-24T11:30:35Z",
    "duration": 1071,
-   "views": 7496,
-   "likes": 71,
+   "views": 7677,
+   "likes": 74,
    "tools": [
     "claude-code"
    ],
@@ -2683,7 +2734,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 52,
+   "score": 51,
    "firstSeen": "2026-11-24",
    "sentiment": 0.5,
    "comments": 2
@@ -2695,8 +2746,8 @@
    "channelId": "UCAp3b6zIvS8ct4yci-GwxIg",
    "publishedAt": "2026-11-24T11:00:12Z",
    "duration": 565,
-   "views": 75602,
-   "likes": 1017,
+   "views": 77034,
+   "likes": 1036,
    "tools": [
     "gemini"
    ],
@@ -2717,8 +2768,8 @@
    "channelId": "UCzd4ZN716evEjtbJERBMTfg",
    "publishedAt": "2026-11-24T10:54:59Z",
    "duration": 766,
-   "views": 46286,
-   "likes": 354,
+   "views": 47301,
+   "likes": 359,
    "tools": [],
    "topics": [
     "agents"
@@ -2737,7 +2788,7 @@
    "channelId": "UCYqxnCFtaC4-iC_bwt2bRLg",
    "publishedAt": "2026-11-23T20:19:56Z",
    "duration": 164,
-   "views": 2839,
+   "views": 2887,
    "likes": 55,
    "tools": [
     "perplexity"
@@ -2745,7 +2796,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 52,
+   "score": 51,
    "firstSeen": "2026-11-27",
    "sentiment": 0,
    "comments": 0
@@ -2757,8 +2808,8 @@
    "channelId": "UC0yHbz4OxdQFwmVX2BBQqLg",
    "publishedAt": "2026-11-23T15:04:45Z",
    "duration": 4910,
-   "views": 66805,
-   "likes": 514,
+   "views": 68398,
+   "likes": 522,
    "tools": [
     "claude-code"
    ],
@@ -2780,8 +2831,8 @@
    "channelId": "UCuA1LgaY5O-kCBPZfjhIx9g",
    "publishedAt": "2026-11-23T15:00:37Z",
    "duration": 391,
-   "views": 121653,
-   "likes": 1278,
+   "views": 133280,
+   "likes": 1400,
    "tools": [
     "claude-code"
    ],
@@ -2802,7 +2853,7 @@
    "channelId": "UCHmHArCmVxL5YocmiWL2mhQ",
    "publishedAt": "2026-11-23T14:29:39Z",
    "duration": 469,
-   "views": 47089,
+   "views": 50907,
    "tools": [
     "meshy"
    ],
@@ -2821,8 +2872,8 @@
    "channelId": "UCY6N8zZhs2V7gNTUxPuKWoQ",
    "publishedAt": "2026-11-23T13:43:09Z",
    "duration": 907,
-   "views": 251026,
-   "likes": 3401,
+   "views": 258477,
+   "likes": 3520,
    "tools": [
     "claude-code"
    ],
@@ -2831,7 +2882,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 67,
+   "score": 66,
    "firstSeen": "2026-11-23",
    "sentiment": 0.2,
    "comments": 10
@@ -2843,8 +2894,8 @@
    "channelId": "UC7_OGRP8BYvtGB8eZdPG6Ng",
    "publishedAt": "2026-11-23T13:30:14Z",
    "duration": 855,
-   "views": 9263,
-   "likes": 145,
+   "views": 9462,
+   "likes": 146,
    "tools": [
     "github-copilot"
    ],
@@ -2863,7 +2914,7 @@
    "channelId": "UCuWZvXIeoDzZKCzpTuC5krQ",
    "publishedAt": "2026-11-23T13:30:09Z",
    "duration": 3707,
-   "views": 2912,
+   "views": 2924,
    "likes": 55,
    "tools": [
     "chatgpt"
@@ -2873,7 +2924,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-11-23",
    "sentiment": 0.5,
    "comments": 8
@@ -2885,7 +2936,7 @@
    "channelId": "UCnsOaLzJt1C6yIGrTcXuQ4g",
    "publishedAt": "2026-11-23T12:57:09Z",
    "duration": 317,
-   "views": 28132,
+   "views": 28194,
    "likes": 381,
    "tools": [
     "kling"
@@ -2907,7 +2958,7 @@
    "channelId": "UCcF1OmRiZFXJW_1sAPqeBWA",
    "publishedAt": "2026-11-23T11:30:25Z",
    "duration": 366,
-   "views": 49460,
+   "views": 49470,
    "likes": 370,
    "tools": [
     "kling"
@@ -2917,7 +2968,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 60,
    "firstSeen": "2026-12-05",
    "sentiment": 0.38,
    "comments": 8
@@ -2929,8 +2980,8 @@
    "channelId": "UCJ8YUcoCnwb-Efxav0q0_sg",
    "publishedAt": "2026-11-23T09:19:36Z",
    "duration": 663,
-   "views": 8263,
-   "likes": 141,
+   "views": 8359,
+   "likes": 142,
    "tools": [
     "google-flow"
    ],
@@ -2951,8 +3002,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-11-23T08:00:06Z",
    "duration": 664,
-   "views": 99113,
-   "likes": 863,
+   "views": 103609,
+   "likes": 902,
    "tools": [
     "chatgpt"
    ],
@@ -2962,7 +3013,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 72,
+   "score": 71,
    "firstSeen": "2026-11-23",
    "sentiment": 0,
    "comments": 5
@@ -2974,8 +3025,8 @@
    "channelId": "UCM9m0IcqjFufFbNNSdIb_Kg",
    "publishedAt": "2026-11-23T07:36:16Z",
    "duration": 2153,
-   "views": 32259,
-   "likes": 726,
+   "views": 32686,
+   "likes": 731,
    "tools": [
     "seedance"
    ],
@@ -2984,7 +3035,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-11-28",
    "sentiment": 0.05,
    "comments": 20
@@ -2996,8 +3047,8 @@
    "channelId": "UCc5-Xb17fw1I0EOoIuzN2xw",
    "publishedAt": "2026-11-23T01:19:44Z",
    "duration": 1595,
-   "views": 6329,
-   "likes": 110,
+   "views": 6464,
+   "likes": 111,
    "tools": [],
    "topics": [
     "agents",
@@ -3018,7 +3069,7 @@
    "channelId": "UCXjJHDUDF8vWVHiFq91qyfg",
    "publishedAt": "2026-11-22T16:58:02Z",
    "duration": 803,
-   "views": 9322,
+   "views": 9460,
    "likes": 594,
    "tools": [
     "claude-code"
@@ -3028,7 +3079,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 70,
+   "score": 69,
    "firstSeen": "2026-11-24",
    "sentiment": 0.65,
    "comments": 20
@@ -3040,8 +3091,8 @@
    "channelId": "UCkNhmae8tDUcSZIlnwzgSOw",
    "publishedAt": "2026-11-22T16:48:53Z",
    "duration": 570,
-   "views": 50672,
-   "likes": 1435,
+   "views": 50708,
+   "likes": 1434,
    "tools": [
     "elevenlabs"
    ],
@@ -3060,7 +3111,7 @@
    "channelId": "UCAIrvLzg19ny6ymCUjQ0Txg",
    "publishedAt": "2026-11-22T16:09:04Z",
    "duration": 922,
-   "views": 36658,
+   "views": 37160,
    "tools": [
     "notebooklm"
    ],
@@ -3070,7 +3121,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 58,
    "firstSeen": "2026-11-23",
    "sentiment": -0.14,
    "comments": 7
@@ -3082,8 +3133,8 @@
    "channelId": "UC2LUqhg0ZqCTPeBbP7rEUlw",
    "publishedAt": "2026-11-22T15:44:31Z",
    "duration": 603,
-   "views": 7030,
-   "likes": 287,
+   "views": 7182,
+   "likes": 293,
    "tools": [
     "midjourney"
    ],
@@ -3102,7 +3153,7 @@
    "channelId": "UCdR7eGozLjafYMTd2BFnJaQ",
    "publishedAt": "2026-11-22T14:55:12Z",
    "duration": 917,
-   "views": 119149,
+   "views": 121966,
    "tools": [
     "seedance"
    ],
@@ -3121,8 +3172,8 @@
    "channelId": "UCA1XEbpgIcieDubVpZ0iPMg",
    "publishedAt": "2026-11-22T08:00:24Z",
    "duration": 935,
-   "views": 9149,
-   "likes": 171,
+   "views": 9206,
+   "likes": 173,
    "tools": [
     "suno"
    ],
@@ -3141,8 +3192,8 @@
    "channelId": "UCFeFVytEkT8kaqPCJZGFswg",
    "publishedAt": "2026-11-21T14:45:00Z",
    "duration": 1004,
-   "views": 169950,
-   "likes": 2326,
+   "views": 172510,
+   "likes": 2360,
    "tools": [
     "claude"
    ],
@@ -3163,8 +3214,8 @@
    "channelId": "UCZknyXD-6tETm9aN8GQCi8g",
    "publishedAt": "2026-11-21T12:51:39Z",
    "duration": 1867,
-   "views": 232529,
-   "likes": 2778,
+   "views": 237780,
+   "likes": 2841,
    "tools": [
     "claude"
    ],
@@ -3183,8 +3234,8 @@
    "channelId": "UCuSvB3AONanUmot8A--IUCg",
    "publishedAt": "2026-11-21T12:42:07Z",
    "duration": 2322,
-   "views": 7911,
-   "likes": 188,
+   "views": 8055,
+   "likes": 190,
    "tools": [
     "claude-code"
    ],
@@ -3193,7 +3244,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-11-26",
    "sentiment": 0.56,
    "comments": 9
@@ -3205,8 +3256,8 @@
    "channelId": "UCc5-Xb17fw1I0EOoIuzN2xw",
    "publishedAt": "2026-11-21T12:30:30Z",
    "duration": 726,
-   "views": 9907,
-   "likes": 127,
+   "views": 10100,
+   "likes": 132,
    "tools": [],
    "topics": [
     "research",
@@ -3216,29 +3267,10 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 53,
+   "score": 52,
    "firstSeen": "2026-11-21",
    "sentiment": 0,
    "comments": 1
-  },
-  {
-   "id": "9zaRwgmJwEg",
-   "title": "ChatGPT CapCut Plugin Tutorial: Turn Raw Product Footage Into an Editable AI Ad",
-   "channel": "Alex Nord Ai",
-   "channelId": "UCmPLbNbpnnf_tYBRlkPz4nw",
-   "publishedAt": "2026-11-21T12:17:53Z",
-   "duration": 649,
-   "views": 37019,
-   "tools": [
-    "chatgpt"
-   ],
-   "topics": [],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 67,
-   "firstSeen": "2026-11-21",
-   "sentiment": 0.7,
-   "comments": 20
   },
   {
    "id": "tCOQhKgmD88",
@@ -3247,8 +3279,8 @@
    "channelId": "UCkVfrGwV-iG9bSsgCbrNPxQ",
    "publishedAt": "2026-11-21T08:00:27Z",
    "duration": 459,
-   "views": 107734,
-   "likes": 977,
+   "views": 107937,
+   "likes": 978,
    "tools": [],
    "topics": [
     "llms"
@@ -3267,7 +3299,7 @@
    "channelId": "UCJTdYieNue-yNQ0U0DYpLBw",
    "publishedAt": "2026-11-21T04:00:04Z",
    "duration": 332,
-   "views": 25809,
+   "views": 25817,
    "likes": 651,
    "tools": [
     "meshy"
@@ -3287,7 +3319,7 @@
    "channelId": "UCy7DyWXJ0jghyMsUoOU6F7g",
    "publishedAt": "2026-11-20T16:50:49Z",
    "duration": 398,
-   "views": 3845,
+   "views": 3887,
    "likes": 16,
    "tools": [
     "adobe-firefly"
@@ -3298,7 +3330,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 46,
+   "score": 45,
    "firstSeen": "2026-12-08",
    "sentiment": 0,
    "comments": 5
@@ -3310,7 +3342,7 @@
    "channelId": "UCmPLbNbpnnf_tYBRlkPz4nw",
    "publishedAt": "2026-11-20T16:27:59Z",
    "duration": 738,
-   "views": 32496,
+   "views": 32500,
    "tools": [
     "kling"
    ],
@@ -3319,7 +3351,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-11-22",
    "sentiment": 0.25,
    "comments": 20
@@ -3331,8 +3363,8 @@
    "channelId": "UC-ew9TfeD887qUSiWWAAj1w",
    "publishedAt": "2026-11-20T15:22:13Z",
    "duration": 389,
-   "views": 29422,
-   "likes": 631,
+   "views": 29800,
+   "likes": 645,
    "tools": [
     "elevenlabs"
    ],
@@ -3353,8 +3385,8 @@
    "channelId": "UC0C-17n9iuUQPylguM1d-lQ",
    "publishedAt": "2026-11-20T15:00:03Z",
    "duration": 1236,
-   "views": 29022,
-   "likes": 466,
+   "views": 29133,
+   "likes": 467,
    "tools": [],
    "topics": [
     "agents"
@@ -3371,7 +3403,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-11-20T14:31:45Z",
    "duration": 710,
-   "views": 98324,
+   "views": 101562,
    "tools": [
     "claude-code"
    ],
@@ -3404,7 +3436,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 34,
+   "score": 33,
    "firstSeen": "2026-11-20"
   },
   {
@@ -3434,8 +3466,8 @@
    "channelId": "UC_ILSBQyvg-TlqVt9DJGWPQ",
    "publishedAt": "2026-11-20T12:05:48Z",
    "duration": 834,
-   "views": 163312,
-   "likes": 2491,
+   "views": 167811,
+   "likes": 2552,
    "tools": [
     "claude"
    ],
@@ -3444,7 +3476,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 66,
+   "score": 65,
    "firstSeen": "2026-11-21",
    "sentiment": 0.3,
    "comments": 20
@@ -3456,7 +3488,7 @@
    "channelId": "UC8nyR33nPoLN2PkJwN6OKvg",
    "publishedAt": "2026-11-20T11:27:05Z",
    "duration": 561,
-   "views": 68443,
+   "views": 68558,
    "likes": 2200,
    "tools": [
     "kling"
@@ -3466,7 +3498,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 56,
+   "score": 55,
    "firstSeen": "2026-11-22",
    "sentiment": 0.45,
    "comments": 20
@@ -3478,8 +3510,8 @@
    "channelId": "UCc7hgq1vN3OT3QyoBRWZ9XQ",
    "publishedAt": "2026-11-20T10:00:16Z",
    "duration": 1319,
-   "views": 244363,
-   "likes": 4755,
+   "views": 252385,
+   "likes": 4884,
    "tools": [
     "claude"
    ],
@@ -3489,7 +3521,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 67,
+   "score": 66,
    "firstSeen": "2026-11-21",
    "sentiment": 0.1,
    "comments": 20
@@ -3501,7 +3533,7 @@
    "channelId": "UCjndt2iT0uIWUZdC7xWRtZg",
    "publishedAt": "2026-11-20T06:55:23Z",
    "duration": 386,
-   "views": 14751,
+   "views": 14810,
    "likes": 224,
    "tools": [
     "kling"
@@ -3511,7 +3543,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 58,
+   "score": 57,
    "firstSeen": "2026-11-22",
    "sentiment": 0.33,
    "comments": 6
@@ -3523,8 +3555,8 @@
    "channelId": "UCM-yUTYGmrNvKOCcAl21g3w",
    "publishedAt": "2026-11-20T04:30:14Z",
    "duration": 1880,
-   "views": 31992,
-   "likes": 297,
+   "views": 32336,
+   "likes": 298,
    "tools": [],
    "topics": [
     "prompting"
@@ -3543,12 +3575,14 @@
    "channelId": "UCj83I0PrbdTDmoUXBosTyXg",
    "publishedAt": "2026-11-19T20:49:21Z",
    "duration": 574,
-   "views": 11202,
+   "views": 11317,
    "likes": 145,
    "tools": [
     "suno"
    ],
-   "topics": [],
+   "topics": [
+    "prompting"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
    "score": 55,
@@ -3563,8 +3597,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-11-19T20:37:27Z",
    "duration": 399,
-   "views": 104384,
-   "likes": 1042,
+   "views": 105655,
+   "likes": 1057,
    "tools": [
     "copilot"
    ],
@@ -3586,7 +3620,7 @@
    "channelId": "UC-NCKrEw6CM8fidaIk-yrUQ",
    "publishedAt": "2026-11-19T13:00:07Z",
    "duration": 218,
-   "views": 316,
+   "views": 318,
    "likes": 3,
    "tools": [
     "copilot"
@@ -3606,8 +3640,8 @@
    "channelId": "UCxGKLtt1t1FiGLABFKA0Zqw",
    "publishedAt": "2026-11-19T12:58:20Z",
    "duration": 331,
-   "views": 28516,
-   "likes": 193,
+   "views": 28544,
+   "likes": 194,
    "tools": [
     "perplexity"
    ],
@@ -3628,7 +3662,7 @@
    "channelId": "UCO66zvpQorlNfs_7hFCfmaw",
    "publishedAt": "2026-11-19T11:00:21Z",
    "duration": 556,
-   "views": 36582,
+   "views": 36759,
    "likes": 545,
    "tools": [
     "gemini"
@@ -3636,7 +3670,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 60,
    "firstSeen": "2026-11-20",
    "sentiment": 0.36,
    "comments": 11
@@ -3648,8 +3682,8 @@
    "channelId": "UCQM_HxoKmza1simMUchYfVA",
    "publishedAt": "2026-11-19T05:54:41Z",
    "duration": 549,
-   "views": 160260,
-   "likes": 1749,
+   "views": 160306,
+   "likes": 1750,
    "tools": [
     "claude"
    ],
@@ -3670,8 +3704,8 @@
    "channelId": "UC3RRPEuf0Pc5gIM9QtLfEew",
    "publishedAt": "2026-11-18T21:28:50Z",
    "duration": 450,
-   "views": 27257,
-   "likes": 354,
+   "views": 27260,
+   "likes": 355,
    "tools": [
     "kling"
    ],
@@ -3688,8 +3722,8 @@
    "channelId": "UCRcvTsFVixTJJ9zTSLmvVIg",
    "publishedAt": "2026-11-18T19:44:06Z",
    "duration": 327,
-   "views": 29713,
-   "likes": 198,
+   "views": 31480,
+   "likes": 201,
    "tools": [
     "napkin"
    ],
@@ -3698,7 +3732,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 46,
+   "score": 45,
    "firstSeen": "2026-11-19",
    "sentiment": 0.75,
    "comments": 20
@@ -3710,7 +3744,7 @@
    "channelId": "UC2dSE9W3lGYbFi_CPmVtA-A",
    "publishedAt": "2026-11-18T16:33:57Z",
    "duration": 498,
-   "views": 4793,
+   "views": 4820,
    "likes": 43,
    "tools": [
     "copilot"
@@ -3718,7 +3752,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 48,
+   "score": 47,
    "firstSeen": "2026-11-19"
   },
   {
@@ -3728,7 +3762,7 @@
    "channelId": "UCULYTrFvN-HXakYXMHclCzQ",
    "publishedAt": "2026-11-18T16:00:24Z",
    "duration": 652,
-   "views": 4113,
+   "views": 4158,
    "likes": 107,
    "tools": [
     "gemini"
@@ -3739,7 +3773,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 64,
+   "score": 63,
    "firstSeen": "2026-11-19",
    "sentiment": 1,
    "comments": 5
@@ -3751,8 +3785,8 @@
    "channelId": "UCA-mWX9CvCTVFWRMb9bKc9w",
    "publishedAt": "2026-11-18T14:00:15Z",
    "duration": 1861,
-   "views": 308375,
-   "likes": 4950,
+   "views": 313649,
+   "likes": 5023,
    "tools": [],
    "topics": [
     "agents"
@@ -3771,7 +3805,7 @@
    "channelId": "UCj83I0PrbdTDmoUXBosTyXg",
    "publishedAt": "2026-11-18T09:20:22Z",
    "duration": 921,
-   "views": 3369,
+   "views": 3383,
    "likes": 39,
    "tools": [
     "suno"
@@ -3789,8 +3823,8 @@
    "channelId": "UCa6HiFCukSxElDy2_sfFhbg",
    "publishedAt": "2026-11-18T08:33:35Z",
    "duration": 171,
-   "views": 3710,
-   "likes": 109,
+   "views": 3940,
+   "likes": 114,
    "tools": [],
    "topics": [
     "llms",
@@ -3810,8 +3844,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-11-18T08:00:37Z",
    "duration": 333,
-   "views": 163311,
-   "likes": 1811,
+   "views": 168390,
+   "likes": 1855,
    "tools": [
     "claude"
    ],
@@ -3833,15 +3867,15 @@
    "channelId": "UCg8jy6zU3Vsuf9nmWH3qycA",
    "publishedAt": "2026-11-17T13:30:24Z",
    "duration": 5183,
-   "views": 14657,
-   "likes": 383,
+   "views": 15032,
+   "likes": 385,
    "tools": [
     "elevenlabs"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 58,
+   "score": 57,
    "firstSeen": "2026-11-17"
   },
   {
@@ -3851,7 +3885,7 @@
    "channelId": "UCK5zU3c9bBRQ2a97tojeV2A",
    "publishedAt": "2026-11-17T12:34:39Z",
    "duration": 795,
-   "views": 47731,
+   "views": 47822,
    "likes": 672,
    "tools": [
     "google-flow"
@@ -3861,7 +3895,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 58,
    "firstSeen": "2026-12-08",
    "sentiment": 0.15,
    "comments": 20
@@ -3873,8 +3907,8 @@
    "channelId": "UCsTIVwCd-S9Jt0RIe0m914w",
    "publishedAt": "2026-11-17T12:30:09Z",
    "duration": 902,
-   "views": 2996,
-   "likes": 36,
+   "views": 3046,
+   "likes": 35,
    "tools": [
     "n8n"
    ],
@@ -3883,7 +3917,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-11-27",
    "sentiment": 0,
    "comments": 1
@@ -3895,8 +3929,8 @@
    "channelId": "UC0yHbz4OxdQFwmVX2BBQqLg",
    "publishedAt": "2026-11-17T11:50:51Z",
    "duration": 1203,
-   "views": 22371,
-   "likes": 198,
+   "views": 22674,
+   "likes": 199,
    "tools": [
     "gemini",
     "chatgpt"
@@ -3908,7 +3942,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 56,
+   "score": 55,
    "firstSeen": "2026-11-17",
    "sentiment": 0.3,
    "comments": 10
@@ -3920,7 +3954,7 @@
    "channelId": "UC4_gCuMKhGO9m5jU49udz5A",
    "publishedAt": "2026-11-17T05:00:04Z",
    "duration": 484,
-   "views": 9441,
+   "views": 9564,
    "likes": 193,
    "tools": [
     "google-flow"
@@ -3928,7 +3962,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-11-17"
   },
   {
@@ -3938,14 +3972,14 @@
    "channelId": "UCCFyehl4KZW-ta5P5X5ejmQ",
    "publishedAt": "2026-11-16T23:03:21Z",
    "duration": 647,
-   "views": 78492,
+   "views": 78499,
    "tools": [
     "canva"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 61,
+   "score": 60,
    "firstSeen": "2026-11-17",
    "sentiment": 0,
    "comments": 0
@@ -3957,7 +3991,7 @@
    "channelId": "UCCFyehl4KZW-ta5P5X5ejmQ",
    "publishedAt": "2026-11-16T22:14:08Z",
    "duration": 604,
-   "views": 39290,
+   "views": 39295,
    "tools": [
     "perplexity"
    ],
@@ -3976,7 +4010,7 @@
    "channelId": "UCCFyehl4KZW-ta5P5X5ejmQ",
    "publishedAt": "2026-11-16T21:26:31Z",
    "duration": 614,
-   "views": 38031,
+   "views": 38039,
    "tools": [
     "napkin"
    ],
@@ -3995,11 +4029,12 @@
    "channelId": "UCCFyehl4KZW-ta5P5X5ejmQ",
    "publishedAt": "2026-11-16T20:53:15Z",
    "duration": 613,
-   "views": 38772,
+   "views": 38781,
    "tools": [
     "gamma"
    ],
    "topics": [
+    "agents",
     "presenting"
    ],
    "difficulty": "beginner",
@@ -4016,7 +4051,7 @@
    "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
    "publishedAt": "2026-11-16T17:00:00Z",
    "duration": 3649,
-   "views": 12938,
+   "views": 12994,
    "likes": 168,
    "tools": [
     "n8n"
@@ -4040,8 +4075,8 @@
    "channelId": "UCUBqu_z5uP0AZhYtuyFZB3g",
    "publishedAt": "2026-11-16T16:55:29Z",
    "duration": 409,
-   "views": 15997,
-   "likes": 199,
+   "views": 16294,
+   "likes": 202,
    "tools": [
     "claude"
    ],
@@ -4063,7 +4098,7 @@
    "channelId": "UCdNj_PP__5kKtjZabuEjbqA",
    "publishedAt": "2026-11-16T16:33:20Z",
    "duration": 1350,
-   "views": 698509,
+   "views": 713814,
    "tools": [
     "claude"
    ],
@@ -4082,7 +4117,7 @@
    "channelId": "UCOYyyRVfolE4XhnxRg1Zxow",
    "publishedAt": "2026-11-16T16:00:28Z",
    "duration": 1647,
-   "views": 2877,
+   "views": 2885,
    "likes": 32,
    "tools": [
     "n8n"
@@ -4103,7 +4138,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-11-16T15:59:05Z",
    "duration": 852,
-   "views": 63616,
+   "views": 64075,
    "tools": [
     "claude-code"
    ],
@@ -4125,7 +4160,7 @@
    "channelId": "UCAIrvLzg19ny6ymCUjQ0Txg",
    "publishedAt": "2026-11-16T15:33:11Z",
    "duration": 753,
-   "views": 55864,
+   "views": 56842,
    "tools": [
     "gemini"
    ],
@@ -4134,7 +4169,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 60,
+   "score": 59,
    "firstSeen": "2026-11-17",
    "sentiment": 0.25,
    "comments": 4
@@ -4146,7 +4181,7 @@
    "channelId": "UC-TCNuRc61HZTjYY81qRuew",
    "publishedAt": "2026-11-16T15:27:07Z",
    "duration": 621,
-   "views": 18917,
+   "views": 18947,
    "tools": [
     "higgsfield"
    ],
@@ -4156,7 +4191,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 56,
+   "score": 55,
    "firstSeen": "2026-11-19"
   },
   {
@@ -4166,7 +4201,7 @@
    "channelId": "UCNqar5FChoGwjqrHfCejRuA",
    "publishedAt": "2026-11-16T14:02:19Z",
    "duration": 190,
-   "views": 36,
+   "views": 37,
    "likes": 0,
    "tools": [
     "github-copilot"
@@ -4186,8 +4221,8 @@
    "channelId": "UCv7m_ohx9SNmgeyOScsG_Pw",
    "publishedAt": "2026-11-16T13:11:24Z",
    "duration": 1631,
-   "views": 38757,
-   "likes": 659,
+   "views": 39350,
+   "likes": 664,
    "tools": [
     "elevenlabs",
     "seedance"
@@ -4197,7 +4232,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-11-16",
    "sentiment": 0.47,
    "comments": 15
@@ -4209,8 +4244,8 @@
    "channelId": "UCkCt9CMyYkJ20yWH2QNa8OA",
    "publishedAt": "2026-11-16T13:00:27Z",
    "duration": 3865,
-   "views": 10658,
-   "likes": 132,
+   "views": 11251,
+   "likes": 137,
    "tools": [
     "github-copilot"
    ],
@@ -4231,8 +4266,8 @@
    "channelId": "UCtevzRsHEKhs-RK8pAqwSyQ",
    "publishedAt": "2026-11-16T12:59:18Z",
    "duration": 1577,
-   "views": 15889,
-   "likes": 192,
+   "views": 16032,
+   "likes": 193,
    "tools": [
     "n8n"
    ],
@@ -4249,14 +4284,12 @@
    "channelId": "UCce8pKOxOPd3UEYEa5VKP7g",
    "publishedAt": "2026-11-16T12:30:24Z",
    "duration": 1382,
-   "views": 15496,
-   "likes": 185,
+   "views": 15663,
+   "likes": 186,
    "tools": [
     "google-flow"
    ],
-   "topics": [
-    "multimodal"
-   ],
+   "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
    "score": 54,
@@ -4271,8 +4304,8 @@
    "channelId": "UCuwpzP90g1LuGk6JUNms_AQ",
    "publishedAt": "2026-11-16T12:00:24Z",
    "duration": 4289,
-   "views": 348065,
-   "likes": 7543,
+   "views": 357388,
+   "likes": 7715,
    "tools": [
     "higgsfield"
    ],
@@ -4291,15 +4324,12 @@
    "channelId": "UCaU3h5OqvHWhzWFthCGr3gg",
    "publishedAt": "2026-11-15T17:00:19Z",
    "duration": 366,
-   "views": 98029,
-   "likes": 870,
+   "views": 98286,
+   "likes": 872,
    "tools": [
     "ui-sdk"
    ],
-   "topics": [
-    "agents",
-    "coding"
-   ],
+   "topics": [],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
    "score": 57,
@@ -4315,7 +4345,7 @@
    "channelId": "UCwNSnJoto3HMuRWhhvunw5A",
    "publishedAt": "2026-11-15T16:33:53Z",
    "duration": 822,
-   "views": 18263,
+   "views": 18265,
    "likes": 883,
    "tools": [
     "chatgpt"
@@ -4335,8 +4365,8 @@
    "channelId": "UCg1bnMDd0uaeykSmmJ-BVMQ",
    "publishedAt": "2026-11-15T13:30:56Z",
    "duration": 1920,
-   "views": 9956,
-   "likes": 208,
+   "views": 9992,
+   "likes": 210,
    "tools": [
     "tripo"
    ],
@@ -4345,31 +4375,8 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-11-15"
-  },
-  {
-   "id": "SPvocbxBEs4",
-   "title": "Master Gemini in Google Workspace in 19 minutes (Beginner to Pro)",
-   "channel": "Penolopie",
-   "channelId": "UCMrh9CQDPxsHhyDy5mTYv9A",
-   "publishedAt": "2026-11-15T13:00:36Z",
-   "duration": 1175,
-   "views": 26867,
-   "likes": 363,
-   "tools": [
-    "gemini"
-   ],
-   "topics": [
-    "chat-basics",
-    "presenting"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 58,
-   "firstSeen": "2026-12-06",
-   "sentiment": 0.36,
-   "comments": 11
   },
   {
    "id": "NcTwMHjlYiw",
@@ -4378,8 +4385,8 @@
    "channelId": "UC8F7X90NDmMr1mGx8897r_A",
    "publishedAt": "2026-11-15T11:28:55Z",
    "duration": 620,
-   "views": 41528,
-   "likes": 477,
+   "views": 41645,
+   "likes": 478,
    "tools": [],
    "topics": [
     "agents"
@@ -4396,7 +4403,7 @@
    "channelId": "UCEJoO7Zkfv45zIjuALuJLTQ",
    "publishedAt": "2026-11-15T10:36:55Z",
    "duration": 813,
-   "views": 7088,
+   "views": 7112,
    "likes": 108,
    "tools": [
     "copilot"
@@ -4414,8 +4421,8 @@
    "channelId": "UCZknyXD-6tETm9aN8GQCi8g",
    "publishedAt": "2026-11-15T06:51:13Z",
    "duration": 6544,
-   "views": 71319,
-   "likes": 453,
+   "views": 71459,
+   "likes": 455,
    "tools": [
     "gemini"
    ],
@@ -4436,8 +4443,8 @@
    "channelId": "UCKhKnxp8JhHu1FsbyZYxqwg",
    "publishedAt": "2026-11-15T00:53:32Z",
    "duration": 3836,
-   "views": 2799,
-   "likes": 33,
+   "views": 2993,
+   "likes": 34,
    "tools": [
     "elevenlabs"
    ],
@@ -4458,7 +4465,7 @@
    "channelId": "UCHoWZA2KbMb4byhCUv36JJg",
    "publishedAt": "2026-11-15T00:36:49Z",
    "duration": 2096,
-   "views": 1382,
+   "views": 1392,
    "likes": 46,
    "tools": [
     "github-copilot"
@@ -4480,14 +4487,15 @@
    "channelId": "UCv7m_ohx9SNmgeyOScsG_Pw",
    "publishedAt": "2026-11-14T10:09:45Z",
    "duration": 939,
-   "views": 40762,
-   "likes": 802,
+   "views": 40976,
+   "likes": 803,
    "tools": [
     "claude",
     "seedance"
    ],
    "topics": [
     "agents",
+    "prompting",
     "automation"
    ],
    "difficulty": "advanced",
@@ -4504,8 +4512,8 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-11-13T21:00:26Z",
    "duration": 4634,
-   "views": 47059,
-   "likes": 488,
+   "views": 47893,
+   "likes": 494,
    "tools": [],
    "topics": [
     "agents"
@@ -4522,7 +4530,7 @@
    "channelId": "UCkf-E1tIdEdkebT6QVkWlTg",
    "publishedAt": "2026-11-13T20:00:17Z",
    "duration": 276,
-   "views": 4480,
+   "views": 4482,
    "likes": 252,
    "tools": [
     "seedance"
@@ -4532,30 +4540,8 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 58,
+   "score": 57,
    "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "1BzzdY-nK9A",
-   "title": "How I Get Perfect AI Realism in Every Shot (3 Steps)",
-   "channel": "Higgsfield AI",
-   "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
-   "publishedAt": "2026-11-13T16:33:26Z",
-   "duration": 1367,
-   "views": 281435,
-   "likes": 4047,
-   "tools": [
-    "claude"
-   ],
-   "topics": [
-    "prompting"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 66,
-   "firstSeen": "2026-12-07",
-   "sentiment": 0.4,
-   "comments": 20
   },
   {
    "id": "05S7zkKC6v4",
@@ -4564,8 +4550,8 @@
    "channelId": "UCsvqVGtbbyHaMoevxPAq9Fg",
    "publishedAt": "2026-11-13T14:30:05Z",
    "duration": 5232,
-   "views": 12576,
-   "likes": 82,
+   "views": 12811,
+   "likes": 84,
    "tools": [
     "chatgpt"
    ],
@@ -4586,15 +4572,15 @@
    "channelId": "UCsv09iEutfmPwHGm40og7dg",
    "publishedAt": "2026-11-13T11:00:35Z",
    "duration": 3028,
-   "views": 76967,
-   "likes": 377,
+   "views": 77576,
+   "likes": 383,
    "tools": [
     "copilot"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-11-29",
    "sentiment": 0.27,
    "comments": 15
@@ -4626,7 +4612,7 @@
    "channelId": "UCBmxi5dAd6JCaqiRnC3Z_Cg",
    "publishedAt": "2026-11-12T19:04:40Z",
    "duration": 493,
-   "views": 21440,
+   "views": 21452,
    "likes": 282,
    "tools": [
     "runway"
@@ -4637,7 +4623,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 53,
+   "score": 52,
    "firstSeen": "2026-11-29",
    "sentiment": 0.5,
    "comments": 2
@@ -4649,7 +4635,7 @@
    "channelId": "UCxGKLtt1t1FiGLABFKA0Zqw",
    "publishedAt": "2026-11-12T18:11:26Z",
    "duration": 343,
-   "views": 24143,
+   "views": 24145,
    "likes": 168,
    "tools": [
     "gamma"
@@ -4672,15 +4658,15 @@
    "channelId": "UCo0krjGfF8kRuIftshvPyxQ",
    "publishedAt": "2026-11-12T17:12:20Z",
    "duration": 806,
-   "views": 3596,
-   "likes": 84,
+   "views": 3735,
+   "likes": 85,
    "tools": [
     "higgsfield"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-11-26",
    "sentiment": 0.65,
    "comments": 20
@@ -4692,7 +4678,7 @@
    "channelId": "UCg_u9QlUisVk89RizEpEvFA",
    "publishedAt": "2026-11-12T16:39:20Z",
    "duration": 487,
-   "views": 1321,
+   "views": 1342,
    "likes": 37,
    "tools": [
     "descript"
@@ -4702,7 +4688,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 49,
+   "score": 48,
    "firstSeen": "2026-11-13",
    "sentiment": 0,
    "comments": 0
@@ -4714,11 +4700,13 @@
    "channelId": "UCdNj_PP__5kKtjZabuEjbqA",
    "publishedAt": "2026-11-12T16:08:15Z",
    "duration": 1447,
-   "views": 214662,
+   "views": 216468,
    "tools": [
     "seedance"
    ],
-   "topics": [],
+   "topics": [
+    "prompting"
+   ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
    "score": 68,
@@ -4733,11 +4721,14 @@
    "channelId": "UC_RrodaWLunHBJjgFvbXaag",
    "publishedAt": "2026-11-12T14:00:32Z",
    "duration": 532,
-   "views": 11727,
+   "views": 11969,
    "tools": [
     "kling"
    ],
-   "topics": [],
+   "topics": [
+    "multimodal",
+    "automation"
+   ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
    "score": 54,
@@ -4752,14 +4743,10 @@
    "channelId": "UCw609cl9lm47TmxpLWqfJ4Q",
    "publishedAt": "2026-11-12T13:30:10Z",
    "duration": 347,
-   "views": 70806,
-   "likes": 907,
-   "tools": [
-    "google-flow"
-   ],
+   "views": 73611,
+   "likes": 939,
+   "tools": [],
    "topics": [
-    "multimodal",
-    "prompting",
     "automation"
    ],
    "difficulty": "beginner",
@@ -4770,33 +4757,13 @@
    "comments": 20
   },
   {
-   "id": "bsCtLq_Vnp0",
-   "title": "Create Your Own Copilot Skills in Excel",
-   "channel": "Excel Off The Grid",
-   "channelId": "UCTx8QvRuF3BXTe5OIaVF9OA",
-   "publishedAt": "2026-11-12T10:00:14Z",
-   "duration": 786,
-   "views": 16358,
-   "likes": 291,
-   "tools": [],
-   "topics": [
-    "data"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 44,
-   "firstSeen": "2026-12-08",
-   "sentiment": 0.4,
-   "comments": 10
-  },
-  {
    "id": "r67rqIVD_RA",
    "title": "How to Add Realistic Sound Effects to Any Video with AI (ElevenLabs SFX)",
    "channel": "Dani Builds",
    "channelId": "UC7N-A0F_idCXEq1t43tta-Q",
    "publishedAt": "2026-11-12T09:07:39Z",
    "duration": 545,
-   "views": 3897,
+   "views": 3974,
    "likes": 120,
    "tools": [
     "elevenlabs"
@@ -4814,8 +4781,8 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-11-11T21:00:17Z",
    "duration": 4591,
-   "views": 78435,
-   "likes": 843,
+   "views": 80279,
+   "likes": 853,
    "tools": [],
    "topics": [
     "agents",
@@ -4829,34 +4796,13 @@
    "comments": 14
   },
   {
-   "id": "F_LizSpPils",
-   "title": "Turn Text & Photos Into Cinematic AI Video (Runway Tutorial for Beginners)",
-   "channel": "Daily360 AI",
-   "channelId": "UCsPOn_V2pPYDMjIWvhqIJLA",
-   "publishedAt": "2026-11-11T16:42:59Z",
-   "duration": 210,
-   "views": 3343,
-   "tools": [],
-   "topics": [
-    "multimodal",
-    "prompting",
-    "automation"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 49,
-   "firstSeen": "2026-12-08",
-   "sentiment": 0,
-   "comments": 0
-  },
-  {
    "id": "MNSNC7JwIw4",
    "title": "How I Make Amazing AI Cartoons with a Simple Workflow (ElevenLabs Tutorial)",
    "channel": "Artturi Jalli",
    "channelId": "UCHypZnXHuljzvLY8lCPJREw",
    "publishedAt": "2026-11-11T14:36:46Z",
    "duration": 562,
-   "views": 2983,
+   "views": 2999,
    "likes": 23,
    "tools": [
     "elevenlabs"
@@ -4878,7 +4824,7 @@
    "channelId": "UCZ3KGRwOA_uONNE_6VGG2bA",
    "publishedAt": "2026-11-11T14:15:28Z",
    "duration": 824,
-   "views": 136424,
+   "views": 138109,
    "tools": [
     "higgsfield"
    ],
@@ -4897,7 +4843,7 @@
    "channelId": "UCs005hN86JSDg4PghrhZVjg",
    "publishedAt": "2026-11-11T13:00:22Z",
    "duration": 4179,
-   "views": 1255,
+   "views": 1259,
    "likes": 7,
    "tools": [
     "copilot"
@@ -4907,7 +4853,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 40,
+   "score": 39,
    "firstSeen": "2026-11-12"
   },
   {
@@ -4917,8 +4863,8 @@
    "channelId": "UCO66zvpQorlNfs_7hFCfmaw",
    "publishedAt": "2026-11-11T11:30:07Z",
    "duration": 1163,
-   "views": 146559,
-   "likes": 975,
+   "views": 148957,
+   "likes": 987,
    "tools": [
     "claude-code"
    ],
@@ -4934,14 +4880,37 @@
    "comments": 11
   },
   {
+   "id": "F3aCpDeoDBM",
+   "title": "Learn the new Microsoft Copilot Harness in Copilot Studio with Agent Academy",
+   "channel": "Microsoft Community Learning",
+   "channelId": "UC_mKdhw-V6CeCM7gTo_Iy7w",
+   "publishedAt": "2026-11-11T08:10:21Z",
+   "duration": 825,
+   "views": 2587,
+   "likes": 30,
+   "tools": [
+    "copilot"
+   ],
+   "topics": [
+    "agents",
+    "automation"
+   ],
+   "difficulty": "advanced",
+   "difficultySource": "heuristic",
+   "score": 44,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0,
+   "comments": 1
+  },
+  {
    "id": "shpOEg__ICo",
    "title": "Create FREE Realistic AI Voices with Google AI Studio!",
    "channel": "Kevin Stratvert",
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-11-11T08:00:30Z",
    "duration": 345,
-   "views": 71503,
-   "likes": 601,
+   "views": 72415,
+   "likes": 608,
    "tools": [],
    "topics": [
     "prompting"
@@ -4960,8 +4929,8 @@
    "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
    "publishedAt": "2026-11-11T01:24:07Z",
    "duration": 1441,
-   "views": 76613,
-   "likes": 689,
+   "views": 76766,
+   "likes": 688,
    "tools": [],
    "topics": [
     "agents"
@@ -4978,7 +4947,7 @@
    "channelId": "UCJhfsQ7h0CiEnaa1fFCJ3sA",
    "publishedAt": "2026-11-11T00:38:05Z",
    "duration": 185,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "tools": [
     "descript"
@@ -4986,7 +4955,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 28,
+   "score": 29,
    "firstSeen": "2026-11-11"
   },
   {
@@ -5032,8 +5001,8 @@
    "channelId": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
    "publishedAt": "2026-11-10T15:00:05Z",
    "duration": 792,
-   "views": 2868,
-   "likes": 22,
+   "views": 2869,
+   "likes": 21,
    "tools": [
     "github-copilot"
    ],
@@ -5052,7 +5021,7 @@
    "channelId": "UCvrRgeyYaQg9hkGNEpzjEbg",
    "publishedAt": "2026-11-10T14:58:20Z",
    "duration": 316,
-   "views": 652,
+   "views": 658,
    "likes": 11,
    "tools": [
     "copilot"
@@ -5062,7 +5031,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 42,
+   "score": 41,
    "firstSeen": "2026-11-12"
   },
   {
@@ -5072,8 +5041,8 @@
    "channelId": "UCAAdHNShqOQagHJfhw884Bg",
    "publishedAt": "2026-11-10T14:30:08Z",
    "duration": 968,
-   "views": 5404,
-   "likes": 152,
+   "views": 5443,
+   "likes": 154,
    "tools": [],
    "topics": [
     "automation"
@@ -5090,14 +5059,14 @@
    "channelId": "UCyNtWXc9TcDYnDkFj-OTwyg",
    "publishedAt": "2026-11-10T14:15:17Z",
    "duration": 1562,
-   "views": 12522,
+   "views": 12581,
    "tools": [],
    "topics": [
     "agents"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 53,
+   "score": 52,
    "firstSeen": "2026-11-13",
    "sentiment": 0,
    "comments": 9
@@ -5109,8 +5078,8 @@
    "channelId": "UCuWZvXIeoDzZKCzpTuC5krQ",
    "publishedAt": "2026-11-10T13:30:00Z",
    "duration": 13623,
-   "views": 24073,
-   "likes": 422,
+   "views": 24356,
+   "likes": 425,
    "tools": [
     "n8n"
    ],
@@ -5133,8 +5102,8 @@
    "channelId": "UCwAnu01qlnVg1Ai2AbtTMaA",
    "publishedAt": "2026-11-10T13:00:14Z",
    "duration": 1090,
-   "views": 187386,
-   "likes": 2520,
+   "views": 189186,
+   "likes": 2546,
    "tools": [
     "chatgpt"
    ],
@@ -5156,8 +5125,8 @@
    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
    "publishedAt": "2026-11-10T12:00:39Z",
    "duration": 6644,
-   "views": 228333,
-   "likes": 2446,
+   "views": 231146,
+   "likes": 2481,
    "tools": [],
    "topics": [
     "agents",
@@ -5166,7 +5135,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 75,
+   "score": 74,
    "firstSeen": "2026-11-10",
    "sentiment": 0.35,
    "comments": 20
@@ -5178,8 +5147,8 @@
    "channelId": "UCUjDQgufeSsHFRatlAuauQg",
    "publishedAt": "2026-11-10T11:44:11Z",
    "duration": 415,
-   "views": 3656,
-   "likes": 118,
+   "views": 3706,
+   "likes": 122,
    "tools": [
     "gemini"
    ],
@@ -5201,18 +5170,17 @@
    "channelId": "UCLsZs88yY6S0t3ice4sucHw",
    "publishedAt": "2026-11-10T11:06:57Z",
    "duration": 662,
-   "views": 77653,
-   "likes": 2326,
+   "views": 77846,
+   "likes": 2325,
    "tools": [
     "higgsfield"
    ],
    "topics": [
-    "multimodal",
-    "automation"
+    "multimodal"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 64,
+   "score": 63,
    "firstSeen": "2026-11-11",
    "sentiment": 0.1,
    "comments": 10
@@ -5224,8 +5192,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-11-10T08:00:02Z",
    "duration": 420,
-   "views": 306380,
-   "likes": 3009,
+   "views": 311552,
+   "likes": 3044,
    "tools": [
     "claude-code"
    ],
@@ -5236,7 +5204,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 75,
+   "score": 74,
    "firstSeen": "2026-11-10",
    "sentiment": 0.3,
    "comments": 20
@@ -5248,8 +5216,8 @@
    "channelId": "UCYEHmQ-b1iC02-LMeseQsvw",
    "publishedAt": "2026-11-10T07:46:14Z",
    "duration": 453,
-   "views": 105849,
-   "likes": 652,
+   "views": 105904,
+   "likes": 653,
    "tools": [
     "elevenlabs"
    ],
@@ -5288,7 +5256,7 @@
    "channelId": "UCoy6cTJ7Tg0dqS-DI-_REsA",
    "publishedAt": "2026-11-10T05:29:39Z",
    "duration": 642,
-   "views": 78316,
+   "views": 78364,
    "likes": 897,
    "tools": [],
    "topics": [
@@ -5296,7 +5264,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 56,
+   "score": 55,
    "firstSeen": "2026-11-11"
   },
   {
@@ -5306,7 +5274,7 @@
    "channelId": "UCFZaqHPRZ9onHj7kge-S-pw",
    "publishedAt": "2026-11-10T00:12:06Z",
    "duration": 169,
-   "views": 3665,
+   "views": 3826,
    "likes": 28,
    "tools": [
     "researchrabbit"
@@ -5316,7 +5284,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 44,
+   "score": 43,
    "firstSeen": "2026-11-11",
    "sentiment": 0,
    "comments": 0
@@ -5328,8 +5296,8 @@
    "channelId": "UCRcvTsFVixTJJ9zTSLmvVIg",
    "publishedAt": "2026-11-09T22:47:34Z",
    "duration": 328,
-   "views": 29031,
-   "likes": 215,
+   "views": 31539,
+   "likes": 219,
    "tools": [
     "meshy"
    ],
@@ -5348,7 +5316,7 @@
    "channelId": "UC9fspOrrUgZXRvvMUPhOHjQ",
    "publishedAt": "2026-11-09T18:00:26Z",
    "duration": 151,
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "tools": [
     "canva"
@@ -5366,8 +5334,8 @@
    "channelId": "UC1KhJt_bOM0o3nQpq2IWXLA",
    "publishedAt": "2026-11-09T15:53:28Z",
    "duration": 2814,
-   "views": 277838,
-   "likes": 5897,
+   "views": 283750,
+   "likes": 5982,
    "tools": [],
    "topics": [
     "automation"
@@ -5402,7 +5370,7 @@
    "channelId": "UCxh5da7n_d5IWhHB42STmSg",
    "publishedAt": "2026-11-09T14:17:22Z",
    "duration": 517,
-   "views": 8106,
+   "views": 8124,
    "likes": 143,
    "tools": [
     "google-flow"
@@ -5422,13 +5390,12 @@
    "channelId": "UCdR7eGozLjafYMTd2BFnJaQ",
    "publishedAt": "2026-11-09T13:55:39Z",
    "duration": 857,
-   "views": 90186,
+   "views": 90837,
    "tools": [
     "higgsfield"
    ],
    "topics": [
-    "multimodal",
-    "prompting"
+    "multimodal"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
@@ -5452,7 +5419,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 31,
+   "score": 30,
    "firstSeen": "2026-11-09"
   },
   {
@@ -5462,17 +5429,15 @@
    "channelId": "UCO66zvpQorlNfs_7hFCfmaw",
    "publishedAt": "2026-11-09T11:30:32Z",
    "duration": 1485,
-   "views": 144642,
-   "likes": 1469,
+   "views": 146118,
+   "likes": 1480,
    "tools": [
     "gemini"
    ],
-   "topics": [
-    "prompting"
-   ],
+   "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 62,
+   "score": 61,
    "firstSeen": "2026-11-10",
    "sentiment": 0.45,
    "comments": 20
@@ -5484,8 +5449,8 @@
    "channelId": "UCm09cJcKPNGDGxYe0WJgpjw",
    "publishedAt": "2026-11-08T22:49:53Z",
    "duration": 265,
-   "views": 110042,
-   "likes": 1301,
+   "views": 111276,
+   "likes": 1306,
    "tools": [
     "claude-code"
    ],
@@ -5495,7 +5460,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-11-11"
   },
   {
@@ -5505,7 +5470,7 @@
    "channelId": "UCRLtmL-3q53DST6eKsKc3xA",
    "publishedAt": "2026-11-08T22:48:50Z",
    "duration": 1916,
-   "views": 36,
+   "views": 37,
    "likes": 3,
    "tools": [
     "n8n"
@@ -5525,7 +5490,7 @@
    "channelId": "UCBUpCFXxg8oPsf5ujqWfhtQ",
    "publishedAt": "2026-11-08T14:00:39Z",
    "duration": 604,
-   "views": 7015,
+   "views": 7018,
    "likes": 68,
    "tools": [
     "seedance"
@@ -5535,7 +5500,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 50,
+   "score": 49,
    "firstSeen": "2026-11-09",
    "sentiment": 0.33,
    "comments": 6
@@ -5547,7 +5512,7 @@
    "channelId": "UCaNk22cLid93kifuVbVapcQ",
    "publishedAt": "2026-11-08T13:51:37Z",
    "duration": 727,
-   "views": 74845,
+   "views": 75337,
    "tools": [],
    "topics": [
     "agents"
@@ -5564,7 +5529,7 @@
    "channelId": "UCtL2GJfRnzzqunSTQS1l_pA",
    "publishedAt": "2026-11-08T13:30:29Z",
    "duration": 1987,
-   "views": 31851,
+   "views": 32045,
    "likes": 1529,
    "tools": [],
    "topics": [
@@ -5624,15 +5589,15 @@
    "channelId": "UCPGrgwfbkjTIgPoOh2q1BAg",
    "publishedAt": "2026-11-07T23:03:41Z",
    "duration": 1528,
-   "views": 34431,
-   "likes": 480,
+   "views": 34646,
+   "likes": 481,
    "tools": [],
    "topics": [
     "agents"
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 55,
+   "score": 54,
    "firstSeen": "2026-11-08",
    "sentiment": 0.15,
    "comments": 20
@@ -5644,8 +5609,8 @@
    "channelId": "UCICnxPFcVpogxFPSIkF3DoA",
    "publishedAt": "2026-11-07T20:45:24Z",
    "duration": 779,
-   "views": 2409,
-   "likes": 18,
+   "views": 2473,
+   "likes": 19,
    "tools": [
     "midjourney"
    ],
@@ -5666,8 +5631,8 @@
    "channelId": "UCNZEktrsM5oJZ-MK4jKPMOQ",
    "publishedAt": "2026-11-07T16:00:07Z",
    "duration": 2293,
-   "views": 29048,
-   "likes": 388,
+   "views": 29291,
+   "likes": 389,
    "tools": [],
    "topics": [
     "agents"
@@ -5686,7 +5651,7 @@
    "channelId": "UCSixL6OM3o5zi4ZaAg8IDVQ",
    "publishedAt": "2026-11-07T12:57:52Z",
    "duration": 177,
-   "views": 352,
+   "views": 356,
    "likes": 16,
    "tools": [
     "runway",
@@ -5710,8 +5675,8 @@
    "channelId": "UC7_0doTvioT9hjCrNCVd5Sw",
    "publishedAt": "2026-11-06T23:42:54Z",
    "duration": 326,
-   "views": 20508,
-   "likes": 207,
+   "views": 22093,
+   "likes": 209,
    "tools": [
     "gamma"
    ],
@@ -5750,8 +5715,8 @@
    "channelId": "UC6uxrKP5hBvDNUSupR7rL6g",
    "publishedAt": "2026-11-06T15:00:36Z",
    "duration": 504,
-   "views": 41421,
-   "likes": 750,
+   "views": 41615,
+   "likes": 751,
    "tools": [
     "google-flow"
    ],
@@ -5770,7 +5735,7 @@
    "channelId": "UCZ5kKclWpI5Yx4era12gTkw",
    "publishedAt": "2026-11-06T13:00:34Z",
    "duration": 754,
-   "views": 109,
+   "views": 114,
    "likes": 3,
    "tools": [
     "consensus"
@@ -5778,7 +5743,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 39,
+   "score": 38,
    "firstSeen": "2026-11-06"
   },
   {
@@ -5788,7 +5753,7 @@
    "channelId": "UCG_FwDTcyUQaQBmUSm-_gqw",
    "publishedAt": "2026-11-06T06:53:28Z",
    "duration": 691,
-   "views": 55,
+   "views": 57,
    "likes": 0,
    "tools": [
     "runway"
@@ -5806,8 +5771,8 @@
    "channelId": "UCFZaqHPRZ9onHj7kge-S-pw",
    "publishedAt": "2026-11-05T23:23:02Z",
    "duration": 220,
-   "views": 5531,
-   "likes": 53,
+   "views": 5745,
+   "likes": 54,
    "tools": [
     "researchrabbit"
    ],
@@ -5850,7 +5815,7 @@
    "channelId": "UCmt_G3aU7i6rSSL2Iv6j34A",
    "publishedAt": "2026-11-05T15:33:38Z",
    "duration": 484,
-   "views": 5474,
+   "views": 5486,
    "tools": [
     "kling"
    ],
@@ -5871,7 +5836,7 @@
    "channelId": "UCj83I0PrbdTDmoUXBosTyXg",
    "publishedAt": "2026-11-05T15:20:20Z",
    "duration": 294,
-   "views": 13166,
+   "views": 13350,
    "likes": 190,
    "tools": [
     "chatgpt",
@@ -5883,7 +5848,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 51,
+   "score": 50,
    "firstSeen": "2026-11-12",
    "sentiment": 0.09,
    "comments": 11
@@ -5915,7 +5880,7 @@
    "channelId": "UCvZpyt2fRQcLmGNUKPph3yg",
    "publishedAt": "2026-11-05T05:00:05Z",
    "duration": 1296,
-   "views": 5743,
+   "views": 5819,
    "likes": 57,
    "tools": [
     "copilot"
@@ -5933,7 +5898,7 @@
    "channelId": "UCXjJHDUDF8vWVHiFq91qyfg",
    "publishedAt": "2026-11-04T17:51:25Z",
    "duration": 575,
-   "views": 25348,
+   "views": 25587,
    "likes": 713,
    "tools": [
     "claude-code"
@@ -5943,7 +5908,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 57,
+   "score": 56,
    "firstSeen": "2026-11-05"
   },
   {
@@ -5953,8 +5918,8 @@
    "channelId": "UChpleBmo18P08aKCIgti38g",
    "publishedAt": "2026-11-04T16:40:16Z",
    "duration": 1965,
-   "views": 127688,
-   "likes": 1747,
+   "views": 128042,
+   "likes": 1753,
    "tools": [
     "claude"
    ],
@@ -6030,8 +5995,8 @@
    "channelId": "UCRcvTsFVixTJJ9zTSLmvVIg",
    "publishedAt": "2026-11-03T23:29:15Z",
    "duration": 299,
-   "views": 25215,
-   "likes": 216,
+   "views": 26008,
+   "likes": 217,
    "tools": [
     "runway"
    ],
@@ -6050,7 +6015,7 @@
    "channelId": "UClalrZEwVPSgDKOJQ7yqbVg",
    "publishedAt": "2026-11-03T15:00:34Z",
    "duration": 379,
-   "views": 2316,
+   "views": 2325,
    "likes": 231,
    "tools": [],
    "topics": [
@@ -6068,7 +6033,7 @@
    "channelId": "UCUjDQgufeSsHFRatlAuauQg",
    "publishedAt": "2026-11-03T12:58:51Z",
    "duration": 655,
-   "views": 7943,
+   "views": 7999,
    "likes": 198,
    "tools": [],
    "topics": [
@@ -6088,8 +6053,8 @@
    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
    "publishedAt": "2026-11-03T12:52:54Z",
    "duration": 5973,
-   "views": 165702,
-   "likes": 2084,
+   "views": 166958,
+   "likes": 2097,
    "tools": [
     "gemini"
    ],
@@ -6131,7 +6096,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-11-02T15:37:03Z",
    "duration": 799,
-   "views": 102429,
+   "views": 103006,
    "tools": [
     "claude-code"
    ],
@@ -6153,8 +6118,8 @@
    "channelId": "UCF9oIW4anDbuHK2eUqabeKw",
    "publishedAt": "2026-11-02T15:31:42Z",
    "duration": 462,
-   "views": 24736,
-   "likes": 335,
+   "views": 26838,
+   "likes": 336,
    "tools": [
     "tripo"
    ],
@@ -6173,7 +6138,7 @@
    "channelId": "UClalrZEwVPSgDKOJQ7yqbVg",
    "publishedAt": "2026-11-02T15:00:39Z",
    "duration": 376,
-   "views": 2097,
+   "views": 2104,
    "likes": 266,
    "tools": [],
    "topics": [
@@ -6191,8 +6156,8 @@
    "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
    "publishedAt": "2026-11-01T21:43:00Z",
    "duration": 290,
-   "views": 651574,
-   "likes": 15411,
+   "views": 661030,
+   "likes": 15642,
    "tools": [
     "claude-code"
    ],
@@ -6201,7 +6166,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 70,
+   "score": 69,
    "firstSeen": "2026-11-02",
    "sentiment": 0.4,
    "comments": 20
@@ -6253,7 +6218,7 @@
    "channelId": "UCqKRlX8Pi6xg-lAAzkt3wfA",
    "publishedAt": "2026-11-01T11:00:34Z",
    "duration": 850,
-   "views": 2393,
+   "views": 2400,
    "likes": 26,
    "tools": [
     "elevenlabs"
@@ -6263,7 +6228,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 42,
+   "score": 41,
    "firstSeen": "2026-11-01",
    "sentiment": 0,
    "comments": 0
@@ -6275,14 +6240,14 @@
    "channelId": "UCL6hXim3vigwpYk7EyHtfeg",
    "publishedAt": "2026-10-31T16:42:05Z",
    "duration": 324,
-   "views": 31014,
+   "views": 31668,
    "tools": [
     "kling"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-11-02",
    "sentiment": 0,
    "comments": 4
@@ -6302,7 +6267,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 28,
+   "score": 27,
    "firstSeen": "2026-11-15"
   },
   {
@@ -6368,7 +6333,7 @@
    "channelId": "UCLsZs88yY6S0t3ice4sucHw",
    "publishedAt": "2026-10-31T07:11:38Z",
    "duration": 484,
-   "views": 4582,
+   "views": 4586,
    "likes": 202,
    "tools": [
     "seedance"
@@ -6378,7 +6343,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 55,
+   "score": 54,
    "firstSeen": "2026-11-04",
    "sentiment": 0,
    "comments": 4
@@ -6390,7 +6355,7 @@
    "channelId": "UC19c7UnGVbIoMGAtGuuRQRg",
    "publishedAt": "2026-10-31T05:30:00Z",
    "duration": 256,
-   "views": 18510,
+   "views": 19137,
    "tools": [
     "google-flow"
    ],
@@ -6407,7 +6372,7 @@
    "channelId": "UCdNxNJY367Cd06z1GnhucaA",
    "publishedAt": "2026-10-31T04:30:34Z",
    "duration": 1321,
-   "views": 1322,
+   "views": 1349,
    "likes": 4,
    "tools": [
     "github-copilot"
@@ -6427,8 +6392,8 @@
    "channelId": "UCyWN-BnWSKeHEnNOYvvpNnA",
    "publishedAt": "2026-10-30T15:46:52Z",
    "duration": 842,
-   "views": 156291,
-   "likes": 2807,
+   "views": 158394,
+   "likes": 2825,
    "tools": [],
    "topics": [
     "agents",
@@ -6436,7 +6401,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 58,
    "firstSeen": "2026-11-02",
    "sentiment": 0.05,
    "comments": 20
@@ -6448,7 +6413,7 @@
    "channelId": "UCFgnrkpWLcGjSWDucCHhTmQ",
    "publishedAt": "2026-10-30T14:51:01Z",
    "duration": 660,
-   "views": 76587,
+   "views": 76993,
    "tools": [
     "seedance"
    ],
@@ -6470,8 +6435,8 @@
    "channelId": "UC4JX40jDee_tINbkjycV4Sg",
    "publishedAt": "2026-10-30T13:00:35Z",
    "duration": 1594,
-   "views": 117023,
-   "likes": 1886,
+   "views": 118458,
+   "likes": 1912,
    "tools": [],
    "topics": [
     "rag",
@@ -6491,15 +6456,15 @@
    "channelId": "UCuwpzP90g1LuGk6JUNms_AQ",
    "publishedAt": "2026-10-30T13:00:05Z",
    "duration": 1476,
-   "views": 152257,
-   "likes": 2122,
+   "views": 152978,
+   "likes": 2128,
    "tools": [
     "higgsfield"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 60,
+   "score": 59,
    "firstSeen": "2026-10-31",
    "sentiment": 0.3,
    "comments": 20
@@ -6550,7 +6515,7 @@
    "channelId": "UCLPcirxUrVl9DQX93hCWgEg",
    "publishedAt": "2026-10-30T10:10:57Z",
    "duration": 420,
-   "views": 26276,
+   "views": 26279,
    "likes": 218,
    "tools": [
     "gamma"
@@ -6572,7 +6537,7 @@
    "channelId": "UCEJoO7Zkfv45zIjuALuJLTQ",
    "publishedAt": "2026-10-30T10:00:10Z",
    "duration": 990,
-   "views": 2951,
+   "views": 2962,
    "likes": 41,
    "tools": [
     "copilot"
@@ -6595,7 +6560,7 @@
    "channelId": "UCKjOFIFE0q71IJ4GFx4brng",
    "publishedAt": "2026-10-30T07:48:51Z",
    "duration": 699,
-   "views": 3516,
+   "views": 3519,
    "likes": 130,
    "tools": [
     "notebooklm"
@@ -6613,8 +6578,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-10-30T07:00:34Z",
    "duration": 481,
-   "views": 84541,
-   "likes": 835,
+   "views": 85630,
+   "likes": 846,
    "tools": [
     "chatgpt"
    ],
@@ -6633,7 +6598,7 @@
    "channelId": "UCObs0kLIrDjX2LLSybqNaEA",
    "publishedAt": "2026-10-30T06:00:22Z",
    "duration": 504,
-   "views": 1357,
+   "views": 1361,
    "likes": 11,
    "tools": [
     "copilot"
@@ -6661,7 +6626,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 24,
+   "score": 23,
    "firstSeen": "2026-10-30"
   },
   {
@@ -6671,7 +6636,7 @@
    "channelId": "UCVMJPRXrBIOFDBZEaF-_pEA",
    "publishedAt": "2026-10-30T01:15:11Z",
    "duration": 273,
-   "views": 2286,
+   "views": 2315,
    "likes": 21,
    "tools": [
     "adobe-firefly"
@@ -6691,7 +6656,7 @@
    "channelId": "UCJ0cJ1pGnm4z24PIAIl5HVQ",
    "publishedAt": "2026-10-29T23:24:22Z",
    "duration": 900,
-   "views": 905,
+   "views": 923,
    "likes": 30,
    "tools": [
     "openevidence"
@@ -6712,8 +6677,8 @@
    "channelId": "UCY8mzqqGwl5_bTpBY9qLMAA",
    "publishedAt": "2026-10-29T18:00:09Z",
    "duration": 376,
-   "views": 968,
-   "likes": 6,
+   "views": 1730,
+   "likes": 7,
    "tools": [
     "zapier"
    ],
@@ -6723,7 +6688,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 36,
+   "score": 37,
    "firstSeen": "2026-10-31"
   },
   {
@@ -6733,8 +6698,8 @@
    "channelId": "UC-mTIBh__DzAqW495JHXy5A",
    "publishedAt": "2026-10-29T14:30:38Z",
    "duration": 522,
-   "views": 16075,
-   "likes": 235,
+   "views": 16104,
+   "likes": 236,
    "tools": [
     "claude-code"
    ],
@@ -6755,7 +6720,7 @@
    "channelId": "UCdPCDgbVFMYekKyYSI6-6TQ",
    "publishedAt": "2026-10-29T14:00:26Z",
    "duration": 341,
-   "views": 89,
+   "views": 91,
    "likes": 0,
    "tools": [
     "github-copilot"
@@ -6775,8 +6740,8 @@
    "channelId": "UCHypZnXHuljzvLY8lCPJREw",
    "publishedAt": "2026-10-29T13:59:35Z",
    "duration": 717,
-   "views": 7362,
-   "likes": 84,
+   "views": 7556,
+   "likes": 87,
    "tools": [
     "elevenlabs"
    ],
@@ -6816,8 +6781,8 @@
    "channelId": "UC8_RSKwbU1OmZWNEoLV1tQg",
    "publishedAt": "2026-10-29T13:05:51Z",
    "duration": 1753,
-   "views": 84521,
-   "likes": 1380,
+   "views": 85024,
+   "likes": 1390,
    "tools": [
     "claude-code"
    ],
@@ -6836,7 +6801,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-10-29T10:53:46Z",
    "duration": 2627,
-   "views": 316,
+   "views": 317,
    "likes": 8,
    "tools": [
     "scispace"
@@ -6856,7 +6821,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-10-29T09:43:59Z",
    "duration": 2307,
-   "views": 364,
+   "views": 365,
    "likes": 10,
    "tools": [
     "scispace"
@@ -6877,7 +6842,7 @@
    "channelId": "UCDB9ZoX2sC9SVg6q13LIiUA",
    "publishedAt": "2026-10-29T08:12:31Z",
    "duration": 1737,
-   "views": 1196,
+   "views": 1218,
    "likes": 13,
    "tools": [
     "github-copilot"
@@ -6900,8 +6865,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-10-29T07:00:37Z",
    "duration": 386,
-   "views": 77645,
-   "likes": 860,
+   "views": 78770,
+   "likes": 869,
    "tools": [],
    "topics": [
     "data"
@@ -6920,7 +6885,7 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-10-28T17:51:54Z",
    "duration": 399,
-   "views": 55219,
+   "views": 55221,
    "tools": [
     "kling",
     "seedance"
@@ -6938,8 +6903,8 @@
    "channelId": "UCULYTrFvN-HXakYXMHclCzQ",
    "publishedAt": "2026-10-28T16:00:20Z",
    "duration": 700,
-   "views": 73418,
-   "likes": 1867,
+   "views": 74247,
+   "likes": 1877,
    "tools": [
     "gemini"
    ],
@@ -6958,7 +6923,7 @@
    "channelId": "UCsvqVGtbbyHaMoevxPAq9Fg",
    "publishedAt": "2026-10-28T14:30:21Z",
    "duration": 13498,
-   "views": 9205,
+   "views": 9258,
    "likes": 99,
    "tools": [
     "chatgpt"
@@ -6988,7 +6953,7 @@
    "topics": [],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 45,
+   "score": 44,
    "firstSeen": "2026-10-31"
   },
   {
@@ -6998,8 +6963,8 @@
    "channelId": "UCA-mWX9CvCTVFWRMb9bKc9w",
    "publishedAt": "2026-10-28T13:00:28Z",
    "duration": 1671,
-   "views": 661225,
-   "likes": 9575,
+   "views": 668764,
+   "likes": 9681,
    "tools": [],
    "topics": [
     "agents"
@@ -7038,8 +7003,8 @@
    "channelId": "UCW5YeuERMmlnqo4oq8vwUpg",
    "publishedAt": "2026-10-28T10:36:43Z",
    "duration": 364,
-   "views": 8067,
-   "likes": 41,
+   "views": 8101,
+   "likes": 42,
    "tools": [
     "github-copilot"
    ],
@@ -7056,7 +7021,7 @@
    "channelId": "UCLyH9zkpe7YYMWfglj5u1KA",
    "publishedAt": "2026-10-27T15:14:23Z",
    "duration": 8380,
-   "views": 1943,
+   "views": 1983,
    "likes": 25,
    "tools": [
     "google-cloud"
@@ -7074,7 +7039,7 @@
    "channelId": "UCloCjpFkjlNb_5Gz_bsg3uw",
    "publishedAt": "2026-10-27T14:00:11Z",
    "duration": 1247,
-   "views": 1698,
+   "views": 1712,
    "likes": 13,
    "tools": [
     "n8n",
@@ -7115,7 +7080,7 @@
    "channelId": "UCE4SsVdb66-2MiSZNJTXDZg",
    "publishedAt": "2026-10-26T18:51:04Z",
    "duration": 241,
-   "views": 1868,
+   "views": 1956,
    "likes": 8,
    "tools": [
     "runway"
@@ -7137,8 +7102,8 @@
    "channelId": "UCv7m_ohx9SNmgeyOScsG_Pw",
    "publishedAt": "2026-10-26T18:00:04Z",
    "duration": 746,
-   "views": 84954,
-   "likes": 1450,
+   "views": 86611,
+   "likes": 1470,
    "tools": [
     "higgsfield"
    ],
@@ -7155,8 +7120,8 @@
    "channelId": "UCW5YeuERMmlnqo4oq8vwUpg",
    "publishedAt": "2026-10-26T09:22:34Z",
    "duration": 340,
-   "views": 11385,
-   "likes": 57,
+   "views": 11491,
+   "likes": 58,
    "tools": [
     "github-copilot"
    ],
@@ -7173,15 +7138,15 @@
    "channelId": "UCW5YeuERMmlnqo4oq8vwUpg",
    "publishedAt": "2026-10-26T09:19:38Z",
    "duration": 731,
-   "views": 21500,
-   "likes": 149,
+   "views": 21959,
+   "likes": 151,
    "tools": [
     "github-copilot"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-10-26",
    "sentiment": -0.25,
    "comments": 4
@@ -7193,7 +7158,7 @@
    "channelId": "UCxGKLtt1t1FiGLABFKA0Zqw",
    "publishedAt": "2026-10-26T09:10:41Z",
    "duration": 248,
-   "views": 15131,
+   "views": 15136,
    "likes": 174,
    "tools": [
     "meshy"
@@ -7201,7 +7166,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 55,
+   "score": 54,
    "firstSeen": "2026-10-29",
    "sentiment": 0.75,
    "comments": 20
@@ -7213,8 +7178,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-10-26T07:00:12Z",
    "duration": 578,
-   "views": 25735,
-   "likes": 236,
+   "views": 25776,
+   "likes": 237,
    "tools": [],
    "topics": [
     "presenting"
@@ -7232,8 +7197,8 @@
    "channelId": "UCi9fHkFgmvKGgUxQXxCUYfQ",
    "publishedAt": "2026-10-26T00:23:05Z",
    "duration": 1066,
-   "views": 9650,
-   "likes": 104,
+   "views": 9906,
+   "likes": 105,
    "tools": [
     "chatgpt"
    ],
@@ -7252,8 +7217,8 @@
    "channelId": "UCXyUDRQ7UYrZQAe_TC-i4Xg",
    "publishedAt": "2026-10-25T17:33:16Z",
    "duration": 1600,
-   "views": 2493,
-   "likes": 59,
+   "views": 2602,
+   "likes": 61,
    "tools": [
     "adobe-firefly"
    ],
@@ -7274,8 +7239,8 @@
    "channelId": "UCj83I0PrbdTDmoUXBosTyXg",
    "publishedAt": "2026-10-25T09:30:23Z",
    "duration": 763,
-   "views": 36305,
-   "likes": 650,
+   "views": 36376,
+   "likes": 651,
    "tools": [
     "suno"
    ],
@@ -7312,7 +7277,7 @@
    "channelId": "UC6RZk1j3SyBtDKPVDBY7X4Q",
    "publishedAt": "2026-10-24T14:00:24Z",
    "duration": 212,
-   "views": 2393,
+   "views": 2412,
    "likes": 12,
    "tools": [
     "claude"
@@ -7330,8 +7295,8 @@
    "channelId": "UC4JX40jDee_tINbkjycV4Sg",
    "publishedAt": "2026-10-24T14:00:00Z",
    "duration": 2901,
-   "views": 421395,
-   "likes": 4600,
+   "views": 426114,
+   "likes": 4638,
    "tools": [
     "claude-code"
    ],
@@ -7350,8 +7315,8 @@
    "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
    "publishedAt": "2026-10-24T13:00:28Z",
    "duration": 703,
-   "views": 135871,
-   "likes": 1569,
+   "views": 136211,
+   "likes": 1573,
    "tools": [],
    "topics": [
     "agents"
@@ -7368,7 +7333,7 @@
    "channelId": "UCmRaku8uYTNJ8VMA-w1X39g",
    "publishedAt": "2026-10-23T21:25:04Z",
    "duration": 430,
-   "views": 12969,
+   "views": 13027,
    "likes": 305,
    "tools": [
     "google-flow"
@@ -7388,8 +7353,8 @@
    "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
    "publishedAt": "2026-10-23T20:22:12Z",
    "duration": 665,
-   "views": 150356,
-   "likes": 2403,
+   "views": 150922,
+   "likes": 2410,
    "tools": [],
    "topics": [
     "prompting"
@@ -7406,7 +7371,7 @@
    "channelId": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
    "publishedAt": "2026-10-23T17:27:15Z",
    "duration": 557,
-   "views": 7547,
+   "views": 7579,
    "likes": 80,
    "tools": [
     "github-copilot"
@@ -7426,7 +7391,7 @@
    "channelId": "UC4SJfBX0tBamgUQiT1oPOAg",
    "publishedAt": "2026-10-23T14:28:13Z",
    "duration": 961,
-   "views": 15231,
+   "views": 15404,
    "likes": 132,
    "tools": [
     "elevenlabs"
@@ -7436,7 +7401,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 46,
+   "score": 45,
    "firstSeen": "2026-10-24"
   },
   {
@@ -7446,8 +7411,8 @@
    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
    "publishedAt": "2026-10-23T14:10:25Z",
    "duration": 630,
-   "views": 129049,
-   "likes": 880,
+   "views": 129156,
+   "likes": 881,
    "tools": [
     "gemini"
    ],
@@ -7468,7 +7433,7 @@
    "channelId": "UC-TCNuRc61HZTjYY81qRuew",
    "publishedAt": "2026-10-23T11:30:12Z",
    "duration": 661,
-   "views": 36469,
+   "views": 36916,
    "tools": [
     "google-flow"
    ],
@@ -7507,7 +7472,7 @@
    "channelId": "UC4ay94l73_FLJ_WJkIqLnSw",
    "publishedAt": "2026-10-23T07:03:29Z",
    "duration": 616,
-   "views": 35297,
+   "views": 35312,
    "likes": 768,
    "tools": [
     "notebooklm"
@@ -7527,8 +7492,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-10-23T07:00:06Z",
    "duration": 614,
-   "views": 134243,
-   "likes": 1336,
+   "views": 135978,
+   "likes": 1353,
    "tools": [],
    "topics": [
     "agents"
@@ -7600,7 +7565,7 @@
    "channelId": "UCdNj_PP__5kKtjZabuEjbqA",
    "publishedAt": "2026-10-22T15:09:47Z",
    "duration": 1602,
-   "views": 250202,
+   "views": 254893,
    "tools": [],
    "topics": [
     "multimodal"
@@ -7617,7 +7582,7 @@
    "channelId": "UC5UIMngWquLaJXW301U_FNA",
    "publishedAt": "2026-10-22T13:00:11Z",
    "duration": 701,
-   "views": 4484,
+   "views": 4494,
    "likes": 83,
    "tools": [
     "notebooklm"
@@ -7635,8 +7600,8 @@
    "channelId": "UC8butISFwT-Wl7EV0hUK0BQ",
    "publishedAt": "2026-10-22T12:08:35Z",
    "duration": 7816,
-   "views": 120320,
-   "likes": 1094,
+   "views": 120621,
+   "likes": 1100,
    "tools": [],
    "topics": [
     "agents"
@@ -7655,8 +7620,8 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-10-22T11:00:04Z",
    "duration": 466,
-   "views": 155380,
-   "likes": 2521,
+   "views": 156362,
+   "likes": 2533,
    "tools": [],
    "topics": [
     "llms"
@@ -7673,8 +7638,8 @@
    "channelId": "UCt4j-YechMCKZrp6KgiZSIw",
    "publishedAt": "2026-10-21T20:46:33Z",
    "duration": 734,
-   "views": 151809,
-   "likes": 1237,
+   "views": 160891,
+   "likes": 1318,
    "tools": [
     "chatgpt"
    ],
@@ -7691,7 +7656,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-10-21T14:11:14Z",
    "duration": 606,
-   "views": 96203,
+   "views": 96458,
    "tools": [
     "claude-code"
    ],
@@ -7710,7 +7675,7 @@
    "channelId": "UCK-Yq0PKk97nWXNSqmLeXOg",
    "publishedAt": "2026-10-21T12:59:58Z",
    "duration": 535,
-   "views": 22484,
+   "views": 22680,
    "tools": [
     "seedance"
    ],
@@ -7727,15 +7692,15 @@
    "channelId": "UCuwpzP90g1LuGk6JUNms_AQ",
    "publishedAt": "2026-10-21T11:00:16Z",
    "duration": 1248,
-   "views": 386551,
-   "likes": 5702,
+   "views": 389025,
+   "likes": 5727,
    "tools": [
     "higgsfield"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 59,
+   "score": 58,
    "firstSeen": "2026-10-22"
   },
   {
@@ -7745,7 +7710,7 @@
    "channelId": "UCz9e8s9x8QbyyYTGftoXn2g",
    "publishedAt": "2026-10-21T07:24:24Z",
    "duration": 235,
-   "views": 4749,
+   "views": 4790,
    "likes": 27,
    "tools": [
     "meshy"
@@ -7763,7 +7728,7 @@
    "channelId": "UCg_u9QlUisVk89RizEpEvFA",
    "publishedAt": "2026-10-20T15:30:32Z",
    "duration": 153,
-   "views": 2104,
+   "views": 2154,
    "likes": 17,
    "tools": [
     "descript"
@@ -7801,7 +7766,7 @@
    "channelId": "UCivuaL4kndgS5uIU2R5yELA",
    "publishedAt": "2026-10-20T11:37:32Z",
    "duration": 1537,
-   "views": 56,
+   "views": 59,
    "likes": 1,
    "tools": [
     "zapier"
@@ -7811,7 +7776,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 31,
+   "score": 30,
    "firstSeen": "2026-10-20"
   },
   {
@@ -7821,7 +7786,7 @@
    "channelId": "UCtZTZt9fI91Xp-PVTPBESQQ",
    "publishedAt": "2026-10-20T11:30:08Z",
    "duration": 484,
-   "views": 817,
+   "views": 823,
    "likes": 6,
    "tools": [
     "n8n"
@@ -7839,8 +7804,8 @@
    "channelId": "UCqKRlX8Pi6xg-lAAzkt3wfA",
    "publishedAt": "2026-10-20T09:59:22Z",
    "duration": 685,
-   "views": 3659,
-   "likes": 39,
+   "views": 3764,
+   "likes": 41,
    "tools": [
     "midjourney"
    ],
@@ -7857,7 +7822,7 @@
    "channelId": "UCdDhEI_1fRt185Yu8KXJNrA",
    "publishedAt": "2026-10-20T08:44:34Z",
    "duration": 401,
-   "views": 4135,
+   "views": 4138,
    "likes": 81,
    "tools": [
     "hailuo"
@@ -7877,8 +7842,8 @@
    "channelId": "UCXtsU8kjQbX55eaK7ksk2bQ",
    "publishedAt": "2026-10-20T05:13:01Z",
    "duration": 421,
-   "views": 9749,
-   "likes": 325,
+   "views": 9926,
+   "likes": 327,
    "tools": [
     "google-flow"
    ],
@@ -7895,7 +7860,7 @@
    "channelId": "UC_9fFAxfSiq0i863njzSm0g",
    "publishedAt": "2026-10-20T00:39:10Z",
    "duration": 1010,
-   "views": 4408,
+   "views": 4409,
    "likes": 352,
    "tools": [],
    "topics": [
@@ -7914,7 +7879,7 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-10-19T15:07:51Z",
    "duration": 617,
-   "views": 242632,
+   "views": 243393,
    "tools": [
     "meshy"
    ],
@@ -7931,14 +7896,14 @@
    "channelId": "UC7w-h_xk9cYZefKk-_JcKNg",
    "publishedAt": "2026-10-19T13:53:10Z",
    "duration": 875,
-   "views": 28853,
+   "views": 28909,
    "tools": [
     "suno"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 52,
+   "score": 51,
    "firstSeen": "2026-10-19"
   },
   {
@@ -7948,7 +7913,7 @@
    "channelId": "UCCQ1uKUUYUXDnjYTAJUppQA",
    "publishedAt": "2026-10-19T13:20:29Z",
    "duration": 1091,
-   "views": 60481,
+   "views": 60717,
    "tools": [
     "claude"
    ],
@@ -7968,8 +7933,8 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-10-19T11:00:06Z",
    "duration": 648,
-   "views": 172993,
-   "likes": 2111,
+   "views": 173926,
+   "likes": 2123,
    "tools": [],
    "topics": [
     "agents"
@@ -7986,7 +7951,7 @@
    "channelId": "UCnp-eHEjKlgMcDs8Pst9TPg",
    "publishedAt": "2026-10-18T15:41:55Z",
    "duration": 3437,
-   "views": 2281,
+   "views": 2310,
    "likes": 21,
    "tools": [
     "notebooklm"
@@ -8012,7 +7977,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-10-21"
   },
   {
@@ -8053,7 +8018,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 27,
+   "score": 26,
    "firstSeen": "2026-10-18"
   },
   {
@@ -8073,7 +8038,7 @@
    ],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 29,
+   "score": 28,
    "firstSeen": "2026-10-19"
   },
   {
@@ -8083,7 +8048,7 @@
    "channelId": "UC2GgHTCBhwCrzVcjH06RwVA",
    "publishedAt": "2026-10-17T09:47:18Z",
    "duration": 401,
-   "views": 167184,
+   "views": 171896,
    "tools": [
     "chatgpt"
    ],
@@ -8102,7 +8067,7 @@
    "channelId": "UCObs0kLIrDjX2LLSybqNaEA",
    "publishedAt": "2026-10-17T07:45:16Z",
    "duration": 833,
-   "views": 1361,
+   "views": 1365,
    "likes": 11,
    "tools": [
     "n8n"
@@ -8123,7 +8088,7 @@
    "channelId": "UCXyUDRQ7UYrZQAe_TC-i4Xg",
    "publishedAt": "2026-10-16T16:35:13Z",
    "duration": 529,
-   "views": 1702,
+   "views": 1717,
    "likes": 7,
    "tools": [
     "adobe-firefly"
@@ -8133,7 +8098,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 36,
+   "score": 35,
    "firstSeen": "2026-10-17"
   },
   {
@@ -8143,7 +8108,7 @@
    "channelId": "UCdNj_PP__5kKtjZabuEjbqA",
    "publishedAt": "2026-10-16T16:12:54Z",
    "duration": 1227,
-   "views": 797667,
+   "views": 800580,
    "tools": [
     "seedance"
    ],
@@ -8162,8 +8127,8 @@
    "channelId": "UC2LUqhg0ZqCTPeBbP7rEUlw",
    "publishedAt": "2026-10-16T13:36:31Z",
    "duration": 809,
-   "views": 15044,
-   "likes": 380,
+   "views": 15213,
+   "likes": 382,
    "tools": [
     "midjourney"
    ],
@@ -8180,7 +8145,7 @@
    "channelId": "UC1aO7Yq1v8g820mYSNyFD7A",
    "publishedAt": "2026-10-16T13:27:30Z",
    "duration": 800,
-   "views": 67215,
+   "views": 67217,
    "likes": 2576,
    "tools": [
     "tripo"
@@ -8198,7 +8163,7 @@
    "channelId": "UC9DkNaZ8IaBD3CwV6IMNcPw",
    "publishedAt": "2026-10-16T10:53:49Z",
    "duration": 269,
-   "views": 28559,
+   "views": 28563,
    "likes": 229,
    "tools": [
     "replit"
@@ -8209,7 +8174,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-10-16"
   },
   {
@@ -8219,7 +8184,7 @@
    "channelId": "UCrxw9tSE5fsCgLnp5BrlA4g",
    "publishedAt": "2026-10-16T05:53:33Z",
    "duration": 233,
-   "views": 2870,
+   "views": 2871,
    "likes": 72,
    "tools": [
     "perplexity"
@@ -8237,7 +8202,7 @@
    "channelId": "UCcCzzSbdw5-qmdF_NuTtb2w",
    "publishedAt": "2026-10-16T04:30:00Z",
    "duration": 656,
-   "views": 4990,
+   "views": 5003,
    "likes": 133,
    "tools": [
     "midjourney"
@@ -8245,7 +8210,7 @@
    "topics": [],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 35,
+   "score": 34,
    "firstSeen": "2026-10-16"
   },
   {
@@ -8255,7 +8220,7 @@
    "channelId": "UCgoJjdR6-7AMu9fDitb6nVw",
    "publishedAt": "2026-10-15T20:13:42Z",
    "duration": 334,
-   "views": 16099,
+   "views": 16172,
    "likes": 281,
    "tools": [
     "replit"
@@ -8273,8 +8238,8 @@
    "channelId": "UC37JpWP5PxLSma2lh79HU9A",
    "publishedAt": "2026-10-15T18:30:29Z",
    "duration": 584,
-   "views": 56261,
-   "likes": 1102,
+   "views": 56612,
+   "likes": 1115,
    "tools": [],
    "topics": [
     "multimodal"
@@ -8291,7 +8256,7 @@
    "channelId": "UC5CugyvTdOloiuTc9nN09TA",
    "publishedAt": "2026-10-15T17:20:18Z",
    "duration": 3898,
-   "views": 21847,
+   "views": 22099,
    "likes": 235,
    "tools": [
     "copilot"
@@ -8301,7 +8266,7 @@
    ],
    "difficulty": "advanced",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-10-16"
   },
   {
@@ -8329,8 +8294,8 @@
    "channelId": "UCPIaUiX5IjvUFIT572wjoAw",
    "publishedAt": "2026-10-15T13:00:36Z",
    "duration": 574,
-   "views": 15382,
-   "likes": 1010,
+   "views": 15387,
+   "likes": 1009,
    "tools": [],
    "topics": [
     "multimodal",
@@ -8348,15 +8313,15 @@
    "channelId": "UCENTmbKaTphpWV2R2evVz2A",
    "publishedAt": "2026-10-15T12:00:02Z",
    "duration": 4326,
-   "views": 9258,
-   "likes": 145,
+   "views": 9345,
+   "likes": 146,
    "tools": [
     "github-copilot"
    ],
    "topics": [],
    "difficulty": "intermediate",
    "difficultySource": "heuristic",
-   "score": 46,
+   "score": 45,
    "firstSeen": "2026-10-16"
   },
   {
@@ -8388,7 +8353,7 @@
    "publishedAt": "2026-10-14T19:00:26Z",
    "duration": 329,
    "views": 14360,
-   "likes": 266,
+   "likes": 265,
    "tools": [
     "canva"
    ],
@@ -8405,7 +8370,7 @@
    "channelId": "UCqsZUxe7VrCliFxNaGrhQ8Q",
    "publishedAt": "2026-10-14T18:10:25Z",
    "duration": 6200,
-   "views": 1014,
+   "views": 1016,
    "likes": 18,
    "tools": [
     "github-copilot"
@@ -8425,7 +8390,7 @@
    "channelId": "UCnp8oGw8OncgIwMwAo4NjSg",
    "publishedAt": "2026-10-14T04:29:03Z",
    "duration": 324,
-   "views": 7596,
+   "views": 7606,
    "likes": 81,
    "tools": [
     "zapier"
@@ -8445,8 +8410,8 @@
    "channelId": "UCK9Wa_8W_G07gxfm0m3_iyQ",
    "publishedAt": "2026-10-14T03:10:49Z",
    "duration": 1276,
-   "views": 105254,
-   "likes": 1745,
+   "views": 105677,
+   "likes": 1749,
    "tools": [
     "claude-code"
    ],
@@ -8465,8 +8430,8 @@
    "channelId": "UCJKkyXQxqecEwAKdwQdSVdg",
    "publishedAt": "2026-10-13T21:27:03Z",
    "duration": 450,
-   "views": 52438,
-   "likes": 887,
+   "views": 52715,
+   "likes": 891,
    "tools": [
     "seedance"
    ],
@@ -8486,7 +8451,7 @@
    "channelId": "UCCZAmBcUA5QFQyRxpK7uSLA",
    "publishedAt": "2026-10-13T15:00:04Z",
    "duration": 166,
-   "views": 719,
+   "views": 722,
    "likes": 17,
    "tools": [
     "n8n"
@@ -8504,8 +8469,8 @@
    "channelId": "UCEJoO7Zkfv45zIjuALuJLTQ",
    "publishedAt": "2026-10-13T14:59:09Z",
    "duration": 742,
-   "views": 44474,
-   "likes": 359,
+   "views": 45463,
+   "likes": 367,
    "tools": [
     "copilot"
    ],
@@ -8522,7 +8487,7 @@
    "channelId": "UCDOUnLypYZFVGjB70QkR8ZQ",
    "publishedAt": "2026-10-13T14:31:38Z",
    "duration": 1469,
-   "views": 2603,
+   "views": 2636,
    "likes": 33,
    "tools": [
     "replit"
@@ -8540,7 +8505,7 @@
    "channelId": "UCdR7eGozLjafYMTd2BFnJaQ",
    "publishedAt": "2026-10-13T13:43:02Z",
    "duration": 1052,
-   "views": 69123,
+   "views": 69796,
    "tools": [
     "n8n"
    ],
@@ -8559,8 +8524,8 @@
    "channelId": "UCwAnu01qlnVg1Ai2AbtTMaA",
    "publishedAt": "2026-10-13T13:00:11Z",
    "duration": 921,
-   "views": 394220,
-   "likes": 4119,
+   "views": 398337,
+   "likes": 4156,
    "tools": [
     "chatgpt"
    ],
@@ -8581,7 +8546,7 @@
    "channelId": "UCoW_UALiFIz9ADuT8yY1SRw",
    "publishedAt": "2026-10-13T11:41:12Z",
    "duration": 489,
-   "views": 5478,
+   "views": 5505,
    "likes": 115,
    "tools": [
     "notebooklm"
@@ -8589,7 +8554,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 31,
+   "score": 30,
    "firstSeen": "2026-10-13"
   },
   {
@@ -8599,15 +8564,15 @@
    "channelId": "UCOfNwd_M3wM3XzODGzAgmiQ",
    "publishedAt": "2026-10-13T04:54:33Z",
    "duration": 432,
-   "views": 116475,
-   "likes": 2037,
+   "views": 116681,
+   "likes": 2041,
    "tools": [
     "seedance"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 55,
+   "score": 54,
    "firstSeen": "2026-10-25"
   },
   {
@@ -8617,8 +8582,8 @@
    "channelId": "UCWZwfV3ICOt3uEPpW6hYK4g",
    "publishedAt": "2026-10-12T17:54:30Z",
    "duration": 1691,
-   "views": 151410,
-   "likes": 1525,
+   "views": 152784,
+   "likes": 1539,
    "tools": [
     "claude"
    ],
@@ -8635,8 +8600,8 @@
    "channelId": "UC-Iu-wRWwWX8NjVRxDnW8JA",
    "publishedAt": "2026-10-12T16:30:28Z",
    "duration": 702,
-   "views": 280218,
-   "likes": 1713,
+   "views": 283560,
+   "likes": 1726,
    "tools": [
     "copilot"
    ],
@@ -8653,7 +8618,7 @@
    "channelId": "UCrxw9tSE5fsCgLnp5BrlA4g",
    "publishedAt": "2026-10-12T06:17:03Z",
    "duration": 254,
-   "views": 3552,
+   "views": 3561,
    "likes": 110,
    "tools": [
     "adobe-firefly"
@@ -8673,8 +8638,8 @@
    "channelId": "UCgscS8mBsQZ5sFRkJIFWD7Q",
    "publishedAt": "2026-10-12T04:49:14Z",
    "duration": 1232,
-   "views": 106033,
-   "likes": 1772,
+   "views": 106167,
+   "likes": 1774,
    "tools": [
     "claude"
    ],
@@ -8691,7 +8656,7 @@
    "channelId": "UCFwFbffHnvXbVJsrCPkOxDA",
    "publishedAt": "2026-10-11T09:30:18Z",
    "duration": 317,
-   "views": 5309,
+   "views": 5341,
    "likes": 94,
    "tools": [
     "suno"
@@ -8705,72 +8670,13 @@
    "firstSeen": "2026-10-13"
   },
   {
-   "id": "u5LgAl-smbc",
-   "title": "ElevenLabs AI Tutorial 2026 | Realistic AI Voices, Voice Cloning & More",
-   "channel": "Ai Source",
-   "channelId": "UC9DkNaZ8IaBD3CwV6IMNcPw",
-   "publishedAt": "2026-10-10T12:47:38Z",
-   "duration": 210,
-   "views": 24356,
-   "likes": 212,
-   "tools": [
-    "elevenlabs"
-   ],
-   "topics": [
-    "multimodal"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 46,
-   "firstSeen": "2026-10-11"
-  },
-  {
-   "id": "jXNP_qz_ScA",
-   "title": "How to use Canva Magic Studio AI tools.mp4[2026 Full Guide]",
-   "channel": "Extreme How To's",
-   "channelId": "UCXr9yCrRxZzgDJqPOgZdedg",
-   "publishedAt": "2026-10-10T09:53:58Z",
-   "duration": 150,
-   "views": 10,
-   "likes": 0,
-   "tools": [
-    "canva"
-   ],
-   "topics": [],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 27,
-   "firstSeen": "2026-10-10"
-  },
-  {
-   "id": "omihvjf0A2k",
-   "title": "Getting started with Claude Code Projects",
-   "channel": "Claude",
-   "channelId": "UCV03SRZXJEz-hchIAogeJOg",
-   "publishedAt": "2026-10-09T19:49:09Z",
-   "duration": 273,
-   "views": 458175,
-   "likes": 5047,
-   "tools": [
-    "claude-code"
-   ],
-   "topics": [
-    "chat-basics",
-    "coding"
-   ],
-   "difficulty": "beginner",
-   "difficultySource": "heuristic",
-   "score": 56,
-   "firstSeen": "2026-10-10"
-  },
-  {
    "id": "aHolSPjZVu4",
    "title": "How to Write VIRAL AI Video Prompts with NotebookLM (FREE & Unlimited)",
    "channel": "Roboverse",
    "channelId": "UCZ3KGRwOA_uONNE_6VGG2bA",
    "publishedAt": "2026-10-05T12:00:20Z",
    "duration": 594,
-   "views": 43279,
+   "views": 43379,
    "tools": [
     "notebooklm"
    ],
@@ -8791,7 +8697,7 @@
    "channelId": "UCZ3KGRwOA_uONNE_6VGG2bA",
    "publishedAt": "2026-10-04T13:00:26Z",
    "duration": 703,
-   "views": 282419,
+   "views": 285108,
    "tools": [
     "google-flow"
    ],
@@ -8813,7 +8719,7 @@
    "channelId": "UCZf_9SblvM8iTTkouFEcHtA",
    "publishedAt": "2026-10-03T14:05:16Z",
    "duration": 669,
-   "views": 14595,
+   "views": 14606,
    "likes": 234,
    "tools": [
     "google-cloud"
@@ -8834,15 +8740,15 @@
    "channelId": "UC8wZnXYK_CGKlBcZp-GxYPA",
    "publishedAt": "2026-10-02T16:00:01Z",
    "duration": 4116,
-   "views": 27206,
-   "likes": 320,
+   "views": 27716,
+   "likes": 322,
    "tools": [
     "google-cloud"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 47,
+   "score": 46,
    "firstSeen": "2026-11-13",
    "evergreen": true
   },
@@ -8853,7 +8759,7 @@
    "channelId": "UCdR7eGozLjafYMTd2BFnJaQ",
    "publishedAt": "2026-10-02T15:00:07Z",
    "duration": 649,
-   "views": 158489,
+   "views": 159765,
    "tools": [
     "google-flow"
    ],
@@ -8873,7 +8779,7 @@
    "channelId": "UC5fs7PookxGfDPTo-RU0ReQ",
    "publishedAt": "2026-10-01T15:30:28Z",
    "duration": 859,
-   "views": 12560,
+   "views": 12592,
    "likes": 120,
    "tools": [
     "julius"
@@ -8897,7 +8803,7 @@
    "channelId": "UCZ3KGRwOA_uONNE_6VGG2bA",
    "publishedAt": "2026-09-25T15:21:22Z",
    "duration": 1022,
-   "views": 264691,
+   "views": 265550,
    "tools": [
     "higgsfield"
    ],
@@ -8915,7 +8821,7 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-09-23T18:35:30+00:00",
    "duration": 564,
-   "views": 37369,
+   "views": 37413,
    "likes": 237,
    "tools": [
     "zapier"
@@ -8936,7 +8842,7 @@
    "channelId": "UCx9mhvLaKCpQ6rMLwK9t57Q",
    "publishedAt": "2026-09-23T01:57:50Z",
    "duration": 469,
-   "views": 4806,
+   "views": 4837,
    "likes": 131,
    "tools": [
     "perplexity"
@@ -8955,8 +8861,8 @@
    "channelId": "UCQz_bT9XdLZutlin8ULpfhA",
    "publishedAt": "2026-09-22T02:23:22Z",
    "duration": 558,
-   "views": 32388,
-   "likes": 232,
+   "views": 32882,
+   "likes": 233,
    "tools": [
     "tripo"
    ],
@@ -8974,7 +8880,7 @@
    "channelId": "UCMIo4MSFOViMfcu6_SoyNtg",
    "publishedAt": "2026-09-21T19:59:52Z",
    "duration": 326,
-   "views": 20710,
+   "views": 20711,
    "likes": 240,
    "tools": [
     "pika"
@@ -8995,7 +8901,7 @@
    "channelId": "UCGpiH6Sq59y79dk0LwEo-Iw",
    "publishedAt": "2026-09-17T14:36:35Z",
    "duration": 526,
-   "views": 2294,
+   "views": 2315,
    "likes": 48,
    "tools": [
     "researchrabbit"
@@ -9003,7 +8909,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 41,
+   "score": 40,
    "firstSeen": "2026-10-12",
    "evergreen": true
   },
@@ -9014,8 +8920,8 @@
    "channelId": "UC0yHbz4OxdQFwmVX2BBQqLg",
    "publishedAt": "2026-09-16T17:03:33Z",
    "duration": 1030,
-   "views": 75211,
-   "likes": 453,
+   "views": 75813,
+   "likes": 458,
    "tools": [
     "suno"
    ],
@@ -9033,7 +8939,7 @@
    "channelId": "UCrxw9tSE5fsCgLnp5BrlA4g",
    "publishedAt": "2026-09-14T06:53:41Z",
    "duration": 338,
-   "views": 5638,
+   "views": 5933,
    "likes": 163,
    "tools": [
     "gamma"
@@ -9054,13 +8960,14 @@
    "channelId": "UC8Y7D0gwKM1kr2rq4lUOLYw",
    "publishedAt": "2026-09-10T22:30:38Z",
    "duration": 564,
-   "views": 476,
+   "views": 482,
    "likes": 1,
    "tools": [
     "luma-dream-machine"
    ],
    "topics": [
-    "multimodal"
+    "multimodal",
+    "prompting"
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
@@ -9077,7 +8984,7 @@
    "channelId": "UC8jIq2GuOzQp2NrX4f2nGVQ",
    "publishedAt": "2026-09-10T17:30:29Z",
    "duration": 319,
-   "views": 13255,
+   "views": 13258,
    "tools": [
     "gpt-sol"
    ],
@@ -9095,7 +9002,7 @@
    "channelId": "UCMOywNG1BrCQ_Vn5LbTUeow",
    "publishedAt": "2026-09-08T19:00:24Z",
    "duration": 1644,
-   "views": 601,
+   "views": 604,
    "likes": 3,
    "tools": [
     "elicit"
@@ -9119,7 +9026,7 @@
    "channelId": "UCSmfgFHqQbT53Lqvy_LD_Gw",
    "publishedAt": "2026-09-08T02:45:01Z",
    "duration": 840,
-   "views": 485,
+   "views": 490,
    "likes": 7,
    "tools": [
     "elicit"
@@ -9142,7 +9049,7 @@
    "channelId": "UCFqXmQ56-Gp1rIKa-GoAJvQ",
    "publishedAt": "2026-09-08T02:30:26Z",
    "duration": 1058,
-   "views": 71140,
+   "views": 71387,
    "likes": 854,
    "tools": [
     "gemini",
@@ -9162,7 +9069,7 @@
    "channelId": "UCpLNgs2QCrMmMIjwkiFh2wA",
    "publishedAt": "2026-09-05T14:18:29Z",
    "duration": 244,
-   "views": 8998,
+   "views": 9008,
    "likes": 280,
    "tools": [
     "pika"
@@ -9184,7 +9091,7 @@
    "channelId": "UCWt1kyzL6YmUJ55cdhSTNMw",
    "publishedAt": "2026-09-03T13:28:55Z",
    "duration": 455,
-   "views": 10886,
+   "views": 10954,
    "likes": 47,
    "tools": [
     "cursor"
@@ -9203,7 +9110,7 @@
    "channelId": "UCdNj_PP__5kKtjZabuEjbqA",
    "publishedAt": "2026-09-01T15:38:51Z",
    "duration": 1363,
-   "views": 347405,
+   "views": 348322,
    "tools": [
     "seedance"
    ],
@@ -9223,8 +9130,8 @@
    "channelId": "UCqKRlX8Pi6xg-lAAzkt3wfA",
    "publishedAt": "2026-09-01T10:00:07Z",
    "duration": 679,
-   "views": 47999,
-   "likes": 388,
+   "views": 48504,
+   "likes": 390,
    "tools": [
     "runway"
    ],
@@ -9242,7 +9149,7 @@
    "channelId": "UCrUftvDnLW8y2pgtxU0ZPDA",
    "publishedAt": "2026-08-30T17:55:33Z",
    "duration": 588,
-   "views": 77001,
+   "views": 77020,
    "likes": 685,
    "tools": [
     "tripo"
@@ -9280,7 +9187,7 @@
    "channelId": "UCYZs_5Wj1ffnvI284EsyGeQ",
    "publishedAt": "2026-08-25T22:04:43Z",
    "duration": 886,
-   "views": 2132,
+   "views": 2148,
    "likes": 27,
    "tools": [
     "harvey"
@@ -9303,8 +9210,8 @@
    "channelId": "UC0yHbz4OxdQFwmVX2BBQqLg",
    "publishedAt": "2026-08-20T17:23:05Z",
    "duration": 1429,
-   "views": 34795,
-   "likes": 282,
+   "views": 34888,
+   "likes": 283,
    "tools": [
     "seedance"
    ],
@@ -9324,7 +9231,7 @@
    "channelId": "UCaNk22cLid93kifuVbVapcQ",
    "publishedAt": "2026-08-20T15:11:09Z",
    "duration": 988,
-   "views": 77604,
+   "views": 78242,
    "tools": [
     "perplexity"
    ],
@@ -9342,14 +9249,14 @@
    "channelId": "UCHpeFceeaPvCnJdmPeqQs6Q",
    "publishedAt": "2026-08-19T23:41:18Z",
    "duration": 300,
-   "views": 15177,
+   "views": 15181,
    "tools": [
     "consensus"
    ],
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 46,
+   "score": 45,
    "firstSeen": "2026-10-05",
    "evergreen": true
   },
@@ -9360,7 +9267,7 @@
    "channelId": "UCI1MAWa2Dgpoxk9tZ1fp_oA",
    "publishedAt": "2026-08-19T18:00:10Z",
    "duration": 494,
-   "views": 4908,
+   "views": 4954,
    "likes": 50,
    "tools": [
     "consensus"
@@ -9381,7 +9288,7 @@
    "channelId": "UCHpeFceeaPvCnJdmPeqQs6Q",
    "publishedAt": "2026-08-18T20:24:41Z",
    "duration": 279,
-   "views": 76548,
+   "views": 76549,
    "tools": [
     "cursor"
    ],
@@ -9401,7 +9308,7 @@
    "channelId": "UCms6MgclYlMJEMYSc44RHbA",
    "publishedAt": "2026-08-18T07:36:02Z",
    "duration": 1571,
-   "views": 3044,
+   "views": 3060,
    "likes": 13,
    "tools": [
     "cursor"
@@ -9422,8 +9329,8 @@
    "channelId": "UCDHy_qf3CJ8azlfbJKEGIHw",
    "publishedAt": "2026-08-14T19:36:43Z",
    "duration": 662,
-   "views": 74507,
-   "likes": 2016,
+   "views": 75055,
+   "likes": 2029,
    "tools": [],
    "topics": [
     "multimodal"
@@ -9441,7 +9348,7 @@
    "channelId": "UC5CmsZr_gryc-dFeA_2SMsA",
    "publishedAt": "2026-08-13T16:00:08Z",
    "duration": 719,
-   "views": 2059,
+   "views": 2095,
    "likes": 34,
    "tools": [
     "julius"
@@ -9464,7 +9371,7 @@
    "channelId": "UC1uIGppqtG8415pHwH3Vrtg",
    "publishedAt": "2026-08-11T16:00:14Z",
    "duration": 268,
-   "views": 2012,
+   "views": 2036,
    "likes": 16,
    "tools": [
     "unity-ai"
@@ -9487,7 +9394,7 @@
    "channelId": "UCbY9xX3_jW5c2fjlZVBI4cg",
    "publishedAt": "2026-08-10T01:16:37Z",
    "duration": 424,
-   "views": 4199,
+   "views": 4210,
    "likes": 101,
    "tools": [
     "zapier"
@@ -9508,8 +9415,8 @@
    "channelId": "UCIPZVAwDGa-A4ZJxCBvXRuQ",
    "publishedAt": "2026-08-09T12:30:31Z",
    "duration": 1252,
-   "views": 41366,
-   "likes": 385,
+   "views": 41577,
+   "likes": 386,
    "tools": [
     "cursor"
    ],
@@ -9527,8 +9434,8 @@
    "channelId": "UC-1r00hBXtdwXKoUf4spYCA",
    "publishedAt": "2026-08-08T14:00:22Z",
    "duration": 2008,
-   "views": 12369,
-   "likes": 322,
+   "views": 12460,
+   "likes": 324,
    "tools": [
     "tripo"
    ],
@@ -9546,8 +9453,8 @@
    "channelId": "UCmeU2DYiVy80wMBGZzEWnbw",
    "publishedAt": "2026-08-02T13:00:26Z",
    "duration": 2717,
-   "views": 252399,
-   "likes": 9362,
+   "views": 253535,
+   "likes": 9372,
    "tools": [
     "gemini",
     "notebooklm"
@@ -9566,7 +9473,7 @@
    "channelId": "UC15Qx_6TgxDIU-Valua1-fQ",
    "publishedAt": "2026-08-01T20:07:16Z",
    "duration": 443,
-   "views": 735,
+   "views": 742,
    "likes": 15,
    "tools": [
     "runway"
@@ -9587,7 +9494,7 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-07-30T05:05:52Z",
    "duration": 444,
-   "views": 61318,
+   "views": 61350,
    "tools": [
     "meshy"
    ],
@@ -9605,7 +9512,7 @@
    "channelId": "UCJS9pqu9BzkAMNTmzNMNhvg",
    "publishedAt": "2026-07-28T19:00:01Z",
    "duration": 608,
-   "views": 6809,
+   "views": 6814,
    "likes": 168,
    "tools": [
     "claude-code",
@@ -9627,7 +9534,7 @@
    "channelId": "UCaNk22cLid93kifuVbVapcQ",
    "publishedAt": "2026-07-28T13:00:06Z",
    "duration": 618,
-   "views": 49691,
+   "views": 49757,
    "tools": [
     "notebooklm"
    ],
@@ -9645,7 +9552,7 @@
    "channelId": "UCt9uiRkIYgo9LZ2BmUYxm2A",
    "publishedAt": "2026-07-27T14:30:30Z",
    "duration": 1621,
-   "views": 1927,
+   "views": 1943,
    "likes": 32,
    "tools": [
     "zapier"
@@ -9666,7 +9573,7 @@
    "channelId": "UC701zhKXq1y5jGzn6sviLcw",
    "publishedAt": "2026-07-25T03:12:15Z",
    "duration": 832,
-   "views": 11788,
+   "views": 11906,
    "likes": 302,
    "tools": [
     "meshy"
@@ -9685,7 +9592,7 @@
    "channelId": "UCE4SsVdb66-2MiSZNJTXDZg",
    "publishedAt": "2026-07-17T21:20:26Z",
    "duration": 274,
-   "views": 1666,
+   "views": 1673,
    "likes": 6,
    "tools": [
     "udio"
@@ -9704,8 +9611,8 @@
    "channelId": "UCk6OQ2-XAW3oo0PoRFvW5cQ",
    "publishedAt": "2026-07-17T15:00:31Z",
    "duration": 326,
-   "views": 19701,
-   "likes": 176,
+   "views": 19924,
+   "likes": 177,
    "tools": [
     "runway"
    ],
@@ -9725,7 +9632,7 @@
    "channelId": "UCAIrvLzg19ny6ymCUjQ0Txg",
    "publishedAt": "2026-07-14T15:48:15Z",
    "duration": 558,
-   "views": 368183,
+   "views": 369381,
    "tools": [
     "notebooklm"
    ],
@@ -9743,7 +9650,7 @@
    "channelId": "UC3RRPEuf0Pc5gIM9QtLfEew",
    "publishedAt": "2026-07-14T11:49:11Z",
    "duration": 414,
-   "views": 11141,
+   "views": 11146,
    "likes": 269,
    "tools": [
     "meshy"
@@ -9762,7 +9669,7 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-07-13T07:00:02Z",
    "duration": 515,
-   "views": 41014,
+   "views": 41173,
    "likes": 387,
    "tools": [
     "gamma"
@@ -9783,8 +9690,8 @@
    "channelId": "UC2UXDak6o7rBm23k3Vv5dww",
    "publishedAt": "2026-07-07T13:13:23Z",
    "duration": 1369,
-   "views": 133015,
-   "likes": 4076,
+   "views": 133248,
+   "likes": 4078,
    "tools": [
     "notebooklm"
    ],
@@ -9802,8 +9709,8 @@
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-07-07T07:00:05Z",
    "duration": 555,
-   "views": 921476,
-   "likes": 12201,
+   "views": 925812,
+   "likes": 12257,
    "tools": [
     "google-flow"
    ],
@@ -9821,7 +9728,7 @@
    "channelId": "UCWt1kyzL6YmUJ55cdhSTNMw",
    "publishedAt": "2026-07-03T21:41:52Z",
    "duration": 730,
-   "views": 1026,
+   "views": 1028,
    "likes": 8,
    "tools": [
     "pika"
@@ -9840,7 +9747,7 @@
    "channelId": "UCsvqVGtbbyHaMoevxPAq9Fg",
    "publishedAt": "2026-07-03T14:30:37Z",
    "duration": 1808,
-   "views": 7323,
+   "views": 7360,
    "likes": 93,
    "tools": [
     "julius"
@@ -9863,7 +9770,7 @@
    "channelId": "UCnLEX7PhefQFqJEvNNyeZqw",
    "publishedAt": "2026-07-03T13:31:22Z",
    "duration": 258,
-   "views": 2243,
+   "views": 2247,
    "likes": 52,
    "tools": [
     "veo"
@@ -9886,7 +9793,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-07-01T07:45:33Z",
    "duration": 3574,
-   "views": 1678,
+   "views": 1684,
    "likes": 27,
    "tools": [
     "scispace"
@@ -9908,7 +9815,7 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-06-23T03:57:16Z",
    "duration": 390,
-   "views": 165589,
+   "views": 165604,
    "tools": [
     "meshy"
    ],
@@ -9926,7 +9833,7 @@
    "channelId": "UCFmed4LxrVpooVucMPGccHQ",
    "publishedAt": "2026-06-22T19:59:19Z",
    "duration": 179,
-   "views": 2351,
+   "views": 2357,
    "likes": 10,
    "tools": [
     "runway"
@@ -9947,7 +9854,7 @@
    "channelId": "UCW0en28QcFGUh0rLKx_hQCA",
    "publishedAt": "2026-06-21T17:55:42Z",
    "duration": 151,
-   "views": 2679,
+   "views": 2694,
    "likes": 18,
    "tools": [
     "pika"
@@ -9968,7 +9875,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-06-20T15:58:55Z",
    "duration": 1057,
-   "views": 16089,
+   "views": 16116,
    "tools": [
     "gamma"
    ],
@@ -9988,7 +9895,7 @@
    "channelId": "UCCc_SvnMGcqlOzU2-JrTRyg",
    "publishedAt": "2026-06-14T11:43:00Z",
    "duration": 154,
-   "views": 1197,
+   "views": 1206,
    "likes": 7,
    "tools": [
     "semantic-scholar"
@@ -10009,7 +9916,7 @@
    "channelId": "UCYEHmQ-b1iC02-LMeseQsvw",
    "publishedAt": "2026-06-13T13:37:28Z",
    "duration": 612,
-   "views": 25308,
+   "views": 25347,
    "likes": 169,
    "tools": [
     "tripo"
@@ -10028,8 +9935,8 @@
    "channelId": "UCmeU2DYiVy80wMBGZzEWnbw",
    "publishedAt": "2026-06-05T12:00:39Z",
    "duration": 959,
-   "views": 323216,
-   "likes": 7820,
+   "views": 323984,
+   "likes": 7830,
    "tools": [
     "google-flow"
    ],
@@ -10047,7 +9954,7 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-06-04T16:39:58Z",
    "duration": 524,
-   "views": 59642,
+   "views": 59681,
    "tools": [
     "meshy"
    ],
@@ -10065,7 +9972,7 @@
    "channelId": "UClIsr3lZUUSSn88W4cO_iIA",
    "publishedAt": "2026-06-04T16:00:13Z",
    "duration": 161,
-   "views": 449,
+   "views": 456,
    "likes": 1,
    "tools": [
     "grammarly"
@@ -10086,7 +9993,7 @@
    "channelId": "UCzQU0jj7fOZtnzPdULXpBgA",
    "publishedAt": "2026-06-01T21:24:54Z",
    "duration": 156,
-   "views": 1604,
+   "views": 1616,
    "likes": 7,
    "tools": [
     "napkin"
@@ -10105,8 +10012,8 @@
    "channelId": "UCFK6NCbuCIVzA6Yj1G_ZqCg",
    "publishedAt": "2026-06-01T16:00:13Z",
    "duration": 5795,
-   "views": 34157,
-   "likes": 850,
+   "views": 34251,
+   "likes": 851,
    "tools": [
     "unity-ai"
    ],
@@ -10149,7 +10056,7 @@
    "channelId": "UC_tvL68jbC_QZKovKqeWUxg",
    "publishedAt": "2026-05-30T17:19:30Z",
    "duration": 199,
-   "views": 669,
+   "views": 670,
    "likes": 4,
    "tools": [
     "hailuo"
@@ -10170,7 +10077,7 @@
    "channelId": "UC1a4RqaEpMsHja5dSlUE1mg",
    "publishedAt": "2026-05-27T05:48:36Z",
    "duration": 3639,
-   "views": 831,
+   "views": 833,
    "likes": 16,
    "tools": [
     "consensus"
@@ -10189,8 +10096,8 @@
    "channelId": "UClXAalunTPaX1YV185DWUeg",
    "publishedAt": "2026-05-26T17:24:09Z",
    "duration": 1620,
-   "views": 447210,
-   "likes": 10612,
+   "views": 447720,
+   "likes": 10614,
    "tools": [
     "google-flow"
    ],
@@ -10210,7 +10117,7 @@
    "channelId": "UCBXIF5KdGDbrzWpIdmwoU0Q",
    "publishedAt": "2026-05-25T10:16:00Z",
    "duration": 172,
-   "views": 935,
+   "views": 945,
    "likes": 2,
    "tools": [
     "meshy"
@@ -10229,7 +10136,7 @@
    "channelId": "UC3KcK9HCFq_1ysmpWi1c8nQ",
    "publishedAt": "2026-05-24T15:00:06Z",
    "duration": 1312,
-   "views": 8131,
+   "views": 8169,
    "likes": 163,
    "tools": [
     "perplexity"
@@ -10248,7 +10155,7 @@
    "channelId": "UCVhDhjtWQpF3cJpfeRfHyuA",
    "publishedAt": "2026-05-24T10:43:18Z",
    "duration": 339,
-   "views": 582,
+   "views": 586,
    "likes": 11,
    "tools": [
     "researchrabbit"
@@ -10267,7 +10174,7 @@
    "channelId": "UCB0CZVWByHLSCJN2IZUoFsw",
    "publishedAt": "2026-05-18T16:58:12Z",
    "duration": 572,
-   "views": 60889,
+   "views": 60925,
    "likes": 2215,
    "tools": [
     "tripo"
@@ -10305,7 +10212,7 @@
    "channelId": "UCzYXwUtlpkxOW2U8_iVxWZg",
    "publishedAt": "2026-05-13T21:28:13Z",
    "duration": 401,
-   "views": 41631,
+   "views": 41653,
    "likes": 168,
    "tools": [
     "hailuo"
@@ -10315,7 +10222,7 @@
    ],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 42,
+   "score": 41,
    "firstSeen": "2026-10-17",
    "evergreen": true
   },
@@ -10326,7 +10233,7 @@
    "channelId": "UCsvqVGtbbyHaMoevxPAq9Fg",
    "publishedAt": "2026-05-13T14:30:02Z",
    "duration": 1457,
-   "views": 8070,
+   "views": 8131,
    "likes": 123,
    "tools": [
     "zapier"
@@ -10341,14 +10248,37 @@
    "evergreen": true
   },
   {
+   "id": "ccRw1aay6Is",
+   "title": "Ray 3 Modify | Luma AI Walkthrough for Beginners",
+   "channel": "Shaun Notcutt",
+   "channelId": "UCbLBL6BK2q3FyTsW2a9xTBg",
+   "publishedAt": "2026-05-11T14:30:25Z",
+   "duration": 521,
+   "views": 1983,
+   "likes": 15,
+   "tools": [
+    "luma-dream-machine"
+   ],
+   "topics": [
+    "reasoning"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 33,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0,
+   "comments": 0,
+   "evergreen": true
+  },
+  {
    "id": "uSVBfyHBiDU",
    "title": "How to Use Google NotebookLM (Full Tutorial)",
    "channel": "Kevin Stratvert",
    "channelId": "UCfJT_eYDTmDE-ovKaxVE1ig",
    "publishedAt": "2026-05-11T07:00:47Z",
    "duration": 476,
-   "views": 516923,
-   "likes": 7266,
+   "views": 518620,
+   "likes": 7275,
    "tools": [
     "notebooklm"
    ],
@@ -10387,7 +10317,7 @@
    "channelId": "UCIFOG52fVLs2jmjOmcevg4Q",
    "publishedAt": "2026-05-09T04:15:05Z",
    "duration": 323,
-   "views": 916,
+   "views": 917,
    "likes": 17,
    "tools": [
     "researchrabbit"
@@ -10408,7 +10338,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-05-08T10:44:02Z",
    "duration": 2361,
-   "views": 1133,
+   "views": 1135,
    "likes": 25,
    "tools": [
     "scispace"
@@ -10429,7 +10359,7 @@
    "channelId": "UCu8_JcixaA7KrPAJLsGj_dA",
    "publishedAt": "2026-05-07T19:42:45Z",
    "duration": 1543,
-   "views": 6467,
+   "views": 6480,
    "likes": 125,
    "tools": [
     "descript"
@@ -10448,7 +10378,7 @@
    "channelId": "UCU4PxWVfxkawJRbKqvLCzfA",
    "publishedAt": "2026-05-07T15:00:01Z",
    "duration": 431,
-   "views": 2105,
+   "views": 2113,
    "likes": 22,
    "tools": [
     "elicit"
@@ -10467,7 +10397,7 @@
    "channelId": "UCs6nmQViDpUw0nuIx9c_WvA",
    "publishedAt": "2026-05-05T20:07:59Z",
    "duration": 550,
-   "views": 12775,
+   "views": 12800,
    "likes": 80,
    "tools": [
     "cursor"
@@ -10486,7 +10416,7 @@
    "channelId": "UC9DIS5jutRK2uCSreTJFWOA",
    "publishedAt": "2026-05-04T20:45:52Z",
    "duration": 273,
-   "views": 3017,
+   "views": 3021,
    "likes": 38,
    "tools": [
     "unity-ai"
@@ -10507,8 +10437,8 @@
    "channelId": "UCXu3C3P6ZbpwehPqpZSFYSw",
    "publishedAt": "2026-05-04T14:15:06Z",
    "duration": 1560,
-   "views": 4473,
-   "likes": 63,
+   "views": 4499,
+   "likes": 64,
    "tools": [
     "zapier"
    ],
@@ -10528,7 +10458,7 @@
    "channelId": "UCgPtg4SC3tu1nrK_SbTxgVQ",
    "publishedAt": "2026-05-03T23:30:32Z",
    "duration": 843,
-   "views": 5442,
+   "views": 5460,
    "likes": 88,
    "tools": [
     "gamma"
@@ -10549,7 +10479,7 @@
    "channelId": "UCv7m_ohx9SNmgeyOScsG_Pw",
    "publishedAt": "2026-04-30T16:16:04Z",
    "duration": 3185,
-   "views": 21415,
+   "views": 21459,
    "likes": 543,
    "tools": [
     "kling"
@@ -10590,7 +10520,7 @@
    "channelId": "UCrSvDunJEc1CME4-KvhW_3Q",
    "publishedAt": "2026-04-29T15:01:25Z",
    "duration": 410,
-   "views": 2278,
+   "views": 2322,
    "likes": 41,
    "tools": [
     "grammarly"
@@ -10611,7 +10541,7 @@
    "channelId": "UCMeh4u9N8uMCDLtbGkxqzKw",
    "publishedAt": "2026-04-29T14:00:10Z",
    "duration": 622,
-   "views": 537,
+   "views": 538,
    "likes": 18,
    "tools": [
     "udio"
@@ -10672,7 +10602,7 @@
    "channelId": "UCYqxnCFtaC4-iC_bwt2bRLg",
    "publishedAt": "2026-04-23T21:45:01Z",
    "duration": 154,
-   "views": 15500,
+   "views": 15565,
    "likes": 261,
    "tools": [
     "perplexity"
@@ -10691,7 +10621,7 @@
    "channelId": "UCu8kcdwIV8cxkqi6Q5_NDKQ",
    "publishedAt": "2026-04-21T15:20:26Z",
    "duration": 322,
-   "views": 3138,
+   "views": 3147,
    "likes": 62,
    "tools": [
     "hailuo"
@@ -10699,7 +10629,7 @@
    "topics": [],
    "difficulty": "beginner",
    "difficultySource": "heuristic",
-   "score": 39,
+   "score": 38,
    "firstSeen": "2026-10-17",
    "evergreen": true
   },
@@ -10710,7 +10640,7 @@
    "channelId": "UCzIsviqoJc-VcWqF5Pp8iLw",
    "publishedAt": "2026-04-20T11:33:28Z",
    "duration": 598,
-   "views": 3891,
+   "views": 3895,
    "likes": 31,
    "tools": [
     "replit"
@@ -10731,7 +10661,7 @@
    "channelId": "UC4gm3baR_p1oXFcd4lDOE-g",
    "publishedAt": "2026-04-15T10:07:10Z",
    "duration": 365,
-   "views": 1990,
+   "views": 1992,
    "likes": 46,
    "tools": [
     "napkin"
@@ -10750,7 +10680,7 @@
    "channelId": "UCt9uiRkIYgo9LZ2BmUYxm2A",
    "publishedAt": "2026-04-14T14:49:21Z",
    "duration": 2126,
-   "views": 9485,
+   "views": 9537,
    "likes": 191,
    "tools": [
     "zapier"
@@ -10772,7 +10702,7 @@
    "channelId": "UCjUZyveMN14k1zAsvwuQ4DA",
    "publishedAt": "2026-04-14T13:01:18Z",
    "duration": 496,
-   "views": 1754,
+   "views": 1776,
    "likes": 47,
    "tools": [
     "scispace"
@@ -10793,7 +10723,7 @@
    "channelId": "UCKlYcvuhhp4sDyEEZevRqWQ",
    "publishedAt": "2026-04-14T02:03:27Z",
    "duration": 913,
-   "views": 590,
+   "views": 591,
    "likes": 22,
    "tools": [
     "consensus"
@@ -10812,8 +10742,8 @@
    "channelId": "UCKBj5HPTd64zoQmkGNseKUw",
    "publishedAt": "2026-04-12T13:01:33Z",
    "duration": 1179,
-   "views": 67049,
-   "likes": 2188,
+   "views": 67084,
+   "likes": 2191,
    "tools": [
     "seedance"
    ],
@@ -10833,7 +10763,7 @@
    "channelId": "UC6tUp3ipldUs9gSXYhVqJpQ",
    "publishedAt": "2026-04-11T08:01:15Z",
    "duration": 281,
-   "views": 1052,
+   "views": 1056,
    "likes": 31,
    "tools": [
     "notebooklm"
@@ -10852,7 +10782,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-04-10T07:32:20Z",
    "duration": 2123,
-   "views": 2237,
+   "views": 2240,
    "likes": 28,
    "tools": [
     "scispace"
@@ -10874,7 +10804,7 @@
    "channelId": "UCwqMx_zmc25Hz_J0TAXMskQ",
    "publishedAt": "2026-04-08T14:43:01Z",
    "duration": 197,
-   "views": 11191,
+   "views": 11203,
    "likes": 190,
    "tools": [
     "veo"
@@ -10898,7 +10828,7 @@
    "channelId": "UCJFMlSxcvlZg5yZUYJT0Pug",
    "publishedAt": "2026-04-08T14:01:10Z",
    "duration": 380,
-   "views": 1602,
+   "views": 1604,
    "likes": 33,
    "tools": [
     "zapier"
@@ -10917,7 +10847,7 @@
    "channelId": "UCJuRTDzjJrz7yPjHydsB9Vw",
    "publishedAt": "2026-04-08T12:42:40Z",
    "duration": 486,
-   "views": 1239,
+   "views": 1245,
    "likes": 22,
    "tools": [
     "napkin"
@@ -10936,7 +10866,7 @@
    "channelId": "UCVN-1dPUKuUqSExk3z7GXxg",
    "publishedAt": "2026-04-02T15:19:40Z",
    "duration": 1135,
-   "views": 495,
+   "views": 498,
    "likes": 8,
    "tools": [
     "semantic-scholar"
@@ -10953,13 +10883,37 @@
    "comments": 0
   },
   {
+   "id": "vuVo8zTOMHE",
+   "title": "This Free AI Video Tool Actually Works - Luma Dream Machine Complete Walkthrough (2026)",
+   "channel": "It's Your Asset",
+   "channelId": "UCN3pnyxKLu9pF2LDCiTQWVw",
+   "publishedAt": "2026-03-31T12:30:53Z",
+   "duration": 355,
+   "views": 731,
+   "likes": 19,
+   "tools": [
+    "luma-dream-machine"
+   ],
+   "topics": [
+    "multimodal",
+    "prompting"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 43,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0.67,
+   "comments": 6,
+   "evergreen": true
+  },
+  {
    "id": "mVD7i-DkxxM",
    "title": "NEW 2026 CANVA AI TOOLS (How To Use Magic Studio)",
    "channel": "Thomas Blakemore",
    "channelId": "UCSCchj5F2I1mqv2hrfFvNWA",
    "publishedAt": "2026-03-24T13:43:03Z",
    "duration": 830,
-   "views": 1198,
+   "views": 1201,
    "likes": 20,
    "tools": [
     "canva"
@@ -10978,7 +10932,7 @@
    "channelId": "UCrEd_gD_cq7GzGSpn892tFg",
    "publishedAt": "2026-03-20T17:01:34Z",
    "duration": 1125,
-   "views": 63325,
+   "views": 63371,
    "likes": 1086,
    "tools": [
     "perplexity"
@@ -10997,7 +10951,7 @@
    "channelId": "UC7w-h_xk9cYZefKk-_JcKNg",
    "publishedAt": "2026-03-17T14:00:00Z",
    "duration": 924,
-   "views": 175340,
+   "views": 175726,
    "tools": [
     "suno"
    ],
@@ -11036,7 +10990,7 @@
    "channelId": "UCgfe2ooZD3VJPB6aJAnuQng",
    "publishedAt": "2026-03-16T16:15:09Z",
    "duration": 918,
-   "views": 82803,
+   "views": 82828,
    "likes": 3013,
    "tools": [],
    "topics": [
@@ -11055,7 +11009,7 @@
    "channelId": "UCgJ7F0EnAcVkN4qZD8fP_JA",
    "publishedAt": "2026-03-14T13:30:25Z",
    "duration": 360,
-   "views": 5101327,
+   "views": 5112395,
    "tools": [
     "meshy"
    ],
@@ -11129,8 +11083,8 @@
    "channelId": "UCzd4ZN716evEjtbJERBMTfg",
    "publishedAt": "2026-03-06T12:29:08Z",
    "duration": 649,
-   "views": 261411,
-   "likes": 7061,
+   "views": 261641,
+   "likes": 7062,
    "tools": [
     "notebooklm"
    ],
@@ -11148,8 +11102,8 @@
    "channelId": "UCqyBfm_H9ugGirk1ufYA2YA",
    "publishedAt": "2026-03-05T08:00:23Z",
    "duration": 3364,
-   "views": 25154,
-   "likes": 530,
+   "views": 25235,
+   "likes": 532,
    "tools": [
     "zapier"
    ],
@@ -11161,13 +11115,37 @@
    "evergreen": true
   },
   {
+   "id": "UHcyh6u8XVQ",
+   "title": "How to Create an AI Avatar of Yourself in Google Veo 3 & Google Flow AI Video Creator - Tutorial",
+   "channel": "Aleric Heck",
+   "channelId": "UCpO6jQoNGVVclUKNa1_HrEA",
+   "publishedAt": "2026-03-04T23:13:20Z",
+   "duration": 162,
+   "views": 18854,
+   "likes": 347,
+   "tools": [
+    "google-flow",
+    "veo"
+   ],
+   "topics": [
+    "multimodal"
+   ],
+   "difficulty": "beginner",
+   "difficultySource": "heuristic",
+   "score": 47,
+   "firstSeen": "2026-12-09",
+   "sentiment": 0.38,
+   "comments": 8,
+   "evergreen": true
+  },
+  {
    "id": "qpIDMZZIv3s",
    "title": "Replit Tutorial for Beginners: Build App with AI (2026)",
    "channel": "Mikey No Code",
    "channelId": "UCde0vB0fTwC8AT3sJofFV0w",
    "publishedAt": "2026-03-04T13:55:24Z",
    "duration": 981,
-   "views": 86094,
+   "views": 86252,
    "tools": [
     "replit"
    ],
@@ -11185,7 +11163,7 @@
    "channelId": "UCO66zvpQorlNfs_7hFCfmaw",
    "publishedAt": "2026-03-04T12:00:32Z",
    "duration": 952,
-   "views": 203086,
+   "views": 203279,
    "likes": 3003,
    "tools": [
     "perplexity"
@@ -11223,7 +11201,7 @@
    "channelId": "UCso9-KdHZ6vfbYgM59zp9EA",
    "publishedAt": "2026-02-26T17:25:43Z",
    "duration": 338,
-   "views": 2004,
+   "views": 2009,
    "likes": 11,
    "tools": [
     "chatgpt",
@@ -11246,8 +11224,8 @@
    "channelId": "UCEzjxFqzJ5k-M7iIL04HS0A",
    "publishedAt": "2026-02-22T18:05:39Z",
    "duration": 239,
-   "views": 4119,
-   "likes": 170,
+   "views": 4125,
+   "likes": 169,
    "tools": [
     "perplexity"
    ],
@@ -11265,8 +11243,8 @@
    "channelId": "UCAdjyw5PoCLki-T_mIMevWA",
    "publishedAt": "2026-02-19T13:00:43Z",
    "duration": 1541,
-   "views": 49717,
-   "likes": 1458,
+   "views": 49878,
+   "likes": 1459,
    "tools": [
     "descript"
    ],
@@ -11284,7 +11262,7 @@
    "channelId": "UC7CYT6AoDb5W_CwXKlu1Nkg",
    "publishedAt": "2026-02-18T14:01:28Z",
    "duration": 507,
-   "views": 2468,
+   "views": 2469,
    "likes": 21,
    "tools": [
     "otter"
@@ -11305,7 +11283,7 @@
    "channelId": "UCWt1kyzL6YmUJ55cdhSTNMw",
    "publishedAt": "2026-02-14T23:34:35Z",
    "duration": 1021,
-   "views": 6813,
+   "views": 6826,
    "likes": 61,
    "tools": [
     "pika"
@@ -11326,8 +11304,8 @@
    "channelId": "UCAxuKh1usKOjMOXlemawS0w",
    "publishedAt": "2026-02-13T14:00:32Z",
    "duration": 1787,
-   "views": 33460,
-   "likes": 778,
+   "views": 33788,
+   "likes": 777,
    "tools": [
     "google-cloud"
    ],
@@ -11345,7 +11323,7 @@
    "channelId": "UC6QoDeL1CbZ48vXeZv5V_Ng",
    "publishedAt": "2026-02-12T15:30:01Z",
    "duration": 278,
-   "views": 537,
+   "views": 539,
    "likes": 5,
    "tools": [
     "quillbot"
@@ -11366,8 +11344,8 @@
    "channelId": "UCqcCVUAeQg90KQknq7H-7uA",
    "publishedAt": "2026-02-12T13:21:38Z",
    "duration": 1197,
-   "views": 190362,
-   "likes": 4488,
+   "views": 190473,
+   "likes": 4489,
    "tools": [
     "kling"
    ],
@@ -11385,7 +11363,7 @@
    "channelId": "UCzeFD1by4aT8RxBwSR7IzDA",
    "publishedAt": "2026-02-10T15:08:11Z",
    "duration": 2216,
-   "views": 22614,
+   "views": 22652,
    "likes": 315,
    "tools": [
     "replit"
@@ -11406,7 +11384,7 @@
    "channelId": "UCOBoZ2Lh5wjsn9ScnxN2D8A",
    "publishedAt": "2026-02-10T06:49:31Z",
    "duration": 182,
-   "views": 1588,
+   "views": 1596,
    "likes": 11,
    "tools": [
     "zapier"
@@ -11427,7 +11405,7 @@
    "channelId": "UCa6JwkoU0hn88R9uTEjAbvw",
    "publishedAt": "2026-02-04T17:17:33Z",
    "duration": 765,
-   "views": 28867,
+   "views": 28874,
    "likes": 1189,
    "tools": [
     "sora"
@@ -11448,7 +11426,7 @@
    "channelId": "UCvYeEh_iSkNHFUauZYGgIpw",
    "publishedAt": "2026-02-02T10:06:40Z",
    "duration": 881,
-   "views": 1253,
+   "views": 1261,
    "likes": 23,
    "tools": [
     "elicit"
@@ -11467,8 +11445,8 @@
    "channelId": "UC58LYmAXBma-jx3hhs0lo5w",
    "publishedAt": "2026-01-29T19:40:49Z",
    "duration": 5930,
-   "views": 66673,
-   "likes": 629,
+   "views": 66738,
+   "likes": 630,
    "tools": [
     "zapier"
    ],
@@ -11523,7 +11501,7 @@
    "channelId": "UC72fyJ5FjnuLtDM7AixVZPw",
    "publishedAt": "2026-01-29T00:14:07Z",
    "duration": 250,
-   "views": 9843,
+   "views": 9861,
    "likes": 64,
    "tools": [
     "meshy"
@@ -11542,7 +11520,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-01-28T12:20:54Z",
    "duration": 2454,
-   "views": 6248,
+   "views": 6262,
    "likes": 117,
    "tools": [
     "scispace"
@@ -11563,7 +11541,7 @@
    "channelId": "UCa5OAoQETuYHkx9Vh_TsMCg",
    "publishedAt": "2026-01-25T14:45:13Z",
    "duration": 585,
-   "views": 8693,
+   "views": 8695,
    "likes": 617,
    "tools": [
     "perplexity"
@@ -11582,8 +11560,8 @@
    "channelId": "UCqKRlX8Pi6xg-lAAzkt3wfA",
    "publishedAt": "2026-01-19T11:01:41Z",
    "duration": 300,
-   "views": 72599,
-   "likes": 732,
+   "views": 72738,
+   "likes": 734,
    "tools": [
     "runway"
    ],
@@ -11601,8 +11579,8 @@
    "channelId": "UCB0CZVWByHLSCJN2IZUoFsw",
    "publishedAt": "2026-01-16T19:51:40Z",
    "duration": 445,
-   "views": 126441,
-   "likes": 2359,
+   "views": 126744,
+   "likes": 2360,
    "tools": [
     "tripo"
    ],
@@ -11620,7 +11598,7 @@
    "channelId": "UCXu3C3P6ZbpwehPqpZSFYSw",
    "publishedAt": "2026-01-12T17:15:03Z",
    "duration": 333,
-   "views": 4571,
+   "views": 4574,
    "likes": 69,
    "tools": [
     "zapier"
@@ -11641,7 +11619,7 @@
    "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
    "publishedAt": "2026-01-12T14:54:32Z",
    "duration": 796,
-   "views": 75503,
+   "views": 75572,
    "tools": [
     "cursor"
    ],
@@ -11659,7 +11637,7 @@
    "channelId": "UC9OKG9nsZPQNOsgVAkgP_sQ",
    "publishedAt": "2026-01-09T07:39:20Z",
    "duration": 1488,
-   "views": 2405,
+   "views": 2409,
    "likes": 38,
    "tools": [
     "scispace"
@@ -11681,7 +11659,7 @@
    "channelId": "UCde0vB0fTwC8AT3sJofFV0w",
    "publishedAt": "2026-01-08T18:43:30Z",
    "duration": 1388,
-   "views": 188223,
+   "views": 188433,
    "tools": [
     "cursor"
    ],
@@ -11699,8 +11677,8 @@
    "channelId": "UCmeU2DYiVy80wMBGZzEWnbw",
    "publishedAt": "2026-01-04T14:00:57Z",
    "duration": 2080,
-   "views": 632047,
-   "likes": 16007,
+   "views": 632444,
+   "likes": 16005,
    "tools": [
     "notebooklm"
    ],
@@ -11714,17 +11692,63 @@
  ],
  "trends": [
   {
+   "id": "s5QNBNHzFEw",
+   "title": "Anthropic Just Dropped 6 MASSIVE Features (Master them in 20 minutes)",
+   "channel": "Ben AI",
+   "channelId": "UC3KK7ENB_ierAXvrxVNnbZQ",
+   "publishedAt": "2026-12-09T16:19:02Z",
+   "duration": 1206,
+   "views": 24728,
+   "likes": 655,
+   "kind": "launch",
+   "tools": [
+    "claude"
+   ],
+   "score": 59,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "Bf2pAcn394M",
+   "title": "Sneaky AI Breakthroughs Everybody Missed",
+   "channel": "Matt Wolfe",
+   "channelId": "UChpleBmo18P08aKCIgti38g",
+   "publishedAt": "2026-12-09T15:30:31Z",
+   "duration": 1079,
+   "views": 30864,
+   "likes": 809,
+   "kind": "news",
+   "tools": [],
+   "score": 72,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "9f_yhjTTfQg",
+   "title": "Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast",
+   "channel": "GitHub",
+   "channelId": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+   "publishedAt": "2026-12-09T15:00:33Z",
+   "duration": 1596,
+   "views": 1206,
+   "likes": 11,
+   "kind": "talk",
+   "tools": [
+    "claude"
+   ],
+   "score": 54,
+   "firstSeen": "2026-12-09"
+  },
+  {
    "id": "9cAkSBXcPUk",
    "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
    "channel": "Two Minute Papers",
    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
    "publishedAt": "2026-12-08T14:23:44Z",
    "duration": 323,
-   "views": 98296,
-   "likes": 2738,
+   "views": 315873,
+   "likes": 6229,
    "kind": "news",
    "tools": [],
-   "score": 76,
+   "score": 75,
    "firstSeen": "2026-12-08"
   },
   {
@@ -11734,11 +11758,11 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-12-08T12:00:13Z",
    "duration": 719,
-   "views": 10047,
-   "likes": 233,
+   "views": 25985,
+   "likes": 417,
    "kind": "talk",
    "tools": [],
-   "score": 67,
+   "score": 66,
    "firstSeen": "2026-12-08"
   },
   {
@@ -11748,8 +11772,8 @@
    "channelId": "UCOzMAa6IhV6uwYQATYG_2kg",
    "publishedAt": "2026-12-08T10:51:57Z",
    "duration": 825,
-   "views": 40148,
-   "likes": 663,
+   "views": 66284,
+   "likes": 970,
    "kind": "talk",
    "tools": [],
    "score": 57,
@@ -11762,11 +11786,11 @@
    "channelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
    "publishedAt": "2026-12-07T17:46:23Z",
    "duration": 2562,
-   "views": 104147,
-   "likes": 2988,
+   "views": 131209,
+   "likes": 3440,
    "kind": "talk",
    "tools": [],
-   "score": 64,
+   "score": 63,
    "firstSeen": "2026-12-08"
   },
   {
@@ -11776,8 +11800,8 @@
    "channelId": "UCwAnu01qlnVg1Ai2AbtTMaA",
    "publishedAt": "2026-12-07T13:00:33Z",
    "duration": 917,
-   "views": 366991,
-   "likes": 5110,
+   "views": 570331,
+   "likes": 7185,
    "kind": "news",
    "tools": [
     "gemini"
@@ -11792,25 +11816,25 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-12-07T12:00:14Z",
    "duration": 662,
-   "views": 30031,
-   "likes": 402,
+   "views": 34293,
+   "likes": 436,
    "kind": "news",
    "tools": [],
-   "score": 66,
+   "score": 65,
    "firstSeen": "2026-12-07"
   },
   {
    "id": "evmxl4KGqbY",
-   "title": "Local AI In 19 Minutes ",
+   "title": "Local AI In 19 Minutes",
    "channel": "Tina Huang",
    "channelId": "UC2UXDak6o7rBm23k3Vv5dww",
    "publishedAt": "2026-12-07T11:47:04Z",
    "duration": 1138,
-   "views": 85977,
-   "likes": 2133,
+   "views": 116545,
+   "likes": 2803,
    "kind": "news",
    "tools": [],
-   "score": 74,
+   "score": 73,
    "firstSeen": "2026-12-08"
   },
   {
@@ -11820,14 +11844,14 @@
    "channelId": "UC2WmuBuFq6gL08QYG-JjXKw",
    "publishedAt": "2026-12-06T07:38:12Z",
    "duration": 2924,
-   "views": 108791,
-   "likes": 2092,
+   "views": 119924,
+   "likes": 2195,
    "kind": "news",
    "tools": [
     "claude",
     "gemini"
    ],
-   "score": 60,
+   "score": 58,
    "firstSeen": "2026-12-06"
   },
   {
@@ -11837,11 +11861,11 @@
    "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
    "publishedAt": "2026-12-05T18:34:43Z",
    "duration": 1358,
-   "views": 123546,
-   "likes": 1389,
+   "views": 128115,
+   "likes": 1438,
    "kind": "news",
    "tools": [],
-   "score": 56,
+   "score": 55,
    "firstSeen": "2026-12-06"
   },
   {
@@ -11851,13 +11875,13 @@
    "channelId": "UC2UXDak6o7rBm23k3Vv5dww",
    "publishedAt": "2026-12-05T11:15:12Z",
    "duration": 890,
-   "views": 221883,
-   "likes": 3769,
+   "views": 233731,
+   "likes": 3925,
    "kind": "news",
    "tools": [
     "chatgpt"
    ],
-   "score": 72,
+   "score": 71,
    "firstSeen": "2026-12-05"
   },
   {
@@ -11867,13 +11891,13 @@
    "channelId": "UChpleBmo18P08aKCIgti38g",
    "publishedAt": "2026-12-04T20:20:12Z",
    "duration": 1744,
-   "views": 201805,
-   "likes": 2461,
+   "views": 208435,
+   "likes": 2516,
    "kind": "news",
    "tools": [
     "gemini"
    ],
-   "score": 69,
+   "score": 68,
    "firstSeen": "2026-12-05"
   },
   {
@@ -11883,13 +11907,13 @@
    "channelId": "UCmeU2DYiVy80wMBGZzEWnbw",
    "publishedAt": "2026-12-04T14:00:27Z",
    "duration": 1778,
-   "views": 86732,
-   "likes": 1033,
+   "views": 89998,
+   "likes": 1049,
    "kind": "news",
    "tools": [
     "chatgpt"
    ],
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-12-05"
   },
   {
@@ -11957,11 +11981,11 @@
    "channelId": "UCCxZcnp5W46e6kfQ49CxLLw",
    "publishedAt": "2026-12-03T23:45:04Z",
    "duration": 1879,
-   "views": 197382,
-   "likes": 1223,
+   "views": 215228,
+   "likes": 1311,
    "kind": "talk",
    "tools": [],
-   "score": 54,
+   "score": 53,
    "firstSeen": "2026-12-06"
   },
   {
@@ -11971,11 +11995,11 @@
    "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
    "publishedAt": "2026-12-03T18:09:58Z",
    "duration": 3053,
-   "views": 355777,
-   "likes": 4052,
+   "views": 405785,
+   "likes": 4475,
    "kind": "news",
    "tools": [],
-   "score": 70,
+   "score": 69,
    "firstSeen": "2026-12-04"
   },
   {
@@ -11985,11 +12009,11 @@
    "channelId": "UCIHdDJ0tjn_3j-FS7s_X1kQ",
    "publishedAt": "2026-12-03T15:30:08Z",
    "duration": 1010,
-   "views": 219457,
-   "likes": 1905,
+   "views": 226170,
+   "likes": 1964,
    "kind": "launch",
    "tools": [],
-   "score": 55,
+   "score": 54,
    "firstSeen": "2026-12-04"
   },
   {
@@ -11999,8 +12023,8 @@
    "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
    "publishedAt": "2026-12-03T12:00:38Z",
    "duration": 724,
-   "views": 455369,
-   "likes": 7480,
+   "views": 511600,
+   "likes": 8379,
    "kind": "news",
    "tools": [],
    "score": 72,
@@ -12013,13 +12037,13 @@
    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
    "publishedAt": "2026-12-03T09:52:34Z",
    "duration": 554,
-   "views": 236976,
-   "likes": 5917,
+   "views": 241539,
+   "likes": 5999,
    "kind": "news",
    "tools": [
     "claude"
    ],
-   "score": 73,
+   "score": 72,
    "firstSeen": "2026-12-04"
   },
   {
@@ -12043,11 +12067,11 @@
    "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
    "publishedAt": "2026-12-02T09:36:15Z",
    "duration": 413,
-   "views": 196711,
-   "likes": 3438,
+   "views": 198206,
+   "likes": 3473,
    "kind": "news",
    "tools": [],
-   "score": 69,
+   "score": 68,
    "firstSeen": "2026-12-03"
   },
   {
@@ -12073,22 +12097,22 @@
    "channelId": "UC3r98C6gsWvT32s9B-8qIeQ",
    "publishedAt": "2026-12-02T00:06:27Z",
    "duration": 152,
-   "views": 414493,
-   "likes": 17294,
+   "views": 419704,
+   "likes": 17477,
    "kind": "talk",
    "tools": [],
-   "score": 68,
+   "score": 67,
    "firstSeen": "2026-12-05"
   },
   {
    "id": "69lmLakvDdE",
-   "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
    "channel": "Lex Fridman",
    "channelId": "UCSHZKyawb77ixDdsGog4iWA",
    "publishedAt": "2026-12-01T20:53:53Z",
    "duration": 13202,
-   "views": 945595,
-   "likes": 8478,
+   "views": 1006202,
+   "likes": 8962,
    "kind": "talk",
    "tools": [],
    "score": 58,
@@ -12380,55 +12404,23 @@
    ],
    "score": 66,
    "firstSeen": "2026-11-20"
-  },
-  {
-   "id": "ZTQ_c6Rq85o",
-   "title": "Gemini's New Personal Agent Is Here (Muse Killer?)",
-   "channel": "Paul J Lipsky",
-   "channelId": "UCmeU2DYiVy80wMBGZzEWnbw",
-   "publishedAt": "2026-11-19T14:00:15Z",
-   "duration": 905,
-   "views": 438685,
-   "likes": 4043,
-   "kind": "launch",
-   "tools": [
-    "gemini"
-   ],
-   "score": 53,
-   "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "Mi2-AFifowU",
-   "title": "Best New Local 3D AI is Here! (Hi3D Open-Source)",
-   "channel": "PixelArtistry",
-   "channelId": "UCRGb8yCnI5-upL3hT4oiOZw",
-   "publishedAt": "2026-11-18T13:45:28Z",
-   "duration": 1036,
-   "views": 43690,
-   "likes": 883,
-   "kind": "launch",
-   "tools": [
-    "tripo"
-   ],
-   "score": 58,
-   "firstSeen": "2026-11-19"
-  },
-  {
-   "id": "JVHkb8PTMvc",
-   "title": "OpenAI GPT-6.2 Astra is Here - It's Not What You Think",
-   "channel": "Matt Wolfe",
-   "channelId": "UChpleBmo18P08aKCIgti38g",
-   "publishedAt": "2026-11-18T01:43:27Z",
-   "duration": 898,
-   "views": 133524,
-   "likes": 1824,
-   "kind": "launch",
-   "tools": [],
-   "score": 63,
-   "firstSeen": "2026-11-18"
   }
  ],
  "talks": [
+  {
+   "id": "ly7cXmnB1-Y",
+   "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+   "channel": "a16z",
+   "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
+   "publishedAt": "2026-12-08T15:30:06Z",
+   "duration": 1417,
+   "views": 7733,
+   "kind": "podcast",
+   "score": 53,
+   "sentiment": 0.11,
+   "comments": 9,
+   "firstSeen": "2026-12-09"
+  },
   {
    "id": "JPt21ArQ8Ec",
    "title": "Robotics Hype vs. Reality | YC Paper Club",
@@ -12436,8 +12428,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-12-07T15:00:29Z",
    "duration": 3832,
-   "views": 58648,
-   "likes": 770,
+   "views": 96409,
+   "likes": 1058,
    "kind": "talk",
    "score": 56,
    "sentiment": 0,
@@ -12451,10 +12443,10 @@
    "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
    "publishedAt": "2026-12-06T17:19:47Z",
    "duration": 5278,
-   "views": 10500,
-   "likes": 169,
+   "views": 12663,
+   "likes": 190,
    "kind": "podcast",
-   "score": 50,
+   "score": 49,
    "sentiment": 0.33,
    "comments": 3,
    "firstSeen": "2026-12-07"
@@ -12466,7 +12458,7 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-12-06T16:13:59Z",
    "duration": 2790,
-   "views": 518846,
+   "views": 637347,
    "kind": "podcast",
    "score": 65,
    "sentiment": 0.2,
@@ -12495,10 +12487,10 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-12-04T17:44:21Z",
    "duration": 3730,
-   "views": 40358,
-   "likes": 336,
+   "views": 46732,
+   "likes": 382,
    "kind": "talk",
-   "score": 50,
+   "score": 49,
    "sentiment": 0,
    "comments": 4,
    "firstSeen": "2026-12-05"
@@ -12510,8 +12502,8 @@
    "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
    "publishedAt": "2026-12-04T17:34:33Z",
    "duration": 4508,
-   "views": 16915,
-   "likes": 105,
+   "views": 20250,
+   "likes": 112,
    "kind": "podcast",
    "score": 46,
    "sentiment": 0.25,
@@ -12525,23 +12517,23 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-12-04T15:00:34Z",
    "duration": 2092,
-   "views": 9567,
-   "likes": 97,
+   "views": 9821,
+   "likes": 102,
    "kind": "talk",
-   "score": 59,
+   "score": 58,
    "sentiment": 0.5,
    "comments": 2,
    "firstSeen": "2026-12-05"
   },
   {
    "id": "wT7hXcFK4r4",
-   "title": "Can A.I. Actually Fix Your Love Life ? | Hard Fork",
+   "title": "Why More People Are Trusting A.I. for Love | Hard Fork",
    "channel": "Hard Fork",
    "channelId": "UCZcR2SVWaGWNlMqPxvQS3vw",
    "publishedAt": "2026-12-04T14:10:02Z",
    "duration": 3413,
-   "views": 33870,
-   "likes": 173,
+   "views": 37098,
+   "likes": 184,
    "kind": "podcast",
    "score": 49,
    "sentiment": 0.13,
@@ -12555,8 +12547,8 @@
    "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
    "publishedAt": "2026-12-04T04:28:32Z",
    "duration": 3758,
-   "views": 91018,
-   "likes": 713,
+   "views": 107128,
+   "likes": 810,
    "kind": "podcast",
    "score": 52,
    "sentiment": 0,
@@ -12570,10 +12562,10 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-12-03T20:00:08Z",
    "duration": 3679,
-   "views": 83290,
-   "likes": 1190,
+   "views": 91725,
+   "likes": 1287,
    "kind": "keynote",
-   "score": 59,
+   "score": 58,
    "sentiment": 0.47,
    "comments": 17,
    "firstSeen": "2026-12-04"
@@ -12585,10 +12577,10 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-12-03T17:55:23Z",
    "duration": 4951,
-   "views": 149876,
-   "likes": 1245,
+   "views": 158721,
+   "likes": 1302,
    "kind": "talk",
-   "score": 55,
+   "score": 54,
    "sentiment": 0.14,
    "comments": 7,
    "firstSeen": "2026-12-04"
@@ -12600,9 +12592,9 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-12-03T15:30:01Z",
    "duration": 3044,
-   "views": 8088,
+   "views": 8521,
    "kind": "podcast",
-   "score": 48,
+   "score": 47,
    "sentiment": 0,
    "comments": 1,
    "firstSeen": "2026-12-04"
@@ -12624,13 +12616,13 @@
   },
   {
    "id": "69lmLakvDdE",
-   "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
    "channel": "Lex Fridman",
    "channelId": "UCSHZKyawb77ixDdsGog4iWA",
    "publishedAt": "2026-12-01T20:53:53Z",
    "duration": 13202,
-   "views": 945595,
-   "likes": 8478,
+   "views": 1006202,
+   "likes": 8962,
    "kind": "podcast",
    "score": 62,
    "sentiment": 0.4,
@@ -12644,8 +12636,8 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-12-01T16:00:33Z",
    "duration": 4630,
-   "views": 26462,
-   "likes": 287,
+   "views": 27168,
+   "likes": 294,
    "kind": "talk",
    "score": 47,
    "sentiment": 0.5,
@@ -12659,9 +12651,9 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-12-01T15:30:03Z",
    "duration": 2657,
-   "views": 15304,
+   "views": 15737,
    "kind": "podcast",
-   "score": 49,
+   "score": 48,
    "sentiment": 0,
    "comments": 14,
    "firstSeen": "2026-12-02"
@@ -12673,8 +12665,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-11-30T15:00:16Z",
    "duration": 3241,
-   "views": 26970,
-   "likes": 211,
+   "views": 27345,
+   "likes": 215,
    "kind": "talk",
    "score": 60,
    "sentiment": 0.2,
@@ -12688,10 +12680,10 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-11-29T14:00:07Z",
    "duration": 1597,
-   "views": 328492,
-   "likes": 3529,
+   "views": 334370,
+   "likes": 3605,
    "kind": "keynote",
-   "score": 58,
+   "score": 57,
    "sentiment": 0.35,
    "comments": 20,
    "firstSeen": "2026-11-30"
@@ -12703,8 +12695,8 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-11-28T16:00:24Z",
    "duration": 4802,
-   "views": 35837,
-   "likes": 357,
+   "views": 36362,
+   "likes": 364,
    "kind": "talk",
    "score": 59,
    "sentiment": 0,
@@ -12718,8 +12710,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-11-28T15:00:02Z",
    "duration": 810,
-   "views": 111086,
-   "likes": 1293,
+   "views": 112842,
+   "likes": 1312,
    "kind": "talk",
    "score": 53,
    "sentiment": 0.25,
@@ -12733,10 +12725,10 @@
    "channelId": "UCXl4i9dYBrFOabk0xGmbkRA",
    "publishedAt": "2026-11-27T18:33:23Z",
    "duration": 5762,
-   "views": 876536,
-   "likes": 6913,
+   "views": 896260,
+   "likes": 7004,
    "kind": "podcast",
-   "score": 57,
+   "score": 56,
    "sentiment": 0.1,
    "comments": 20,
    "firstSeen": "2026-11-28"
@@ -12748,10 +12740,10 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-11-27T16:00:26Z",
    "duration": 4251,
-   "views": 95987,
-   "likes": 1093,
+   "views": 97071,
+   "likes": 1101,
    "kind": "talk",
-   "score": 50,
+   "score": 49,
    "sentiment": 0.5,
    "comments": 2,
    "firstSeen": "2026-11-27"
@@ -12763,10 +12755,10 @@
    "channelId": "UCZcR2SVWaGWNlMqPxvQS3vw",
    "publishedAt": "2026-11-27T15:00:31Z",
    "duration": 2505,
-   "views": 140292,
-   "likes": 1168,
+   "views": 142575,
+   "likes": 1185,
    "kind": "podcast",
-   "score": 52,
+   "score": 51,
    "sentiment": 0.2,
    "comments": 10,
    "firstSeen": "2026-11-27"
@@ -12778,10 +12770,10 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-11-26T16:00:09Z",
    "duration": 4871,
-   "views": 29016,
-   "likes": 312,
+   "views": 29535,
+   "likes": 317,
    "kind": "talk",
-   "score": 58,
+   "score": 57,
    "sentiment": 0,
    "comments": 2,
    "firstSeen": "2026-11-27"
@@ -12793,10 +12785,10 @@
    "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
    "publishedAt": "2026-11-25T22:11:27Z",
    "duration": 3240,
-   "views": 19950,
+   "views": 20077,
    "likes": 175,
    "kind": "podcast",
-   "score": 45,
+   "score": 44,
    "sentiment": 0.22,
    "comments": 9,
    "firstSeen": "2026-12-07"
@@ -12808,10 +12800,10 @@
    "channelId": "UCXl4i9dYBrFOabk0xGmbkRA",
    "publishedAt": "2026-11-24T21:43:11Z",
    "duration": 3924,
-   "views": 322775,
-   "likes": 2970,
+   "views": 324974,
+   "likes": 2986,
    "kind": "podcast",
-   "score": 55,
+   "score": 54,
    "sentiment": 0.3,
    "comments": 20,
    "firstSeen": "2026-11-25"
@@ -12823,8 +12815,8 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-11-24T20:00:04Z",
    "duration": 1350,
-   "views": 65397,
-   "likes": 519,
+   "views": 66818,
+   "likes": 527,
    "kind": "keynote",
    "score": 59,
    "sentiment": 0.05,
@@ -12838,8 +12830,8 @@
    "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
    "publishedAt": "2026-11-24T18:00:35Z",
    "duration": 1555,
-   "views": 1709982,
-   "likes": 11052,
+   "views": 1759460,
+   "likes": 11372,
    "kind": "talk",
    "score": 57,
    "sentiment": 0.17,
@@ -12853,27 +12845,13 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-11-24T15:00:08Z",
    "duration": 953,
-   "views": 553130,
-   "likes": 5946,
+   "views": 569330,
+   "likes": 6085,
    "kind": "talk",
    "score": 70,
    "sentiment": 0.31,
    "comments": 13,
    "firstSeen": "2026-11-24"
-  },
-  {
-   "id": "RwYz8XhZiu0",
-   "title": "OpenAI’s Plan to Reinvent Drug Discovery",
-   "channel": "a16z",
-   "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
-   "publishedAt": "2026-11-23T15:30:33Z",
-   "duration": 3934,
-   "views": 29637,
-   "kind": "podcast",
-   "score": 47,
-   "sentiment": 0.05,
-   "comments": 20,
-   "firstSeen": "2026-11-23"
   },
   {
    "id": "JNexz3Tbiu8",
@@ -12882,8 +12860,8 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-11-22T20:00:27Z",
    "duration": 1196,
-   "views": 386556,
-   "likes": 3175,
+   "views": 393330,
+   "likes": 3217,
    "kind": "keynote",
    "score": 65,
    "sentiment": 0.15,
@@ -12897,9 +12875,9 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-11-20T15:39:04Z",
    "duration": 3136,
-   "views": 481904,
+   "views": 497785,
    "kind": "podcast",
-   "score": 58,
+   "score": 57,
    "sentiment": 0.25,
    "comments": 20,
    "firstSeen": "2026-11-23"
@@ -12911,7 +12889,7 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-11-19T20:00:09Z",
    "duration": 1148,
-   "views": 90177,
+   "views": 90353,
    "likes": 645,
    "kind": "keynote",
    "score": 58,
@@ -12926,7 +12904,7 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-11-17T17:41:29Z",
    "duration": 979,
-   "views": 133693,
+   "views": 137578,
    "kind": "podcast",
    "score": 52,
    "sentiment": 0.25,
@@ -12940,8 +12918,8 @@
    "channelId": "UCXl4i9dYBrFOabk0xGmbkRA",
    "publishedAt": "2026-11-16T18:08:23Z",
    "duration": 5926,
-   "views": 662744,
-   "likes": 5688,
+   "views": 669808,
+   "likes": 5732,
    "kind": "podcast",
    "score": 50,
    "sentiment": -0.05,
@@ -12955,9 +12933,9 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-11-16T15:30:10Z",
    "duration": 3798,
-   "views": 56109,
+   "views": 56625,
    "kind": "podcast",
-   "score": 49,
+   "score": 48,
    "sentiment": 0.2,
    "comments": 20,
    "firstSeen": "2026-11-23"
@@ -12969,8 +12947,8 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-11-16T13:00:07Z",
    "duration": 1196,
-   "views": 1423324,
-   "likes": 21431,
+   "views": 1431962,
+   "likes": 21542,
    "kind": "keynote",
    "score": 71,
    "sentiment": 0.25,
@@ -12984,10 +12962,10 @@
    "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
    "publishedAt": "2026-11-15T21:00:28Z",
    "duration": 4735,
-   "views": 55833,
-   "likes": 672,
+   "views": 56794,
+   "likes": 684,
    "kind": "talk",
-   "score": 47,
+   "score": 46,
    "sentiment": 0.33,
    "comments": 9,
    "firstSeen": "2026-11-23"
@@ -12999,8 +12977,8 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-11-14T18:30:09Z",
    "duration": 1052,
-   "views": 2463801,
-   "likes": 35317,
+   "views": 2524655,
+   "likes": 36095,
    "kind": "keynote",
    "score": 58,
    "sentiment": 0.15,
@@ -13014,8 +12992,8 @@
    "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
    "publishedAt": "2026-11-09T16:00:06Z",
    "duration": 543,
-   "views": 198746,
-   "likes": 1331,
+   "views": 199111,
+   "likes": 1337,
    "kind": "talk",
    "score": 44,
    "sentiment": 0.05,
@@ -13029,8 +13007,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-11-07T15:00:14Z",
    "duration": 2655,
-   "views": 103615,
-   "likes": 864,
+   "views": 103853,
+   "likes": 866,
    "kind": "talk",
    "score": 57,
    "sentiment": 0.2,
@@ -13044,10 +13022,10 @@
    "channelId": "UCXl4i9dYBrFOabk0xGmbkRA",
    "publishedAt": "2026-11-05T21:00:50Z",
    "duration": 1094,
-   "views": 186528,
-   "likes": 2850,
+   "views": 186762,
+   "likes": 2852,
    "kind": "podcast",
-   "score": 48,
+   "score": 47,
    "sentiment": 0.15,
    "comments": 20,
    "firstSeen": "2026-11-23"
@@ -13059,8 +13037,8 @@
    "channelId": "UCSHZKyawb77ixDdsGog4iWA",
    "publishedAt": "2026-10-26T22:51:51Z",
    "duration": 12867,
-   "views": 1951355,
-   "likes": 11268,
+   "views": 1956086,
+   "likes": 11286,
    "kind": "podcast",
    "score": 52,
    "sentiment": 0.35,
@@ -13074,7 +13052,7 @@
    "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
    "publishedAt": "2026-10-23T15:40:03Z",
    "duration": 3639,
-   "views": 190768,
+   "views": 192285,
    "kind": "podcast",
    "score": 49,
    "sentiment": 0.4,
@@ -13088,7 +13066,7 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-10-16T17:00:11Z",
    "duration": 547,
-   "views": 64971,
+   "views": 64978,
    "likes": 289,
    "kind": "talk",
    "score": 50,
@@ -13098,13 +13076,13 @@
   },
   {
    "id": "FGCP2F_7rQk",
-   "title": "Taiwan: Street Food & AI Revolution w/ Jensen Huang | Lex Fridman",
+   "title": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
    "channel": "Lex Fridman",
    "channelId": "UCSHZKyawb77ixDdsGog4iWA",
    "publishedAt": "2026-10-13T21:26:16Z",
    "duration": 5418,
-   "views": 2338528,
-   "likes": 37620,
+   "views": 2366192,
+   "likes": 37853,
    "kind": "podcast",
    "score": 52,
    "sentiment": 0.1,
@@ -13118,8 +13096,8 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-10-12T17:00:09Z",
    "duration": 1074,
-   "views": 81158,
-   "likes": 585,
+   "views": 81197,
+   "likes": 586,
    "kind": "talk",
    "score": 51,
    "sentiment": 0.2,
@@ -13133,8 +13111,8 @@
    "channelId": "UCXl4i9dYBrFOabk0xGmbkRA",
    "publishedAt": "2026-09-01T16:03:54Z",
    "duration": 8433,
-   "views": 1817193,
-   "likes": 20748,
+   "views": 1819030,
+   "likes": 20764,
    "kind": "podcast",
    "score": 46,
    "sentiment": 0.05,
@@ -13148,8 +13126,8 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-07-20T15:32:47Z",
    "duration": 911,
-   "views": 509943,
-   "likes": 8269,
+   "views": 512060,
+   "likes": 8292,
    "kind": "talk",
    "score": 57,
    "sentiment": 0.2,
@@ -13163,8 +13141,8 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-07-06T16:31:58Z",
    "duration": 834,
-   "views": 2607269,
-   "likes": 33255,
+   "views": 2611823,
+   "likes": 33304,
    "kind": "talk",
    "score": 62,
    "sentiment": 0.25,
@@ -13178,8 +13156,8 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-06-10T15:24:20Z",
    "duration": 835,
-   "views": 274662,
-   "likes": 3566,
+   "views": 278023,
+   "likes": 3587,
    "kind": "talk",
    "score": 57,
    "sentiment": 0.55,
@@ -13193,8 +13171,8 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-06-08T16:51:16Z",
    "duration": 874,
-   "views": 214901,
-   "likes": 5598,
+   "views": 215191,
+   "likes": 5600,
    "kind": "talk",
    "score": 47,
    "sentiment": 0.45,
@@ -13208,8 +13186,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-06-03T14:00:38Z",
    "duration": 682,
-   "views": 204138,
-   "likes": 3981,
+   "views": 205722,
+   "likes": 4007,
    "kind": "talk",
    "score": 57,
    "sentiment": 0.4,
@@ -13223,8 +13201,8 @@
    "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
    "publishedAt": "2026-04-24T15:15:38Z",
    "duration": 5790,
-   "views": 2247854,
-   "likes": 34597,
+   "views": 2253216,
+   "likes": 34626,
    "kind": "keynote",
    "score": 63,
    "sentiment": 0.35,
@@ -13238,8 +13216,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-04-24T14:00:21Z",
    "duration": 628,
-   "views": 353183,
-   "likes": 8982,
+   "views": 353855,
+   "likes": 8987,
    "kind": "talk",
    "score": 58,
    "sentiment": 0.15,
@@ -13253,8 +13231,8 @@
    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
    "publishedAt": "2026-04-23T14:30:49Z",
    "duration": 1310,
-   "views": 283385,
-   "likes": 6633,
+   "views": 283658,
+   "likes": 6637,
    "kind": "talk",
    "score": 56,
    "sentiment": 0.1,
@@ -13268,8 +13246,8 @@
    "channelId": "UCSHZKyawb77ixDdsGog4iWA",
    "publishedAt": "2026-03-23T16:24:14Z",
    "duration": 8759,
-   "views": 1529272,
-   "likes": 28742,
+   "views": 1531274,
+   "likes": 28753,
    "kind": "podcast",
    "score": 48,
    "sentiment": 0.25,
@@ -13283,8 +13261,8 @@
    "channelId": "UCSI7h9hydQ40K5MJHnCrQvw",
    "publishedAt": "2026-03-20T13:27:35Z",
    "duration": 3992,
-   "views": 1068954,
-   "likes": 17927,
+   "views": 1069837,
+   "likes": 17939,
    "kind": "podcast",
    "score": 47,
    "sentiment": 0.3,
@@ -13298,7 +13276,7 @@
    "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
    "publishedAt": "2026-02-26T17:27:11Z",
    "duration": 739,
-   "views": 26456,
+   "views": 26486,
    "likes": 716,
    "kind": "talk",
    "score": 50,
@@ -13313,8 +13291,8 @@
    "channelId": "UCSHZKyawb77ixDdsGog4iWA",
    "publishedAt": "2026-02-12T03:07:03Z",
    "duration": 11752,
-   "views": 1358665,
-   "likes": 23392,
+   "views": 1359323,
+   "likes": 23394,
    "kind": "podcast",
    "score": 48,
    "sentiment": 0.35,
