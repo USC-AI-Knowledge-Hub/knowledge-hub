@@ -32,10 +32,11 @@ test.describe("offline assistant", () => {
     await expect(box(page)).toBeVisible({ timeout: 20_000 });
 
     // Save a standing brief.
-    await page.getByText(/Your standing brief/).click();
-    await page.getByLabel(/A few lines about you/).fill("I'm a nursing student. Keep it short.");
-    await page.getByRole("button", { name: "Save brief" }).click();
-    await expect(page.getByText("Your standing brief (on)")).toBeVisible();
+    await page.getByRole("button", { name: "Personalize" }).click();
+    const dialog = page.getByRole("dialog", { name: "Make it yours" });
+    await dialog.getByLabel("Your standing brief").fill("I'm a nursing student. Keep it short.");
+    await dialog.getByRole("button", { name: "Save" }).click();
+    await expect(dialog).toBeHidden();
 
     // Pick a task: the form waits for the required field.
     await page.getByRole("list", { name: "Everyday tasks" }).getByRole("button", { name: /Summarize something/ }).click();
@@ -111,6 +112,89 @@ test.describe("offline assistant", () => {
     await page.reload();
     await expect(box(page)).toBeVisible({ timeout: 20_000 });
     await expect(page.getByText("Pick a task, or ask anything below")).toBeVisible();
+    // The earlier chat waits in the list.
+    await page.getByRole("navigation", { name: "Your chats" }).getByRole("button", { name: "What is photosynthesis?", exact: true }).click();
+    await expect(page.getByText("Mock reply to: And chlorophyll?")).toBeVisible();
+  });
+
+  test("keeps several chats: switch, rename, search and delete them", async ({ page }) => {
+    await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
+    await page.goto("/offline/assistant/");
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    const send = page.getByRole("button", { name: "Send", exact: true });
+    const list = page.getByRole("navigation", { name: "Your chats" });
+
+    await ask(page, "Plan my week");
+    await expect(page.getByText("Mock reply to: Plan my week")).toBeVisible({ timeout: 15_000 });
+    await expect(send).toBeVisible({ timeout: 15_000 });
+    await page.getByRole("button", { name: "New chat" }).click();
+    await ask(page, "Explain recursion");
+    await expect(page.getByText("Mock reply to: Explain recursion")).toBeVisible({ timeout: 15_000 });
+    await expect(send).toBeVisible({ timeout: 15_000 });
+
+    // Both are listed under Today, newest first, and each opens its own conversation.
+    await expect(list.getByRole("heading", { name: "Today" })).toBeVisible();
+    await expect(list.getByRole("button", { name: /^(Plan my week|Explain recursion)$/ })).toHaveText(["Explain recursion", "Plan my week"]);
+    await list.getByRole("button", { name: "Plan my week", exact: true }).click();
+    await expect(page.getByText("Mock reply to: Plan my week")).toBeVisible();
+    await expect(page.getByText("Mock reply to: Explain recursion")).toHaveCount(0);
+
+    // Rename it; the new name sticks after a reload.
+    await list.getByRole("button", { name: "Rename “Plan my week”" }).click();
+    await list.getByLabel("Rename chat").fill("Week plan");
+    await list.getByLabel("Rename chat").press("Enter");
+    await expect(list.getByRole("button", { name: "Week plan", exact: true })).toBeVisible();
+    await page.reload();
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    await expect(page.getByRole("heading", { level: 2, name: "Week plan" })).toBeVisible();
+
+    // Search finds a chat by what was said in it.
+    await page.getByLabel("Search your chats").fill("recursion");
+    await expect(list.getByRole("button", { name: "Explain recursion", exact: true })).toBeVisible();
+    await expect(list.getByRole("button", { name: "Week plan", exact: true })).toHaveCount(0);
+    await page.getByLabel("Search your chats").fill("");
+
+    // Delete asks first. A chat's tools show when you point at it.
+    await list.getByRole("button", { name: "Explain recursion", exact: true }).hover();
+    await list.getByRole("button", { name: "Delete “Explain recursion”" }).click();
+    await list.getByRole("button", { name: "Delete", exact: true }).click();
+    await expect(list.getByRole("button", { name: "Explain recursion", exact: true })).toHaveCount(0);
+    await page.reload();
+    await expect(page.getByRole("navigation", { name: "Your chats" }).getByRole("button", { name: "Explain recursion", exact: true })).toHaveCount(0);
+  });
+
+  test("personalizes the greeting, the theme and how answers appear", async ({ page }) => {
+    await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
+    await page.goto("/offline/assistant/");
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    await page.getByRole("button", { name: "Personalize" }).click();
+    const dialog = page.getByRole("dialog", { name: "Make it yours" });
+    await dialog.getByLabel(/What should it call you/).fill("Tommy");
+    for (const name of ["Doheny", "Cardinal and gold", "Typewriter", "Leavey late night"]) await expect(dialog.getByRole("radio", { name: new RegExp(`^${name}`) })).toBeVisible();
+    await dialog.getByRole("radio", { name: /^Typewriter/ }).check();
+    await dialog.getByRole("radio", { name: /All at once/ }).check();
+    await dialog.getByRole("button", { name: "Save" }).click();
+
+    await expect(page.getByText(/, Tommy\.$/)).toBeVisible();
+    await expect(page.locator(".as-app")).toHaveClass(/as-theme-typewriter/);
+    await ask(page, "Hello there");
+    await expect(page.getByText("Mock reply to: Hello there")).toBeVisible({ timeout: 15_000 });
+
+    await page.reload();
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    await expect(page.locator(".as-app")).toHaveClass(/as-theme-typewriter/);
+    expect(await page.evaluate(() => JSON.parse(localStorage.getItem("kh-assistant-prefs") ?? "{}"))).toEqual({ theme: "typewriter", answers: "whole", name: "Tommy" });
+  });
+
+  test("fits a phone, with the chat list in a drawer", async ({ page }) => {
+    await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
+    await page.setViewportSize({ width: 360, height: 780 });
+    await page.goto("/offline/assistant/");
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+    await expect(page.getByRole("button", { name: "New chat" })).not.toBeInViewport();
+    await page.getByRole("button", { name: "Show your chats" }).click();
+    await expect(page.getByRole("button", { name: "New chat" })).toBeInViewport();
   });
 
   test("a task starts from its form, and Shift+Enter writes a new line instead of sending", async ({ page }) => {

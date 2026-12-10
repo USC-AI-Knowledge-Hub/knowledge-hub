@@ -40,6 +40,7 @@ A daily GitHub Action refreshes the YouTube video library.
   HTML page per route plus `sitemap.xml` and `robots.txt`. A new page type needs an entry in
   `pageMeta` and `allPaths`; `src/lib/__tests__/seo.test.ts` fails if a title or description is
   missing, too long or repeated.
+- Offline AI section: the private assistant (`/offline/assistant`), `/offline` and `/green` (Use AI lightly).
 - Offline mode: `/offline` (`src/pages/Offline.tsx`, `src/lib/offline.ts`) lets a visitor save the app
   to their browser. It is opt-in: `scripts/offline/sw.template.js` becomes `dist/sw.js` at build time
   (`scripts/service-worker.ts`) and only registers after "Save for offline use". Model files are
@@ -48,7 +49,10 @@ A daily GitHub Action refreshes the YouTube video library.
 - Models: `src/lib/tutor/registry.ts`. `tutor: true` models appear in the lesson tutor's picker (keep
   them compact); every model appears in the private assistant (`/offline/assistant`), a general-purpose
   chat that isn't grounded in lessons, with everyday work tasks (`src/lib/assistantTasks.ts`: a short form becomes a brief
-  for the model, within its 4,096-token window) and a standing brief saved in the browser. A WebLLM model needs `vramMb` and an id that exists in the installed
+  for the model, within its 4,096-token window) and a standing brief saved in the browser. It's a chat app: several chats
+  in a sidebar, plus a name, a theme (Doheny, Cardinal and gold, Typewriter, Leavey late night) and live or all-at-once answers,
+  all kept in the browser by `src/lib/assistant.ts`. The thread scrolls in its own pane and follows new text only while
+  the reader is at the bottom. A WebLLM model needs `vramMb` and an id that exists in the installed
   WebLLM's list: `models.test.ts` checks both, and `npm run model-sizes` (browser CI) checks download sizes.
   `src/lib/tutor/fit.ts` guesses whether a model suits the device from its reported memory ("Best fit", warnings, "try a smaller model").
   The "Check model sizes" workflow measures candidate models on Hugging Face and saves `scripts/model-sizes-report.json`; add a model only with a measured size.

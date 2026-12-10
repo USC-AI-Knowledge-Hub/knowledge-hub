@@ -806,3 +806,6 @@
 .faq-item { padding: 0 4px; border-radius: 0; background: none; border-bottom: 1px solid var(--kh-line); }
 .faq-item[open] { padding-bottom: 16px; border-radius: 0; background: none; }
 .faq-item summary { padding: 18px 0; }
+.home-by-field { display: grid; gap: 4px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--kh-line); }
+.home-by-field h3 { margin: 0; }
+.home-by-field .home-fields { margin-top: 12px; }

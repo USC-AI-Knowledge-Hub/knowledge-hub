@@ -87,7 +87,6 @@ export function Offline() {
   return (
     <>
       <header className="page-head">
-        <p className="label-l muted">Offline mode</p>
         <h1 className="display-s">Use AI without internet</h1>
         <p className="body-l muted measure">
           Save the site and an AI model to this device. Then open the bookmark on a flight, in a dead zone or when campus Wi-Fi fails, and

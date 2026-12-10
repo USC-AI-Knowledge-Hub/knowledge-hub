@@ -510,7 +510,7 @@ const STATIC: Record<string, () => PageMeta> = {
       },
     ],
     links: [{ to: "/learn", label: "Learn" }],
-    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Green AI", path: "/green" }])],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Offline AI", path: "/offline/assistant" }, { name: "Use AI lightly", path: "/green" }])],
   }),
   "/tools/compare": () => ({
     path: "/tools/compare",
@@ -660,7 +660,7 @@ const STATIC: Record<string, () => PageMeta> = {
       { to: "/offline/assistant", label: "Private assistant" },
       { to: "/learn", label: "Learn" },
     ],
-    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Use offline", path: "/offline" }])],
+    jsonLd: [breadcrumbs([{ name: "Home", path: "/" }, { name: "Offline AI", path: "/offline/assistant" }, { name: "Use AI without internet", path: "/offline" }])],
   }),
   "/offline/assistant": () => ({
     path: "/offline/assistant",
@@ -672,15 +672,17 @@ const STATIC: Record<string, () => PageMeta> = {
     content: [
       {
         kind: "p",
-        text: "A general-purpose AI assistant that runs on your own device. After a one-time model download it works with no internet, and what you type never leaves your browser. Use it for writing, studying, coding or any question. Small models can be wrong, so check anything important.",
+        text: "A general-purpose AI assistant that runs on your own device. After a one-time model download it works with no internet, and what you type never leaves your browser. Keep several chats, start from everyday tasks like drafting an email or planning your week, and pick a theme, from quiet paper to a typewriter. Small models can be wrong, so check anything important.",
       },
     ],
-    links: [{ to: "/offline", label: "Use AI without internet" }],
+    links: [
+      { to: "/offline", label: "Use AI without internet" },
+      { to: "/green", label: "Use AI lightly" },
+    ],
     jsonLd: [
       breadcrumbs([
         { name: "Home", path: "/" },
-        { name: "Use offline", path: "/offline" },
-        { name: "Private assistant", path: "/offline/assistant" },
+        { name: "Offline AI", path: "/offline/assistant" },
       ]),
     ],
   }),

@@ -37,7 +37,7 @@ function TopNav() {
   );
 }
 
-/** The main sections in the bottom bar (phones). A section stays lit on all its pages: "Find your level" lights Learn, "Use AI offline" Green AI. */
+/** The main sections in the bottom bar (phones). A section stays lit on all its pages: "Find your level" lights Learn, "Use AI lightly" Offline AI. */
 function NavItems() {
   const { pathname } = useLocation();
   const here = sectionOf(pathname);

@@ -144,7 +144,7 @@ export function Team() {
   return (
     <div className="team-page">
       <header className="page-head team-hero">
-        <h1 className="display-l">AI Team</h1>
+        <h1 className="display-s">AI Team</h1>
         <p className="body-l measure">
           Ask questions and share what you learn. There's a board for every course and certification on the{" "}
           <Link to="/learn">roadmap</Link>, grouped by level, and one for AI tools in general. No account needed: just add a name.

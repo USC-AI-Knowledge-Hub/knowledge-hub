@@ -31,7 +31,7 @@ test.describe("navigation", () => {
     await page.goto("/team/test");
     await expect(page).toHaveURL(/\/team\/picks$/);
     await page.goto("/green");
-    await page.getByRole("navigation", { name: "Green AI pages" }).getByRole("link", { name: "Use AI offline" }).click();
+    await page.getByRole("navigation", { name: "Offline AI pages" }).getByRole("link", { name: "Use AI without internet" }).click();
     await expect(page).toHaveURL(/\/offline$/);
   });
 
@@ -45,7 +45,7 @@ test.describe("navigation", () => {
   test("the footer lists every section's pages", async ({ page }) => {
     await page.goto("/");
     const footer = page.getByRole("contentinfo");
-    for (const name of ["Learn", "Tools", "Watch", "AI Team", "Green AI"]) await expect(footer.getByRole("navigation", { name })).toBeVisible();
+    for (const name of ["Learn", "Tools", "Watch", "AI Team", "Offline AI"]) await expect(footer.getByRole("navigation", { name })).toBeVisible();
     await footer.getByRole("link", { name: "How videos are chosen" }).click();
     await expect(page).toHaveURL(/\/about$/);
   });

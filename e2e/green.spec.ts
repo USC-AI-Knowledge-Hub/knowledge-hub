@@ -5,7 +5,9 @@ test.describe("green AI page", () => {
 
   test("is reachable from the navigation", async ({ page }) => {
     await page.goto("/");
-    await page.getByRole("navigation", { name: "Primary" }).first().getByRole("link", { name: "Green AI" }).click();
+    await page.getByRole("navigation", { name: "Primary" }).first().getByRole("link", { name: "Offline AI" }).click();
+    await expect(page).toHaveURL(/\/offline\/assistant$/);
+    await page.getByRole("navigation", { name: "Offline AI pages" }).getByRole("link", { name: "Use AI lightly" }).click();
     await expect(page).toHaveURL(/\/green$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Use AI well, and lightly.");
     await expect(page.getByRole("heading", { name: "Sources" })).toBeVisible();
@@ -65,7 +67,7 @@ test.describe("green AI page", () => {
     await page.setViewportSize({ width: 360, height: 780 });
     await page.goto("/green");
     await expect(page.locator(".bottom-nav .nav-item")).toHaveCount(6);
-    await expect(page.locator(".bottom-nav").getByRole("link", { name: "Green AI" })).toBeVisible();
+    await expect(page.locator(".bottom-nav").getByRole("link", { name: "Offline AI" })).toBeVisible();
     const [scroll, inner] = await page.evaluate(() => [document.documentElement.scrollWidth, window.innerWidth]);
     expect(scroll).toBeLessThanOrEqual(inner);
   });

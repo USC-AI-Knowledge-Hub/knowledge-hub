@@ -25,7 +25,8 @@ describe("site sections", () => {
     expect(sectionOf("/prompts/")?.label).toBe("Learn");
     expect(sectionOf("/tools/chatgpt")?.label).toBe("Tools");
     expect(sectionOf("/tools/compare/zapier-vs-n8n")?.label).toBe("Tools");
-    expect(sectionOf("/offline/assistant")?.label).toBe("Green AI");
+    expect(sectionOf("/offline/assistant")?.label).toBe("Offline AI");
+    expect(sectionOf("/green")?.label).toBe("Offline AI");
     expect(sectionOf("/learn/path/student/llms")?.label).toBe("Learn");
     expect(sectionOf("/")?.label).toBe("Home");
   });
