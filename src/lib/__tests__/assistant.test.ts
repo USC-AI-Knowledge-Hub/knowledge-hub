@@ -113,6 +113,9 @@ describe("chat titles and groups", () => {
     expect(long.length).toBeLessThanOrEqual(61);
     expect(long.endsWith("…")).toBe(true);
     expect(long).not.toMatch(/ …$/);
+    const file = 'From the file notes.txt:\n"""\nLab report due Friday.\n"""';
+    expect(titleFor([{ role: "user", content: `${file}\n\nSummarize this` }])).toBe("Summarize this");
+    expect(titleFor([{ role: "user", content: file }])).toBe("About notes.txt");
   });
 
   it("groups chats by when they were last used", () => {
@@ -137,5 +140,39 @@ describe("preferences", () => {
     expect(loadPrefs()).toEqual({ theme: "typewriter", answers: "whole", name: "Tommy" });
     store.set("kh-assistant-prefs", JSON.stringify({ theme: "neon", answers: "x", name: 4 }));
     expect(loadPrefs()).toEqual({ theme: "doheny", answers: "live", name: "" });
+  });
+});
+
+describe("pins, export and attachments", () => {
+  it("lists pinned chats first and keeps them when space runs out", async () => {
+    const { byPinThenDate } = await import("../assistant");
+    const old = { ...chat(1), pinned: true };
+    const many = [old, ...Array.from({ length: MAX_CHATS + 3 }, (_, i) => chat(i + 10))];
+    const kept = pruneChats(many);
+    expect(kept).toHaveLength(MAX_CHATS);
+    expect(kept[0]).toEqual(old);
+    expect([chat(5), old].sort(byPinThenDate)[0]).toBe(old);
+    saveChats([old]);
+    expect(loadChats()[0].pinned).toBe(true);
+  });
+
+  it("writes a chat as Markdown with a safe file name", async () => {
+    const { chatToMarkdown, fileNameFor } = await import("../assistant");
+    const c = { ...chat(1, [{ role: "user", content: "What is RAG?" }, { role: "assistant", content: "Retrieval." }] as Message[]), title: "What's RAG? (for CS 467)" };
+    const md = chatToMarkdown(c, new Date(2026, 11, 10));
+    expect(md).toMatch(/^# What's RAG\? \(for CS 467\)\n/);
+    expect(md).toContain("_Saved December 10, 2026");
+    expect(md).toContain("**You:**\n\nWhat is RAG?\n\n---\n\n**Assistant:**\n\nRetrieval.");
+    expect(fileNameFor(c)).toBe("what-s-rag-for-cs-467.md");
+    expect(fileNameFor({ ...c, title: "???" })).toBe("chat.md");
+  });
+
+  it("adds an attached file to a message, cut to fit the model", async () => {
+    const { ATTACH_MAX, attachmentBlock } = await import("../assistant");
+    expect(attachmentBlock("notes.txt", "line one\r\nline two")).toEqual({ block: 'From the file notes.txt:\n"""\nline one\nline two\n"""', cut: false });
+    const big = attachmentBlock("big.txt", "word ".repeat(2000));
+    expect(big.cut).toBe(true);
+    expect(big.block.length).toBeLessThan(ATTACH_MAX + 80);
+    expect(big.block).toContain("[…cut to fit]");
   });
 });

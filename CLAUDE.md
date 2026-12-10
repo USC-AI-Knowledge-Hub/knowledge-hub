@@ -30,6 +30,8 @@ A daily GitHub Action refreshes the YouTube video library.
   progress). `/start` is Find your level, `/learn/careers` Stay relevant, `/learn/lessons` the AI at work lessons and paths.
   A roadmap item's id is stored with board posts and plans, so never change one; update `ROADMAP_CHECKED` when prices are
   re-checked. Full video courses live at `/watch/courses`.
+- Home (`src/pages/Home.tsx`): returning visitors get "Pick up where you left off" (`src/components/WelcomeBack.tsx`):
+  their course plan, a started learning path and their latest assistant chat, all read from the browser.
 - `src/data/sections.ts`: the site's structure. The header links (bottom bar on phones), the tabs at the top of a section's pages and the footer are
   built from it. A new page goes in a section (`sections.test.ts` fails if a page belongs to none).
 - `src/styles/`: `tokens.css` (generated), `base.css` (system and components), `pages.css`.
@@ -51,7 +53,8 @@ A daily GitHub Action refreshes the YouTube video library.
   chat that isn't grounded in lessons, with everyday work tasks (`src/lib/assistantTasks.ts`: a short form becomes a brief
   for the model, within its 4,096-token window) and a standing brief saved in the browser. It's a chat app: several chats
   in a sidebar, plus a name, a theme (Doheny, Cardinal and gold, Typewriter, Leavey late night) and live or all-at-once answers,
-  all kept in the browser by `src/lib/assistant.ts`. The thread scrolls in its own pane and follows new text only while
+  all kept in the browser by `src/lib/assistant.ts`. Chats can be pinned, downloaded as Markdown and given one attached
+  text file (read in the browser, cut to 2,400 characters); Ctrl/⌘+Shift+O starts a chat and `?chat=<id>` opens one. The thread scrolls in its own pane and follows new text only while
   the reader is at the bottom. A WebLLM model needs `vramMb` and an id that exists in the installed
   WebLLM's list: `models.test.ts` checks both, and `npm run model-sizes` (browser CI) checks download sizes.
   `src/lib/tutor/fit.ts` guesses whether a model suits the device from its reported memory ("Best fit", warnings, "try a smaller model").

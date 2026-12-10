@@ -3,8 +3,14 @@ import { Icon } from "../components/Icon";
 import { Markdown } from "../components/tutor/Markdown";
 import { WavyProgress } from "../components/WavyProgress";
 import {
+  ATTACH_FILE_MAX,
+  ATTACH_TYPES,
   NAME_MAX,
   THEMES,
+  attachmentBlock,
+  byPinThenDate,
+  chatToMarkdown,
+  fileNameFor,
   greeting,
   groupOf,
   loadChats,
@@ -436,7 +442,21 @@ function Personalize({
 }
 
 /** One chat in the list: open it, rename it or delete it. */
-function ChatItem({ chat, current, onOpen, onRename, onDelete }: { chat: Chat; current: boolean; onOpen: () => void; onRename: (t: string) => void; onDelete: () => void }) {
+function ChatItem({
+  chat,
+  current,
+  onOpen,
+  onRename,
+  onDelete,
+  onPin,
+}: {
+  chat: Chat;
+  current: boolean;
+  onOpen: () => void;
+  onRename: (t: string) => void;
+  onDelete: () => void;
+  onPin: () => void;
+}) {
   const [mode, setMode] = useState<"idle" | "rename" | "delete">("idle");
   const [title, setTitle] = useState(chat.title);
   if (mode === "rename")
@@ -458,6 +478,7 @@ function ChatItem({ chat, current, onOpen, onRename, onDelete }: { chat: Chat; c
   return (
     <div className={`as-item ${current ? "current" : ""}`}>
       <button type="button" className="as-item-open" aria-current={current ? "true" : undefined} onClick={onOpen}>
+        {chat.pinned && <Icon name="keep" size={14} className="as-pin-mark" filled />}
         <span className="as-item-title">{chat.title}</span>
       </button>
       {mode === "delete" ? (
@@ -471,6 +492,9 @@ function ChatItem({ chat, current, onOpen, onRename, onDelete }: { chat: Chat; c
         </span>
       ) : (
         <span className="as-item-tools">
+          <button type="button" className="as-mini icon" aria-label={`${chat.pinned ? "Unpin" : "Pin"} “${chat.title}”`} aria-pressed={!!chat.pinned} onClick={onPin}>
+            <Icon name={chat.pinned ? "keep_off" : "keep"} size={16} />
+          </button>
           <button
             type="button"
             className="as-mini icon"
@@ -493,6 +517,36 @@ function ChatItem({ chat, current, onOpen, onRename, onDelete }: { chat: Chat; c
 
 const copy = (text: string) => navigator.clipboard?.writeText(text).catch(() => undefined);
 
+/** A question as written, with any attached file shown by its name. */
+function UserText({ text }: { text: string }) {
+  const names = [...text.matchAll(/From the file (.+?):\n"""[\s\S]*?"""/g)].map((m) => m[1]);
+  const rest = text.replace(/From the file .+?:\n"""[\s\S]*?"""/g, "").trim();
+  return (
+    <div className="as-bubble">
+      {names.map((n) => (
+        <span key={n} className="as-file in-bubble">
+          <Icon name="description" size={16} />
+          {n}
+        </span>
+      ))}
+      {rest && <p>{rest}</p>}
+    </div>
+  );
+}
+
+/** Saves a chat as a Markdown file through the browser's own download. Nothing is uploaded. */
+function download(chat: Chat) {
+  const url = URL.createObjectURL(new Blob([chatToMarkdown(chat)], { type: "text/markdown;charset=utf-8" }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: fileNameFor(chat) });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad/.test(navigator.platform);
+const NEW_CHAT_KEYS = isMac ? "⌘⇧O" : "Ctrl+Shift+O";
+
 /** A general-purpose assistant that runs on the device and works offline. Not tied to the lessons. */
 export function Assistant() {
   const engine = useTutorEngine();
@@ -504,6 +558,9 @@ export function Assistant() {
   const [chats, setChats] = useState<Chat[]>(loadChats);
   const [draft, setDraftChat] = useState<Chat>(() => newChat());
   const [currentId, setCurrentId] = useState<string | null>(() => {
+    // A link can open a particular chat ("Back to the chat" on the home page).
+    const asked = new URLSearchParams(window.location.search).get("chat");
+    if (asked && chats.some((c) => c.id === asked)) return asked;
     const saved = readCurrent();
     return saved && chats.some((c) => c.id === saved) ? saved : null;
   });
@@ -574,6 +631,29 @@ export function Assistant() {
     el.style.height = `${Math.min(el.scrollHeight, 220)}px`;
   }, [text]);
 
+  const fileInput = useRef<HTMLInputElement>(null);
+  const [note, setNote] = useState<string | null>(null);
+  const [files, setFiles] = useState<{ name: string; block: string }[]>([]);
+  /** Reads a text file in the browser and adds it to the message being written. */
+  const attach = async (file: File | undefined) => {
+    if (fileInput.current) fileInput.current.value = "";
+    if (!file) return;
+    if (file.size > ATTACH_FILE_MAX) {
+      setNote(`${file.name} is too big to read here. Paste the part you need instead.`);
+      return;
+    }
+    const raw = await file.text().catch(() => null);
+    if (raw === null || /\u0000/.test(raw.slice(0, 2000))) {
+      setNote(`${file.name} isn't a text file. Try a .txt, .md, .csv or code file.`);
+      return;
+    }
+    const { block, cut } = attachmentBlock(file.name, raw);
+    // One file at a time: the model's window is small.
+    setFiles([{ name: file.name, block }]);
+    setNote(cut ? `Added the start of ${file.name}. Small models can only read about ${(2400).toLocaleString()} characters at once.` : `Added ${file.name} to your message.`);
+    input.current?.focus();
+  };
+
   const update = (id: string, f: (c: Chat) => Chat) => setChats((list) => list.map((c) => (c.id === id ? f(c) : c)));
 
   const openChat = (id: string | null) => {
@@ -585,6 +665,24 @@ export function Assistant() {
     if (!id) setDraftChat(newChat());
     if (ready) input.current?.focus();
   };
+
+  // Shortcuts: Ctrl/⌘+Shift+O starts a chat, "/" jumps to the message box, Escape closes the chat list.
+  const openRef = useRef(openChat);
+  openRef.current = openChat;
+  useEffect(() => {
+    const onKey = (e: globalThis.KeyboardEvent) => {
+      const typing = e.target instanceof HTMLElement && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName));
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "o") {
+        e.preventDefault();
+        openRef.current(null);
+      } else if (e.key === "/" && !typing && !e.ctrlKey && !e.metaKey && !document.querySelector("dialog[open]")) {
+        e.preventDefault();
+        input.current?.focus();
+      } else if (e.key === "Escape") setSideOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
 
   /** Ask `question` in `base`, after `history`, and write the answer into that chat as it arrives. */
   const run = async (base: Chat, history: Chat["messages"], question: string) => {
@@ -610,9 +708,12 @@ export function Assistant() {
   };
 
   const send = (raw: string, fresh?: { system: string; label: string }) => {
-    const question = raw.trim();
+    const typed = raw.trim();
+    const question = fresh ? typed : [...files.map((f) => f.block), typed].filter(Boolean).join("\n\n");
     if (!question || busy || !ready) return;
     setText("");
+    setNote(null);
+    if (!fresh) setFiles([]);
     // A task starts its own chat, so earlier talk doesn't pull it off course.
     const base: Chat = fresh ? { ...newChat(), task: fresh.system, title: fresh.label, named: true } : current;
     void run(base, base.messages, question);
@@ -641,7 +742,10 @@ export function Assistant() {
     const q = query.trim().toLowerCase();
     const shown = q ? chats.filter((c) => c.title.toLowerCase().includes(q) || c.messages.some((m) => m.content.toLowerCase().includes(q))) : chats;
     const out = new Map<string, Chat[]>();
-    for (const c of shown) out.set(groupOf(c.updated), [...(out.get(groupOf(c.updated)) ?? []), c]);
+    for (const c of [...shown].sort(byPinThenDate)) {
+      const g = c.pinned ? "Pinned" : groupOf(c.updated);
+      out.set(g, [...(out.get(g) ?? []), c]);
+    }
     return [...out];
   }, [chats, query]);
 
@@ -667,9 +771,10 @@ export function Assistant() {
 
       <div className={`as-app as-theme-${prefs.theme} ${sideOpen ? "side-open" : ""}`} data-answers={prefs.answers}>
         <aside className="as-side" aria-label="Chats">
-          <button type="button" className="as-new state" onClick={() => openChat(null)} disabled={busy && current.messages.length === 0}>
+          <button type="button" className="as-new state" onClick={() => openChat(null)} aria-keyshortcuts="Control+Shift+O Meta+Shift+O" title={`New chat (${NEW_CHAT_KEYS})`}>
             <Icon name="edit_square" size={20} />
             New chat
+            <kbd className="as-kbd">{NEW_CHAT_KEYS}</kbd>
           </button>
           {chats.length > 0 && (
             <div className="as-search">
@@ -693,6 +798,7 @@ export function Assistant() {
                     current={c.id === currentId}
                     onOpen={() => openChat(c.id)}
                     onRename={(title) => update(c.id, (x) => ({ ...x, title, named: true }))}
+                    onPin={() => update(c.id, (x) => ({ ...x, pinned: !x.pinned }))}
                     onDelete={() => {
                       setChats((l) => l.filter((x) => x.id !== c.id));
                       if (c.id === currentId) openChat(null);
@@ -747,6 +853,12 @@ export function Assistant() {
                 >
                   <Icon name="task_alt" size={16} />
                   Tasks
+                </button>
+              )}
+              {current.messages.length > 0 && !showSetup && (
+                <button type="button" className="as-mini" disabled={busy} onClick={() => download(current)} title="Save this chat as a Markdown file">
+                  <Icon name="download" size={16} />
+                  Download
                 </button>
               )}
               <button type="button" className="as-mini" onClick={() => setPersonalizing(true)} title={`Theme: ${theme.name}`}>
@@ -823,7 +935,7 @@ export function Assistant() {
                     const hold = streaming && prefs.answers === "whole";
                     return m.role === "user" ? (
                       <div key={i} className="as-msg user">
-                        <p className="as-bubble">{m.content}</p>
+                        <UserText text={m.content} />
                       </div>
                     ) : (
                       <div key={i} className="as-msg assistant">
@@ -887,10 +999,37 @@ export function Assistant() {
             </button>
           )}
 
+          {note && (
+            <p className="as-note body-s" role="status">
+              <Icon name="attach_file" size={16} />
+              {note}
+              <button type="button" className="as-mini icon" aria-label="Dismiss" onClick={() => setNote(null)}>
+                <Icon name="close" size={14} />
+              </button>
+            </p>
+          )}
           <form className="as-composer" onSubmit={onSubmit} hidden={!!task || showSetup}>
+            <input ref={fileInput} type="file" accept={ATTACH_TYPES} hidden aria-label="Attach a text file" onChange={(e) => void attach(e.target.files?.[0])} />
+            <button type="button" className="as-attach" aria-label="Attach a text file" title="Attach a text file: notes, an essay draft, a CSV or code" disabled={!ready || busy} onClick={() => fileInput.current?.click()}>
+              <Icon name="attach_file" size={20} />
+            </button>
             <label htmlFor="as-input" className="visually-hidden">
               Message the assistant
             </label>
+            <div className="as-compose-body">
+              {files.length > 0 && (
+                <ul className="as-files" aria-label="Attached files">
+                  {files.map((f) => (
+                    <li key={f.name} className="as-file">
+                      <Icon name="description" size={16} />
+                      {f.name}
+                      <button type="button" className="as-mini icon" aria-label={`Remove ${f.name}`} onClick={() => (setFiles([]), setNote(null))}>
+                        <Icon name="close" size={14} />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
             <textarea
               id="as-input"
               ref={input}
@@ -901,13 +1040,14 @@ export function Assistant() {
               onChange={(e) => setText(e.target.value)}
               onKeyDown={onKey}
             />
+            </div>
             {busy ? (
               <button type="button" className="as-send stop" onClick={engine.stop}>
                 <Icon name="stop" size={20} />
                 Stop
               </button>
             ) : (
-              <button type="submit" className="as-send" disabled={!ready || !text.trim()}>
+              <button type="submit" className="as-send" disabled={!ready || (!text.trim() && !files.length)}>
                 <Icon name="arrow_upward" size={20} />
                 Send
               </button>
