@@ -617,7 +617,7 @@ export function TeamTest() {
         <Link to="/team" className="board-back label-l">
           <Icon name="arrow_back" size={18} /> AI Team
         </Link>
-        <h1 className="display-m">Video picks</h1>
+        <h1 className="display-s">Video picks</h1>
         <p className="body-l muted measure">
           Recommend a video that helped you learn, in one line. Vote for the picks you found useful, and the best rise to the top.
         </p>

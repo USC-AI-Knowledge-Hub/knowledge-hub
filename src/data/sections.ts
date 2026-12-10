@@ -1,6 +1,6 @@
 /**
- * The site's structure in one place: the main sections in the navigation rail, and the pages inside each.
- * The rail, the tabs at the top of a section's pages (SectionNav) and the footer are all built from this, so a
+ * The site's structure in one place: the main sections in the header, and the pages inside each.
+ * The header links (the bottom bar on phones), the tabs at the top of a section's pages (SectionNav) and the footer are all built from this, so a
  * new page added here can be found from its section, and a page that's in no section can't hide.
  */
 
@@ -73,13 +73,13 @@ export const SECTIONS: Section[] = [
     ],
   },
   {
-    to: "/green",
-    label: "Green AI",
-    icon: "eco",
+    to: "/offline/assistant",
+    label: "Offline AI",
+    icon: "offline_bolt",
     pages: [
-      { to: "/green", label: "Use AI lightly" },
-      { to: "/offline", label: "Use AI offline" },
       { to: "/offline/assistant", label: "Private assistant" },
+      { to: "/offline", label: "Use AI without internet" },
+      { to: "/green", label: "Use AI lightly" },
     ],
   },
 ];

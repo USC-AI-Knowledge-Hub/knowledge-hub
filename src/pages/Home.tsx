@@ -217,37 +217,28 @@ export function Home() {
             </li>
           ))}
         </ul>
-      </section>
-
-      <section className="section" aria-labelledby="field-h">
-        <div className="section-head">
-          <div>
-            <h2 id="field-h" className="headline-l">
-              AI meets your field
-            </h2>
-            <p className="body-m muted measure">Courses useful anywhere, plus the credentials made for yours.</p>
-          </div>
-          <Link to="/learn?level=all&field=any" className="home-link label-l">
-            All fields
-            <Icon name="arrow_forward" size={18} />
-          </Link>
+        <div className="home-by-field">
+          <h3 id="field-h" className="title-m">
+            Or browse by field
+          </h3>
+          <p className="body-s muted">Courses useful anywhere, plus the credentials made for yours.</p>
+          <ul className="home-fields">
+            {FIELD_TILES.map((f) => (
+              <li key={f.field}>
+                <Link
+                  to={`/learn?level=all&field=${encodeURIComponent(f.field)}`}
+                  className="home-field"
+                  aria-label={`${f.field}: ${f.own} for ${f.field.toLowerCase()}, ${f.total} in all`}
+                >
+                  <Icon name={FIELD_ICONS[f.field] ?? "work"} size={18} />
+                  <span className="label-l">{f.field}</span>
+                  <span className="body-s muted">{f.total}</span>
+                  <Icon name="north_east" size={14} className="muted" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
-        <ul className="home-fields">
-          {FIELD_TILES.map((f) => (
-            <li key={f.field}>
-              <Link
-                to={`/learn?level=all&field=${encodeURIComponent(f.field)}`}
-                className="home-field"
-                aria-label={`${f.field}: ${f.own} for ${f.field.toLowerCase()}, ${f.total} in all`}
-              >
-                <Icon name={FIELD_ICONS[f.field] ?? "work"} size={18} />
-                <span className="label-l">{f.field}</span>
-                <span className="body-s muted">{f.total}</span>
-                <Icon name="north_east" size={14} className="muted" />
-              </Link>
-            </li>
-          ))}
-        </ul>
       </section>
 
       <section className="section" aria-labelledby="task-h">

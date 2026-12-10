@@ -4,7 +4,7 @@
  * choices are a grid of tiles and a row of tool chips. Everything is a real button, so it works from the keyboard,
  * and Escape zooms back out. The map data comes from src/lib/watchMap.ts.
  */
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useCatalog } from "../lib/catalogStore";
 import { CENTER, MIN_ON_MAP, WORLD, taskColor, taskPositions, toolPositions, type MapTask, type VideoMap } from "../lib/watchMap";
 import { Icon } from "./Icon";
@@ -44,7 +44,8 @@ export function TaskExplorer({
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  useEffect(() => {
+  // Attached before paint, so Escape works as soon as the map is on screen.
+  useLayoutEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape" && (task || tool) && !(e.target instanceof HTMLInputElement)) {
         if (tool) onTool(null);

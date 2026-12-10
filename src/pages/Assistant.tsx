@@ -1,8 +1,21 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { Icon } from "../components/Icon";
 import { Markdown } from "../components/tutor/Markdown";
 import { WavyProgress } from "../components/WavyProgress";
-import { loadChat, saveChat, type Message } from "../lib/assistant";
+import {
+  NAME_MAX,
+  THEMES,
+  greeting,
+  groupOf,
+  loadChats,
+  loadPrefs,
+  newChat,
+  saveChats,
+  savePrefs,
+  titleFor,
+  type Chat,
+  type Prefs,
+} from "../lib/assistant";
 import { ASSISTANT_TASKS, BRIEF_MAX, MATERIAL_MAX, loadBrief, ready, saveBrief, type AssistantTask } from "../lib/assistantTasks";
 import { useOffline } from "../lib/offline";
 import { buildChatMessages } from "../lib/tutor/prompt";
@@ -78,50 +91,8 @@ function TaskForm({ task, onRun, onCancel, disabled }: { task: AssistantTask; on
           Cancel
         </button>
       </div>
-      <p className="body-s muted">It starts a new chat for this task. Follow up in the box below, for example “make it shorter”.</p>
+      <p className="body-s muted">It starts a new chat for this task. Follow up in the message box, for example “make it shorter”.</p>
     </form>
-  );
-}
-
-/** The standing brief: a few lines about you, added to every chat, so answers fit your work. */
-function Brief({ brief, onSave }: { brief: string; onSave: (t: string) => void }) {
-  const [draft, setDraft] = useState(brief);
-  const [open, setOpen] = useState(false);
-  return (
-    <details className="as-brief" open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
-      <summary className="btn text sm state">
-        <Icon name="badge" />
-        Your standing brief{brief ? " (on)" : ""}
-      </summary>
-      <div className="as-brief-body">
-        <label htmlFor="as-brief" className="body-m">
-          A few lines about you that every chat starts from: your role, who you write for, and how you like answers. It stays in this browser.
-        </label>
-        <textarea
-          id="as-brief"
-          rows={3}
-          maxLength={BRIEF_MAX}
-          value={draft}
-          placeholder="I'm a second-year public health student and part-time clinic receptionist. Keep answers short and plain, and ask before assuming."
-          onChange={(e) => setDraft(e.target.value)}
-        />
-        <div className="as-actions">
-          <button
-            type="button"
-            className="btn tonal sm state"
-            onClick={() => {
-              onSave(draft);
-              setOpen(false);
-            }}
-          >
-            Save brief
-          </button>
-          <span className="body-s muted">
-            {draft.length} / {BRIEF_MAX}
-          </span>
-        </div>
-      </div>
-    </details>
   );
 }
 
@@ -295,240 +266,679 @@ function ModelPicker({ engine }: { engine: TutorEngine }) {
   );
 }
 
-/** The conversation. */
-function Chat({ engine }: { engine: TutorEngine }) {
-  const { phase } = engine;
-  const [messages, setMessages] = useState<Message[]>(() => loadChat());
-  const [draft, setDraft] = useState("");
-  const [failed, setFailed] = useState<string | null>(null);
-  const [task, setTask] = useState<AssistantTask | null>(null);
-  const [picking, setPicking] = useState(false);
-  // The running task's instruction, kept for follow-ups in the same chat.
-  const [taskSystem, setTaskSystem] = useState("");
-  const [brief, setBrief] = useState(loadBrief);
-  const end = useRef<HTMLDivElement>(null);
-  const input = useRef<HTMLTextAreaElement>(null);
-  const { busy } = engine;
 
-  // Save when a question is asked (without the answer still being written) and again when it's done.
-  // While an answer streams, `settled` stays null so this doesn't write on every word.
-  const latest = useRef(messages);
-  latest.current = messages;
-  const settled = busy ? null : messages;
+const CURRENT_KEY = "kh-assistant-current";
+const readCurrent = () => {
+  try {
+    return localStorage.getItem(CURRENT_KEY);
+  } catch {
+    return null;
+  }
+};
+const writeCurrent = (id: string | null) => {
+  try {
+    if (id) localStorage.setItem(CURRENT_KEY, id);
+    else localStorage.removeItem(CURRENT_KEY);
+  } catch {
+    /* Remembered for this visit only. */
+  }
+};
+
+/** The typewriter theme's face, fetched the first time someone picks it. */
+function useTypewriterFont(on: boolean) {
   useEffect(() => {
-    const m = latest.current;
-    saveChat(busy && m.at(-1)?.role === "assistant" ? m.slice(0, -1) : m);
-  }, [busy, settled]);
+    if (!on || document.getElementById("as-typewriter-font")) return;
+    const link = document.createElement("link");
+    link.id = "as-typewriter-font";
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap";
+    document.head.append(link);
+  }, [on]);
+}
+
+/** Personalize: your name, a theme, how answers appear, and the standing brief every chat starts from. */
+function Personalize({
+  prefs,
+  brief,
+  onSave,
+  onClose,
+  onClearAll,
+  hasChats,
+}: {
+  prefs: Prefs;
+  brief: string;
+  onSave: (p: Prefs, brief: string) => void;
+  onClose: () => void;
+  onClearAll: () => void;
+  hasChats: boolean;
+}) {
+  const ref = useRef<HTMLDialogElement>(null);
+  const [p, setP] = useState(prefs);
+  const [b, setB] = useState(brief);
+  const [clearing, setClearing] = useState(false);
   useEffect(() => {
-    end.current?.scrollIntoView({ block: "end", behavior: "smooth" });
-  }, [messages]);
-
-  if (phase.name !== "ready") return null;
-
-  const send = async (text: string, fresh?: { system: string }) => {
-    const question = text.trim();
-    if (!question || busy) return;
-    setFailed(null);
-    setDraft("");
-    // A task starts its own chat, so earlier talk doesn't pull it off course.
-    const history = fresh ? [] : messages;
-    const system = fresh ? fresh.system : taskSystem;
-    if (fresh) setTaskSystem(fresh.system);
-    setMessages([...history, { role: "user", content: question }, { role: "assistant", content: "" }]);
-    try {
-      const result = await engine.generate(
-        buildChatMessages(history, question, new Date(), { brief, task: system }),
-        (t) => setMessages((m) => [...m.slice(0, -1), { role: "assistant", content: t }]),
-        undefined,
-        "chat",
-      );
-      setMessages((m) => [...m.slice(0, -1), { role: "assistant", content: result.text || (result.stopped ? "Stopped." : "") }]);
-    } catch (err) {
-      // Dropping the empty answer keeps the question, so it can be asked again.
-      setMessages((m) => (m.at(-1)?.role === "assistant" && !m.at(-1)!.content ? m.slice(0, -1) : m));
-      setFailed(err instanceof Error && err.name === "CancelledError" ? "Stopped." : "The model couldn't answer that. Try again, or ask something shorter.");
-    }
-    input.current?.focus();
-  };
-
-  const onSubmit = (e: FormEvent) => {
-    e.preventDefault();
-    void send(draft);
-  };
-  const onKey = (e: KeyboardEvent<HTMLTextAreaElement>) => {
-    if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
-      e.preventDefault();
-      void send(draft);
-    }
-  };
-
+    const d = ref.current;
+    if (d && !d.open) d.showModal();
+  }, []);
   return (
-    <section className="as-chat" aria-label="Conversation">
-      <div className="as-bar">
-        <p className="label-l as-model-chip">
-          <Icon name="psychology" size={20} />
-          {phase.model.name}
-          <span className="muted"> · {phase.device !== "wasm" ? "on your graphics chip" : "on your processor"}</span>
-        </p>
-        <div className="as-bar-actions">
-          <button
-            type="button"
-            className="btn text sm state"
-            disabled={busy || messages.length === 0}
-            onClick={() => {
-              setMessages([]);
-              setFailed(null);
-              setTaskSystem("");
-              setTask(null);
-              input.current?.focus();
-            }}
-          >
-            <Icon name="add_comment" />
-            New chat
-          </button>
-          <button
-            type="button"
-            className="btn text sm state"
-            disabled={busy}
-            onClick={() => {
-              setTask(null);
-              setPicking(true);
-            }}
-          >
-            <Icon name="task_alt" />
-            Tasks
-          </button>
-          <button type="button" className="btn text sm state" disabled={busy} onClick={() => void engine.remove()} title="Removes the downloaded model so you can pick another">
-            <Icon name="swap_horiz" />
-            Change model
+    <dialog ref={ref} className="as-dialog" aria-labelledby="as-pers-h" onClose={onClose} onCancel={onClose}>
+      <form
+        method="dialog"
+        className="as-pers"
+        onSubmit={(e) => {
+          e.preventDefault();
+          onSave(p, b);
+        }}
+      >
+        <div className="as-pers-head">
+          <h2 id="as-pers-h" className="headline-s">
+            Make it yours
+          </h2>
+          <button type="button" className="icon-btn state" aria-label="Close" onClick={onClose}>
+            <Icon name="close" />
           </button>
         </div>
-      </div>
 
-      <Brief
-        brief={brief}
-        onSave={(t) => {
-          saveBrief(t);
-          setBrief(loadBrief());
-        }}
-      />
+        <div className="as-field">
+          <label htmlFor="as-name" className="label-l">
+            What should it call you? (optional)
+          </label>
+          <input id="as-name" type="text" maxLength={NAME_MAX} autoComplete="given-name" value={p.name} placeholder="Your first name" onChange={(e) => setP({ ...p, name: e.target.value })} />
+        </div>
 
-      <div className="as-thread" role="log" aria-live="polite" aria-label="Messages">
-        {(messages.length === 0 || picking) && !task && (
-          <div className="as-empty">
-            <p className="title-m">{picking && messages.length ? "Start a task" : "Pick a task, or ask anything below"}</p>
-            <p className="body-m muted measure">It runs on your device, so it works offline and nothing you type is sent anywhere.</p>
-            <ul className="as-tasks" aria-label="Everyday tasks">
-              {ASSISTANT_TASKS.map((t) => (
-                <li key={t.id}>
-                  <button
-                    type="button"
-                    className="as-task-pick state"
-                    onClick={() => {
-                      setTask(t);
-                      setPicking(false);
-                    }}
-                  >
-                    <Icon name={t.icon} size={24} />
-                    <span className="title-s">{t.label}</span>
-                    <span className="body-s muted">{t.blurb}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-        {task && (
-          <TaskForm
-            key={task.id}
-            task={task}
-            disabled={busy}
-            onCancel={() => setTask(null)}
-            onRun={(text) => {
-              const t = task;
-              setTask(null);
-              void send(text, { system: t.system });
-            }}
-          />
-        )}
-        {messages.map((m, i) => {
-          const streaming = busy && i === messages.length - 1 && m.role === "assistant";
-          return (
-            <div key={i} className={`as-msg ${m.role}`}>
-              {m.role === "user" ? (
-                <p className="body-l as-bubble">{m.content}</p>
-              ) : (
-                <div className={`as-bubble ${streaming ? "t-streaming" : ""}`} aria-busy={streaming}>
-                  {m.content ? <Markdown text={m.content} /> : <p className="body-m muted">Thinking…</p>}
-                </div>
-              )}
-            </div>
-          );
-        })}
-        {failed && (
-          <p className="body-m as-error" role="alert">
-            {failed}
+        <fieldset className="as-themes">
+          <legend className="label-l">Theme</legend>
+          {THEMES.map((t) => (
+            <label key={t.id} className={`as-theme-pick ${p.theme === t.id ? "picked" : ""}`}>
+              <input type="radio" name="as-theme" checked={p.theme === t.id} onChange={() => setP({ ...p, theme: t.id })} />
+              <span className={`as-swatch as-theme-${t.id}`} aria-hidden="true">
+                <span className="as-swatch-side" />
+                <span className="as-swatch-main">
+                  <span className="as-swatch-user" />
+                  <span className="as-swatch-line" />
+                  <span className="as-swatch-line short" />
+                </span>
+              </span>
+              <span className="title-s">{t.name}</span>
+              <span className="body-s muted">{t.blurb}</span>
+            </label>
+          ))}
+        </fieldset>
+
+        <fieldset className="as-answers">
+          <legend className="label-l">Answers appear</legend>
+          <label className="as-radio">
+            <input type="radio" name="as-answers" checked={p.answers === "live"} onChange={() => setP({ ...p, answers: "live" })} />
+            <span>
+              <span className="title-s">As they're written</span>
+              <span className="body-s muted">Watch the answer arrive word by word.</span>
+            </span>
+          </label>
+          <label className="as-radio">
+            <input type="radio" name="as-answers" checked={p.answers === "whole"} onChange={() => setP({ ...p, answers: "whole" })} />
+            <span>
+              <span className="title-s">All at once, when ready</span>
+              <span className="body-s muted">Calmer to read: a short wait, then the whole answer.</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div className="as-field">
+          <label htmlFor="as-brief" className="label-l">
+            Your standing brief
+          </label>
+          <p className="body-s muted" id="as-brief-help">
+            A few lines about you that every chat starts from: your major or role, who you write for, and how you like answers. It stays in this browser.
           </p>
-        )}
-        <div ref={end} />
-      </div>
+          <textarea
+            id="as-brief"
+            rows={3}
+            maxLength={BRIEF_MAX}
+            aria-describedby="as-brief-help"
+            value={b}
+            placeholder="I'm a second-year public health student and part-time clinic receptionist. Keep answers short and plain, and ask before assuming."
+            onChange={(e) => setB(e.target.value)}
+          />
+          <span className="body-s muted as-count">
+            {b.length} / {BRIEF_MAX}
+          </span>
+        </div>
 
-      <form className="as-composer" onSubmit={onSubmit} hidden={!!task}>
-        <label htmlFor="as-input" className="visually-hidden">
-          Message the assistant
-        </label>
-        <textarea
-          id="as-input"
-          ref={input}
-          rows={2}
-          value={draft}
-          placeholder="Message the assistant"
-          onChange={(e) => setDraft(e.target.value)}
-          onKeyDown={onKey}
-        />
-        {busy ? (
-          <button type="button" className="btn tonal state" onClick={engine.stop}>
-            <Icon name="stop_circle" />
-            Stop
+        <div className="as-pers-foot">
+          {hasChats &&
+            (clearing ? (
+              <span className="as-confirm body-s">
+                Delete every chat?
+                <button type="button" className="btn text sm state danger" onClick={() => (onClearAll(), setClearing(false))}>
+                  Delete all
+                </button>
+                <button type="button" className="btn text sm state" onClick={() => setClearing(false)}>
+                  Keep
+                </button>
+              </span>
+            ) : (
+              <button type="button" className="btn text sm state danger" onClick={() => setClearing(true)}>
+                <Icon name="delete_sweep" />
+                Delete all chats
+              </button>
+            ))}
+          <span className="spacer" />
+          <button type="button" className="btn outlined state" onClick={onClose}>
+            Cancel
           </button>
-        ) : (
-          <button type="submit" className="btn filled state" disabled={!draft.trim()}>
-            <Icon name="send" />
-            Send
+          <button type="submit" className="btn filled state">
+            Save
           </button>
-        )}
+        </div>
       </form>
-      <p className="body-s muted as-foot">Small models can be wrong, so check anything important. It can't look things up or browse.</p>
-    </section>
+    </dialog>
   );
 }
+
+/** One chat in the list: open it, rename it or delete it. */
+function ChatItem({ chat, current, onOpen, onRename, onDelete }: { chat: Chat; current: boolean; onOpen: () => void; onRename: (t: string) => void; onDelete: () => void }) {
+  const [mode, setMode] = useState<"idle" | "rename" | "delete">("idle");
+  const [title, setTitle] = useState(chat.title);
+  if (mode === "rename")
+    return (
+      <form
+        className="as-item editing"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (title.trim()) onRename(title.trim());
+          setMode("idle");
+        }}
+      >
+        <label htmlFor={`as-rename-${chat.id}`} className="visually-hidden">
+          Rename chat
+        </label>
+        <input id={`as-rename-${chat.id}`} autoFocus maxLength={80} value={title} onChange={(e) => setTitle(e.target.value)} onBlur={() => setMode("idle")} onKeyDown={(e) => e.key === "Escape" && setMode("idle")} />
+      </form>
+    );
+  return (
+    <div className={`as-item ${current ? "current" : ""}`}>
+      <button type="button" className="as-item-open" aria-current={current ? "true" : undefined} onClick={onOpen}>
+        <span className="as-item-title">{chat.title}</span>
+      </button>
+      {mode === "delete" ? (
+        <span className="as-item-confirm">
+          <button type="button" className="as-mini danger" onClick={onDelete}>
+            Delete
+          </button>
+          <button type="button" className="as-mini" onClick={() => setMode("idle")}>
+            Keep
+          </button>
+        </span>
+      ) : (
+        <span className="as-item-tools">
+          <button
+            type="button"
+            className="as-mini icon"
+            aria-label={`Rename “${chat.title}”`}
+            onClick={() => {
+              setTitle(chat.title);
+              setMode("rename");
+            }}
+          >
+            <Icon name="edit" size={16} />
+          </button>
+          <button type="button" className="as-mini icon" aria-label={`Delete “${chat.title}”`} onClick={() => setMode("delete")}>
+            <Icon name="delete" size={16} />
+          </button>
+        </span>
+      )}
+    </div>
+  );
+}
+
+const copy = (text: string) => navigator.clipboard?.writeText(text).catch(() => undefined);
 
 /** A general-purpose assistant that runs on the device and works offline. Not tied to the lessons. */
 export function Assistant() {
   const engine = useTutorEngine();
   const off = useOffline();
   const choice = useModelChoice();
-  const { capability, resume, phase } = engine;
+  const { capability, resume, phase, busy } = engine;
+  const ready = phase.name === "ready";
+
+  const [chats, setChats] = useState<Chat[]>(loadChats);
+  const [draft, setDraftChat] = useState<Chat>(() => newChat());
+  const [currentId, setCurrentId] = useState<string | null>(() => {
+    const saved = readCurrent();
+    return saved && chats.some((c) => c.id === saved) ? saved : null;
+  });
+  const current = chats.find((c) => c.id === currentId) ?? draft;
+  const [prefs, setPrefs] = useState<Prefs>(loadPrefs);
+  const [brief, setBrief] = useState(loadBrief);
+  const [personalizing, setPersonalizing] = useState(false);
+  const [sideOpen, setSideOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const [text, setText] = useState("");
+  const [failed, setFailed] = useState<string | null>(null);
+  const [task, setTask] = useState<AssistantTask | null>(null);
+  const [picking, setPicking] = useState(false);
+  const [setup, setSetup] = useState(false);
+  const [copied, setCopied] = useState<number | null>(null);
+  useTypewriterFont(prefs.theme === "typewriter");
 
   // A model downloaded earlier loads straight from the browser's copy.
   useEffect(() => {
     if (capability && choice.status === "downloaded") resume();
   }, [capability, choice.status, resume]);
+  useEffect(() => writeCurrent(currentId), [currentId]);
+  useEffect(() => {
+    if (ready) setSetup(false);
+  }, [ready]);
+
+  // Save when nothing is being written, so a streaming answer doesn't write to storage on every word.
+  const latest = useRef(chats);
+  latest.current = chats;
+  const settled = busy ? null : chats;
+  useEffect(() => {
+    if (settled) saveChats(latest.current);
+  }, [settled]);
+
+  /* ── Scrolling: follow new text only while you're at the bottom. ── */
+  const scroller = useRef<HTMLDivElement>(null);
+  const stick = useRef(true);
+  const [away, setAway] = useState(false);
+  const toBottom = useCallback(() => {
+    const el = scroller.current;
+    if (el) el.scrollTop = el.scrollHeight;
+    stick.current = true;
+    setAway(false);
+  }, []);
+  const onScroll = () => {
+    const el = scroller.current;
+    if (!el) return;
+    const near = el.scrollHeight - el.scrollTop - el.clientHeight < 72;
+    stick.current = near;
+    setAway(!near);
+  };
+  useLayoutEffect(() => {
+    if (stick.current) {
+      const el = scroller.current;
+      if (el) el.scrollTop = el.scrollHeight;
+    }
+  }, [current.messages, failed]);
+  useLayoutEffect(() => {
+    toBottom();
+  }, [currentId, toBottom]);
+
+  const input = useRef<HTMLTextAreaElement>(null);
+  // The box grows with what you type, up to a limit.
+  useLayoutEffect(() => {
+    const el = input.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${Math.min(el.scrollHeight, 220)}px`;
+  }, [text]);
+
+  const update = (id: string, f: (c: Chat) => Chat) => setChats((list) => list.map((c) => (c.id === id ? f(c) : c)));
+
+  const openChat = (id: string | null) => {
+    setCurrentId(id);
+    setTask(null);
+    setPicking(false);
+    setFailed(null);
+    setSideOpen(false);
+    if (!id) setDraftChat(newChat());
+    if (ready) input.current?.focus();
+  };
+
+  /** Ask `question` in `base`, after `history`, and write the answer into that chat as it arrives. */
+  const run = async (base: Chat, history: Chat["messages"], question: string) => {
+    setFailed(null);
+    setPicking(false);
+    stick.current = true;
+    const now = Date.now();
+    const asked = [...history, { role: "user" as const, content: question }];
+    const chat: Chat = { ...base, messages: [...asked, { role: "assistant", content: "" }], updated: now, title: base.named || history.length ? base.title : titleFor(asked) };
+    const id = chat.id;
+    setChats((list) => [chat, ...list.filter((c) => c.id !== id)]);
+    setCurrentId(id);
+    const write = (content: string) => update(id, (c) => ({ ...c, messages: [...c.messages.slice(0, -1), { role: "assistant", content }] }));
+    try {
+      const result = await engine.generate(buildChatMessages(history, question, new Date(), { brief, task: chat.task ?? "" }), write, undefined, "chat");
+      write(result.text || (result.stopped ? "Stopped." : ""));
+    } catch (err) {
+      // Dropping the empty answer keeps the question, so it can be asked again.
+      update(id, (c) => ({ ...c, messages: c.messages.at(-1)?.role === "assistant" && !c.messages.at(-1)!.content ? c.messages.slice(0, -1) : c.messages }));
+      setFailed(err instanceof Error && err.name === "CancelledError" ? "Stopped." : "The model couldn't answer that. Try again, or ask something shorter.");
+    }
+    input.current?.focus();
+  };
+
+  const send = (raw: string, fresh?: { system: string; label: string }) => {
+    const question = raw.trim();
+    if (!question || busy || !ready) return;
+    setText("");
+    // A task starts its own chat, so earlier talk doesn't pull it off course.
+    const base: Chat = fresh ? { ...newChat(), task: fresh.system, title: fresh.label, named: true } : current;
+    void run(base, base.messages, question);
+  };
+
+  /** Ask the last question again, replacing its answer. */
+  const retry = () => {
+    const msgs = current.messages;
+    const lastQ = msgs.map((m) => m.role).lastIndexOf("user");
+    if (lastQ < 0 || busy || !ready) return;
+    void run(current, msgs.slice(0, lastQ), msgs[lastQ].content);
+  };
+
+  const onSubmit = (e: FormEvent) => {
+    e.preventDefault();
+    send(text);
+  };
+  const onKey = (e: KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
+      e.preventDefault();
+      send(text);
+    }
+  };
+
+  const groups = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const shown = q ? chats.filter((c) => c.title.toLowerCase().includes(q) || c.messages.some((m) => m.content.toLowerCase().includes(q))) : chats;
+    const out = new Map<string, Chat[]>();
+    for (const c of shown) out.set(groupOf(c.updated), [...(out.get(groupOf(c.updated)) ?? []), c]);
+    return [...out];
+  }, [chats, query]);
+
+  const showSetup = !ready && (setup || current.messages.length === 0);
+  const empty = current.messages.length === 0;
+  const lastAnswer = current.messages.length - 1;
+  const theme = THEMES.find((t) => t.id === prefs.theme)!;
 
   return (
     <>
-      <header className="page-head">
-        <h1 className="display-s">Private assistant</h1>
-        <p className="body-l muted measure">
-          An AI assistant for everyday work that runs on your own device. After a one-time download it works with no internet, and what you type never leaves
-          your browser. Pick a task, like drafting an email or turning notes into actions, or ask anything. Save a standing brief so every answer fits your work.
-        </p>
-        <p className={`as-net label-l ${off.online ? "online" : "offline"}`} role="status">
-          <Icon name={off.online ? "wifi" : "wifi_off"} size={20} />
+      <header className="page-head as-head">
+        <div>
+          <h1 className="display-s">Private assistant</h1>
+          <p className="body-l muted measure">
+            An AI assistant that runs on your own device. After a one-time download it works with no internet, and what you type never leaves your browser.
+          </p>
+        </div>
+        <p className={`as-net label-m ${off.online ? "online" : "offline"}`} role="status">
+          <Icon name={off.online ? "wifi" : "wifi_off"} size={16} />
           {off.online ? "You're online" : "You're offline"}
         </p>
       </header>
-      {phase.name === "ready" ? <Chat engine={engine} /> : <ModelPicker engine={engine} />}
+
+      <div className={`as-app as-theme-${prefs.theme} ${sideOpen ? "side-open" : ""}`} data-answers={prefs.answers}>
+        <aside className="as-side" aria-label="Chats">
+          <button type="button" className="as-new state" onClick={() => openChat(null)} disabled={busy && current.messages.length === 0}>
+            <Icon name="edit_square" size={20} />
+            New chat
+          </button>
+          {chats.length > 0 && (
+            <div className="as-search">
+              <Icon name="search" size={18} />
+              <label htmlFor="as-find" className="visually-hidden">
+                Search your chats
+              </label>
+              <input id="as-find" type="search" placeholder="Search your chats" value={query} onChange={(e) => setQuery(e.target.value)} />
+            </div>
+          )}
+          <nav className="as-list" aria-label="Your chats">
+            {chats.length === 0 && <p className="body-s as-side-note">Your chats appear here. They're saved in this browser only.</p>}
+            {query && groups.length === 0 && <p className="body-s as-side-note">No chat matches “{query}”.</p>}
+            {groups.map(([label, list]) => (
+              <section key={label} className="as-group">
+                <h3 className="as-group-h">{label}</h3>
+                {list.map((c) => (
+                  <ChatItem
+                    key={c.id}
+                    chat={c}
+                    current={c.id === currentId}
+                    onOpen={() => openChat(c.id)}
+                    onRename={(title) => update(c.id, (x) => ({ ...x, title, named: true }))}
+                    onDelete={() => {
+                      setChats((l) => l.filter((x) => x.id !== c.id));
+                      if (c.id === currentId) openChat(null);
+                    }}
+                  />
+                ))}
+              </section>
+            ))}
+          </nav>
+          <div className="as-side-foot">
+            {ready ? (
+              <>
+                <p className="as-model-chip body-s">
+                  <Icon name="memory" size={18} />
+                  <span>
+                    <span className="label-l">{phase.model.name}</span>
+                    <span className="muted"> {phase.device !== "wasm" ? "on your graphics chip" : "on your processor"}</span>
+                  </span>
+                </p>
+                <button type="button" className="as-mini" disabled={busy} onClick={() => void engine.remove()} title="Removes the downloaded model so you can pick another">
+                  <Icon name="swap_horiz" size={16} />
+                  Change model
+                </button>
+              </>
+            ) : (
+              <button type="button" className="as-mini" onClick={() => (setSetup(true), setSideOpen(false))}>
+                <Icon name="download" size={16} />
+                Choose a model
+              </button>
+            )}
+          </div>
+        </aside>
+        <button type="button" className="as-scrim" aria-label="Close the chat list" tabIndex={-1} onClick={() => setSideOpen(false)} />
+
+        <section className="as-main" aria-label="Conversation">
+          <div className="as-top">
+            <button type="button" className="as-mini icon as-menu" aria-label="Show your chats" aria-expanded={sideOpen} onClick={() => setSideOpen((o) => !o)}>
+              <Icon name="menu" size={20} />
+            </button>
+            <h2 className="as-title">{showSetup ? "Set up your assistant" : current.messages.length ? current.title : "New chat"}</h2>
+            <div className="as-top-actions">
+              {ready && (
+                <button
+                  type="button"
+                  className="as-mini"
+                  disabled={busy}
+                  onClick={() => {
+                    setTask(null);
+                    setPicking(true);
+                    toBottom();
+                  }}
+                >
+                  <Icon name="task_alt" size={16} />
+                  Tasks
+                </button>
+              )}
+              <button type="button" className="as-mini" onClick={() => setPersonalizing(true)} title={`Theme: ${theme.name}`}>
+                <Icon name="palette" size={16} />
+                Personalize
+              </button>
+            </div>
+          </div>
+
+          <div className="as-scroll" ref={scroller} onScroll={onScroll}>
+            <div className="as-thread" role="log" aria-live="polite" aria-label="Messages">
+              {showSetup ? (
+                <div className="as-setup">
+                  <ModelPicker engine={engine} />
+                </div>
+              ) : (
+                <>
+                  {!ready && current.messages.length > 0 && (
+                    <p className="as-banner body-m">
+                      <Icon name="info" size={20} />
+                      <span>You can read this chat. To keep chatting, load a model.</span>
+                      <button type="button" className="as-mini" onClick={() => setSetup(true)}>
+                        Choose a model
+                      </button>
+                    </p>
+                  )}
+                  {(empty || picking) && !task && (
+                    <div className="as-welcome">
+                      {empty && (
+                        <>
+                          <p className="as-hello">
+                            {greeting()}
+                            {prefs.name ? `, ${prefs.name}` : ""}.
+                          </p>
+                          <p className="as-hello-sub">What can I help with?</p>
+                        </>
+                      )}
+                      <p className="body-m muted">{picking && !empty ? "Start a task. It opens in a new chat." : "Pick a task, or ask anything below"}</p>
+                      <ul className="as-tasks" aria-label="Everyday tasks">
+                        {ASSISTANT_TASKS.map((t) => (
+                          <li key={t.id}>
+                            <button
+                              type="button"
+                              className="as-task-pick"
+                              onClick={() => {
+                                setTask(t);
+                                setPicking(false);
+                              }}
+                            >
+                              <Icon name={t.icon} size={22} />
+                              <span className="title-s">{t.label}</span>
+                              <span className="body-s muted">{t.blurb}</span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {task && (
+                    <TaskForm
+                      key={task.id}
+                      task={task}
+                      disabled={busy}
+                      onCancel={() => setTask(null)}
+                      onRun={(t) => {
+                        const tk = task;
+                        setTask(null);
+                        send(t, { system: tk.system, label: tk.label });
+                      }}
+                    />
+                  )}
+                  {current.messages.map((m, i) => {
+                    const streaming = busy && i === lastAnswer && m.role === "assistant" && current.id === currentId;
+                    const hold = streaming && prefs.answers === "whole";
+                    return m.role === "user" ? (
+                      <div key={i} className="as-msg user">
+                        <p className="as-bubble">{m.content}</p>
+                      </div>
+                    ) : (
+                      <div key={i} className="as-msg assistant">
+                        <span className="as-avatar" aria-hidden="true">
+                          <Icon name="auto_awesome" size={16} />
+                        </span>
+                        <div className="as-answer">
+                          <div className={`as-text ${streaming && !hold ? "streaming" : ""}`} aria-busy={streaming}>
+                            {!m.content || hold ? (
+                              <p className="as-thinking">
+                                <span className="as-dots" aria-hidden="true">
+                                  <i />
+                                  <i />
+                                  <i />
+                                </span>
+                                {m.content ? `Writing… ${m.content.split(/\s+/).length} words so far` : "Thinking…"}
+                              </p>
+                            ) : (
+                              <Markdown text={m.content} />
+                            )}
+                          </div>
+                          {!streaming && m.content && (
+                            <div className="as-msg-tools">
+                              <button
+                                type="button"
+                                className="as-mini"
+                                onClick={() => {
+                                  void copy(m.content);
+                                  setCopied(i);
+                                  setTimeout(() => setCopied((c) => (c === i ? null : c)), 1600);
+                                }}
+                              >
+                                <Icon name={copied === i ? "check" : "content_copy"} size={15} />
+                                {copied === i ? "Copied" : "Copy"}
+                              </button>
+                              {i === lastAnswer && ready && (
+                                <button type="button" className="as-mini" disabled={busy} onClick={retry}>
+                                  <Icon name="refresh" size={15} />
+                                  Try again
+                                </button>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    );
+                  })}
+                  {failed && (
+                    <p className="body-m as-error" role="alert">
+                      {failed}
+                    </p>
+                  )}
+                </>
+              )}
+            </div>
+          </div>
+          {away && !showSetup && (
+            <button type="button" className="as-jump" onClick={toBottom}>
+              <Icon name="arrow_downward" size={16} />
+              Latest
+            </button>
+          )}
+
+          <form className="as-composer" onSubmit={onSubmit} hidden={!!task || showSetup}>
+            <label htmlFor="as-input" className="visually-hidden">
+              Message the assistant
+            </label>
+            <textarea
+              id="as-input"
+              ref={input}
+              rows={1}
+              value={text}
+              disabled={!ready}
+              placeholder={ready ? `Message the assistant${prefs.name ? `, ${prefs.name}` : ""}…` : "Load a model to chat"}
+              onChange={(e) => setText(e.target.value)}
+              onKeyDown={onKey}
+            />
+            {busy ? (
+              <button type="button" className="as-send stop" onClick={engine.stop}>
+                <Icon name="stop" size={20} />
+                Stop
+              </button>
+            ) : (
+              <button type="submit" className="as-send" disabled={!ready || !text.trim()}>
+                <Icon name="arrow_upward" size={20} />
+                Send
+              </button>
+            )}
+          </form>
+          <p className="as-foot body-s" hidden={showSetup}>
+            Runs on your device. Small models can be wrong, so check anything important. It can't browse the web.
+          </p>
+        </section>
+      </div>
+
+      {personalizing && (
+        <Personalize
+          prefs={prefs}
+          brief={brief}
+          hasChats={chats.length > 0}
+          onClose={() => setPersonalizing(false)}
+          onClearAll={() => {
+            setChats([]);
+            openChat(null);
+          }}
+          onSave={(p, b) => {
+            const next = { ...p, name: p.name.trim().slice(0, NAME_MAX) };
+            savePrefs(next);
+            setPrefs(next);
+            saveBrief(b);
+            setBrief(loadBrief());
+            setPersonalizing(false);
+          }}
+        />
+      )}
     </>
   );
 }
