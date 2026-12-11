@@ -10,6 +10,21 @@ import type { BoardDef } from "../../data/team";
 type Sort = "new" | "old" | "top";
 
 const score = (p: Post) => Object.values(p.reactions).reduce((a, b) => a + b, 0);
+const DAY = 86_400_000;
+
+/**
+ * Badges a topic earns from the conversation itself, so they need nothing extra in the database:
+ * the most-reacted topic, a new one, and whether a question has an answer yet.
+ */
+export function postBadges(post: Post, replies: Post[], best: string | null, now = Date.now()): { id: string; label: string; icon: string }[] {
+  const out: { id: string; label: string; icon: string }[] = [];
+  if (post.id === best) out.push({ id: "helpful", label: "Most helpful", icon: "workspace_premium" });
+  if (now - Date.parse(post.createdAt) < DAY) out.push({ id: "new", label: "New", icon: "fiber_new" });
+  if (post.topic === "questions" || post.topic === "help") {
+    out.push(replies.length ? { id: "answered", label: replies.length === 1 ? "1 answer" : `${replies.length} answers`, icon: "check_circle" } : { id: "open", label: "Needs an answer", icon: "help" });
+  }
+  return out;
+}
 
 /** One tool's board: a box to post, the topic filter, and the conversation. */
 export function Board({ store, board, topic, onTopic }: { store: BoardStore; board: BoardDef; topic: string | null; onTopic: (id: string | null) => void }) {
@@ -19,6 +34,7 @@ export function Board({ store, board, topic, onTopic }: { store: BoardStore; boa
   const [loadError, setLoadError] = useState("");
   const [sort, setSort] = useState<Sort>("new");
   const [composeTopic, setComposeTopic] = useState<string>(topic ?? TOPICS[0].id);
+  const [composing, setComposing] = useState(false);
   const [reacted, setReacted] = useState(() => me.reacted());
   const [reported, setReported] = useState(() => me.reported());
   const [name, setName] = useState(() => me.name());
@@ -82,7 +98,7 @@ export function Board({ store, board, topic, onTopic }: { store: BoardStore; boa
     },
   };
 
-  const { topLevel, repliesOf } = useMemo(() => {
+  const { topLevel, repliesOf, best } = useMemo(() => {
     const all = posts ?? [];
     const byParent = new Map<string, Post[]>();
     for (const p of all) if (p.parentId) byParent.set(p.parentId, [...(byParent.get(p.parentId) ?? []), p]);
@@ -92,63 +108,88 @@ export function Board({ store, board, topic, onTopic }: { store: BoardStore; boa
     const tops = all.filter((p) => !p.parentId && (!p.deleted || live.has(p.id)));
     const dir = sort === "old" ? 1 : -1;
     tops.sort((a, b) => (sort === "top" ? score(b) - score(a) || b.createdAt.localeCompare(a.createdAt) : dir * a.createdAt.localeCompare(b.createdAt)));
-    return { topLevel: tops, repliesOf: (id: string) => byParent.get(id) ?? [] };
+    // The most helpful topic: the most reactions, at least two, and no tie.
+    const ranked = tops.filter((p) => !p.deleted).map((p) => [p.id, score(p)] as const).sort((a, b) => b[1] - a[1]);
+    const best = ranked[0] && ranked[0][1] >= 2 && (ranked[1]?.[1] ?? -1) < ranked[0][1] ? ranked[0][0] : null;
+    return { topLevel: tops, repliesOf: (id: string) => byParent.get(id) ?? [], best };
   }, [posts, sort]);
 
+  const hint = TOPICS.find((t) => t.id === (topic ?? composeTopic))?.hint ?? "Your post";
   return (
     <div className="board">
-      <div className="board-topics" role="group" aria-label="Topic">
-        <button type="button" className="chip state" aria-pressed={topic === null} onClick={() => onTopic(null)}>
-          All topics
-        </button>
-        {TOPICS.map((t) => (
-          <button key={t.id} type="button" className="chip state" aria-pressed={topic === t.id} onClick={() => onTopic(t.id)}>
-            <Icon name={t.icon} size={18} />
-            {t.label}
+      <div className="board-toolbar">
+        <div className="board-topics" role="group" aria-label="Topic">
+          <button type="button" className="chip state" aria-pressed={topic === null} onClick={() => onTopic(null)}>
+            All topics
           </button>
-        ))}
+          {TOPICS.map((t) => (
+            <button key={t.id} type="button" className="chip state" aria-pressed={topic === t.id} onClick={() => onTopic(t.id)}>
+              <Icon name={t.icon} size={16} />
+              {t.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {!store.shared && (
-        <p className="board-note body-m">
-          <Icon name="info" size={20} /> This board isn't connected to the shared database yet, so posts stay on this device and nobody else sees them.
+        <p className="board-note body-s">
+          <Icon name="info" size={18} /> This board isn't connected to the shared database yet, so posts stay on this device and nobody else sees them.
         </p>
       )}
 
-      <section className="board-new" aria-labelledby="board-new-h">
-        <h2 id="board-new-h" className="title-l">
+      <section className={`board-new ${composing ? "open" : ""}`} aria-labelledby="board-new-h">
+        <h2 id="board-new-h" className="visually-hidden">
           Start a topic
         </h2>
-        {topic === null && (
-          <div className="board-field">
-            <label htmlFor="board-topic" className="label-l">
-              Topic
-            </label>
-            <select id="board-topic" value={composeTopic} onChange={(e) => setComposeTopic(e.target.value)}>
-              {TOPICS.map((t) => (
-                <option key={t.id} value={t.id}>
-                  {t.label}
-                </option>
-              ))}
-            </select>
-          </div>
+        {!composing ? (
+          <button type="button" className="board-start" onClick={() => setComposing(true)}>
+            <span className="board-start-avatar" aria-hidden="true">
+              {(name || "?").slice(0, 1).toUpperCase()}
+            </span>
+            <span className="board-start-text">Start a topic: {hint.charAt(0).toLowerCase() + hint.slice(1)}</span>
+            <span className="btn sm filled board-start-cta" aria-hidden="true">
+              <Icon name="edit" size={16} />
+              Post
+            </span>
+          </button>
+        ) : (
+          <>
+            {topic === null && (
+              <div className="board-field board-field-inline">
+                <label htmlFor="board-topic" className="label-l">
+                  Topic
+                </label>
+                <select id="board-topic" value={composeTopic} onChange={(e) => setComposeTopic(e.target.value)}>
+                  {TOPICS.map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+            <Composer
+              initialName={name}
+              label={hint}
+              submitLabel="Post"
+              autoFocus
+              rows={3}
+              onCancel={() => setComposing(false)}
+              onSubmit={async (n, body) => {
+                await store.post({ board: board.id, topic: topic ?? composeTopic, parentId: null, name: n, body });
+                me.setName(n.trim());
+                setName(n.trim());
+                setComposing(false);
+                await load();
+              }}
+            />
+          </>
         )}
-        <Composer
-          initialName={name}
-          label={TOPICS.find((t) => t.id === composeTopic)?.hint ?? "Your post"}
-          submitLabel="Post"
-          onSubmit={async (n, body) => {
-            await store.post({ board: board.id, topic: topic ?? composeTopic, parentId: null, name: n, body });
-            me.setName(n.trim());
-            setName(n.trim());
-            await load();
-          }}
-        />
       </section>
 
       <section className="board-list" aria-labelledby="board-list-h">
         <div className="board-list-head">
-          <h2 id="board-list-h" className="title-l">
+          <h2 id="board-list-h" className="title-m">
             {posts ? `${topLevel.length} ${topLevel.length === 1 ? "topic" : "topics"}` : "Topics"}
           </h2>
           <Segmented<Sort>
@@ -172,9 +213,9 @@ export function Board({ store, board, topic, onTopic }: { store: BoardStore; boa
           </p>
         )}
         {!posts && !loadError && <p className="body-m muted">Loading…</p>}
-        {posts && topLevel.length === 0 && !loadError && <p className="body-l board-empty">No topics here yet. Start the first one above.</p>}
+        {posts && topLevel.length === 0 && !loadError && <p className="body-m board-empty">No topics here yet. Start the first one above.</p>}
         {topLevel.map((p) => (
-          <PostItem key={p.id} post={p} replies={repliesOf(p.id)} actions={actions} showTopic={topic === null} />
+          <PostItem key={p.id} post={p} replies={repliesOf(p.id)} actions={actions} showTopic={topic === null} badges={postBadges(p, repliesOf(p.id), best)} />
         ))}
       </section>
     </div>

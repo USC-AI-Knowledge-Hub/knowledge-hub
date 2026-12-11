@@ -5,6 +5,7 @@ import { RoadmapCard } from "../components/RoadmapCard";
 import { Segmented } from "../components/Segmented";
 import { WavyProgress } from "../components/WavyProgress";
 import { Bars } from "../components/Level";
+import { TIME_BUCKETS, timeBucket, type TimeBucket } from "../data/courseFacets";
 import { FIELDS, LEFT_OUT, LEVELS, PLAN_STEPS, ROADMAP, ROADMAP_CHECKED, WATCH_OUTS, fieldOf, roadmapById, type RoadmapItem, type RoadmapLevel } from "../data/roadmap";
 import { longDate } from "../lib/format";
 import { usePlan } from "../lib/roadmapPlan";
@@ -76,7 +77,10 @@ export function Roadmap() {
   const level: LevelFilter = levelParam === "1" || levelParam === "2" || levelParam === "3" ? levelParam : levelParam === "all" ? "all" : myLevel ? (String(myLevel) as LevelFilter) : "all";
   const fieldParam = params.get("field");
   const field = fieldParam !== null ? (FIELDS.includes(fieldParam) ? fieldParam : null) : myField && FIELDS.includes(myField) ? myField : null;
-  const free = params.get("free") === "1";
+  // Price: "free", "learn" (free to learn, a certificate may cost) or "paid". The older ?free=1 means "learn".
+  const priceParam = params.get("price") ?? (params.get("free") === "1" ? "learn" : null);
+  const price = priceParam === "free" || priceParam === "learn" || priceParam === "paid" ? priceParam : null;
+  const time = TIME_BUCKETS.some((b) => b.id === params.get("time")) ? (params.get("time") as TimeBucket) : null;
   const exam = params.get("exam") === "1";
   const jobs = params.get("jobs") === "1";
 
@@ -93,13 +97,14 @@ export function Roadmap() {
         (r) =>
           (level === "all" || r.level === Number(level)) &&
           forField(r, field) &&
-          (!free || r.price !== "paid") &&
+          (!price || (price === "learn" ? r.price !== "paid" : r.price === price)) &&
+          (!time || timeBucket(r) === time) &&
           (!exam || r.signal === "exam") &&
           (!jobs || !!r.jobs),
       ),
-    [level, field, free, exam, jobs],
+    [level, field, price, time, exam, jobs],
   );
-  const filtered = level !== "all" || field || free || exam || jobs;
+  const filtered = level !== "all" || field || price || time || exam || jobs;
 
   return (
     <>
@@ -186,11 +191,38 @@ export function Roadmap() {
               </select>
             </label>
           </div>
+          <div className="rm-filter-row">
+            <label className="rm-field label-l">
+              Time
+              <select value={time ?? ""} onChange={(e) => set("time", e.target.value || null)}>
+                <option value="">Any length</option>
+                {TIME_BUCKETS.map((b) => (
+                  <option key={b.id} value={b.id}>
+                    {b.label}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="rm-field label-l">
+              Price
+              <select
+                value={price ?? ""}
+                onChange={(e) => {
+                  const next = new URLSearchParams(params);
+                  next.delete("free");
+                  if (e.target.value) next.set("price", e.target.value);
+                  else next.delete("price");
+                  setParams(next, { replace: true, preventScrollReset: true });
+                }}
+              >
+                <option value="">Any price</option>
+                <option value="free">Free, certificate included</option>
+                <option value="learn">Free to learn</option>
+                <option value="paid">Paid</option>
+              </select>
+            </label>
+          </div>
           <div className="chip-row" aria-label="Only show">
-            <button type="button" className="chip state" aria-pressed={free} onClick={() => set("free", free ? null : "1")}>
-              <Icon name={free ? "check" : "money_off"} />
-              Free to learn
-            </button>
             <button type="button" className="chip state" aria-pressed={exam} onClick={() => set("exam", exam ? null : "1")}>
               <Icon name={exam ? "check" : "verified"} />
               Proctored exams

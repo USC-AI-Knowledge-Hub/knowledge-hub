@@ -820,3 +820,25 @@
 .wb-kicker { color: var(--kh-accent); }
 .wb-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wb-cta { grid-column: 2; display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; color: var(--md-sys-color-on-surface); }
+
+/* Course badges (CourseBadges): small square tags, one meaning each, shared by the boards and their lists. */
+.cb-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.cb-row .level { height: 22px; font-size: 11.5px; }
+.cb {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 22px;
+  padding: 0 7px;
+  border-radius: var(--md-shape-xs);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: inset 0 0 0 1px var(--kh-line);
+  color: var(--md-sys-color-on-surface-variant);
+}
+.cb-exam { background: var(--md-sys-color-primary-container); color: #fff; box-shadow: none; }
+.cb-certificate { background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface); box-shadow: none; }
+.cb-price-free, .cb-price-free-cert-paid { color: var(--kh-beginner); box-shadow: inset 0 0 0 1px currentColor; }
+.cb-jobs { background: #fcedcf; color: #5a4300; box-shadow: none; }
