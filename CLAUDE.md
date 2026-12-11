@@ -67,6 +67,10 @@ A daily GitHub Action refreshes the YouTube video library.
   (`npm run firebase-rules`; a test fails if it's stale). `npm run test:firebase` runs `firebase/__tests__/` against Google's emulators
   (needs Java), also in CI. The older Supabase store (`supabase/`, `BOARD_URL`) is used only when Firebase isn't set; with neither,
   the board keeps posts on the visitor's device.
+  The board list is compact rows with course badges (`src/components/CourseBadges.tsx`) and filters for level, time, price, type,
+  field and job postings (`src/data/courseFacets.ts`, shared with the time and price filters on `/learn`; a time not stated in
+  hours counts as "Varies"). A board shows the course's facts beside the conversation, and topics earn badges from the
+  conversation itself (Most helpful, New, Needs an answer / N answers: `postBadges` in `Board.tsx`), so nothing new is stored.
 - Video picks (`/team/picks`, `src/pages/TeamTest.tsx`, `src/lib/board/recs.ts`): students recommend a YouTube video with a one-line
   headline and their name, and vote (👍, one per browser) on each other's picks. Picks are posts on the board database
   (board `video-recs`, topic `hub` or `found`), so they need no extra tables; the picture is the video's own thumbnail.

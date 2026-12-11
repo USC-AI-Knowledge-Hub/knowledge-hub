@@ -19,7 +19,20 @@ export interface PostActions {
 }
 
 /** One post with its actions and, for a topic, its replies. */
-export function PostItem({ post, replies = [], actions, showTopic }: { post: Post; replies?: Post[]; actions: PostActions; showTopic?: boolean }) {
+export function PostItem({
+  post,
+  replies = [],
+  actions,
+  showTopic,
+  badges = [],
+}: {
+  post: Post;
+  replies?: Post[];
+  actions: PostActions;
+  showTopic?: boolean;
+  /** Earned from the conversation: Most helpful, New, Needs an answer (see postBadges in Board.tsx). */
+  badges?: { id: string; label: string; icon: string }[];
+}) {
   const [mode, setMode] = useState<"" | "reply" | "edit" | "delete" | "report">("");
   const [error, setError] = useState("");
   const topic = topicById.get(post.topic);
@@ -58,6 +71,12 @@ export function PostItem({ post, replies = [], actions, showTopic }: { post: Pos
             <Icon name={topic.icon} size={14} /> {topic.label}
           </span>
         )}
+        {badges.map((b) => (
+          <span key={b.id} className={`cb post-badge pb-${b.id}`}>
+            <Icon name={b.icon} size={14} />
+            {b.label}
+          </span>
+        ))}
       </header>
 
       {mode === "edit" ? (

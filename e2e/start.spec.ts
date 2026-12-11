@@ -70,6 +70,23 @@ test.describe("courses and certifications", () => {
     await expect(page).toHaveURL(/\/team\?board=claude-101$/);
   });
 
+  test("filters by time and price, and reads the older free-to-learn link", async ({ page }) => {
+    await page.goto("/learn?level=all&field=any");
+    await page.getByLabel("Time").selectOption({ label: "Up to 4 hours" });
+    await expect(page).toHaveURL(/time=quick/);
+    await page.getByLabel("Price").selectOption({ label: "Free, certificate included" });
+    const quickFree = await page.locator(".rm-card").count();
+    expect(quickFree).toBeGreaterThan(3);
+    expect(quickFree).toBeLessThan(43);
+    await expect(page.getByText(`${quickFree} of 43 courses and certifications`)).toBeVisible();
+    await page.getByLabel("Price").selectOption({ label: "Paid" });
+    await expect(page.locator(".rm-card .rm-price.free")).toHaveCount(0);
+    // A link from before the price filter still works.
+    await page.goto("/learn?level=all&field=any&free=1");
+    await expect(page.getByLabel("Price")).toHaveValue("learn");
+    await expect(page.locator(".rm-card .rm-price.paid")).toHaveCount(0);
+  });
+
   test("picks up progress from the older bucket list", async ({ page }) => {
     await page.addInitScript(() => {
       if (!localStorage.getItem("kh-plan")) localStorage.setItem("kh-buckets", JSON.stringify({ bucket: 2, done: ["claude-101", "google-intro-genai"] }));
