@@ -186,6 +186,52 @@ test.describe("offline assistant", () => {
     expect(await page.evaluate(() => JSON.parse(localStorage.getItem("kh-assistant-prefs") ?? "{}"))).toEqual({ theme: "typewriter", answers: "whole", name: "Tommy" });
   });
 
+  test("pins a chat, downloads it, reads an attached file and starts a chat from the keyboard", async ({ page }) => {
+    await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
+    await page.goto("/offline/assistant/");
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    const send = page.getByRole("button", { name: "Send", exact: true });
+    const list = page.getByRole("navigation", { name: "Your chats" });
+
+    // Attach a text file: its text joins the message, and the answer sees it.
+    await page.locator('input[type="file"]').setInputFiles({ name: "notes.txt", mimeType: "text/plain", buffer: Buffer.from("Lab report due Friday. Bring goggles.") });
+    await expect(page.getByText("Added notes.txt to your message.")).toBeVisible();
+    await expect(page.getByRole("list", { name: "Attached files" })).toContainText("notes.txt");
+    await box(page).fill("Summarize this");
+    await send.click();
+    // The question shows the file by name; the model gets its text.
+    await expect(page.locator(".as-msg.user .as-file")).toHaveText("descriptionnotes.txt");
+    await expect(page.getByText(/Mock reply to: From the file notes\.txt/)).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByRole("list", { name: "Attached files" })).toHaveCount(0);
+    await expect(send).toBeVisible({ timeout: 15_000 });
+
+    // Download it as Markdown.
+    const [file] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Download" }).click()]);
+    expect(file.suggestedFilename()).toBe("summarize-this.md");
+    const text = await (await file.createReadStream()).toArray().then((c) => Buffer.concat(c).toString("utf8"));
+    expect(text).toContain("**You:**");
+    expect(text).toContain("Lab report due Friday.");
+
+    // Ctrl+Shift+O starts a new chat; "/" jumps to the box.
+    await page.locator("body").click();
+    await page.keyboard.press("Control+Shift+O");
+    await expect(page.getByText("Pick a task, or ask anything below")).toBeVisible();
+    await page.keyboard.press("/");
+    await expect(box(page)).toBeFocused();
+    await ask(page, "Second chat");
+    await expect(page.getByText("Mock reply to: Second chat")).toBeVisible({ timeout: 15_000 });
+    await expect(send).toBeVisible({ timeout: 15_000 });
+
+    // Pin the older chat: it moves to a Pinned group at the top, and stays pinned after a reload.
+    await list.getByRole("button", { name: "Summarize this", exact: true }).hover();
+    await list.getByRole("button", { name: "Pin “Summarize this”" }).click();
+    await expect(list.getByRole("heading", { name: "Pinned" })).toBeVisible();
+    await expect(list.locator(".as-group").first()).toContainText("Summarize this");
+    await page.reload();
+    await expect(box(page)).toBeVisible({ timeout: 20_000 });
+    await expect(page.getByRole("navigation", { name: "Your chats" }).getByRole("heading", { name: "Pinned" })).toBeVisible();
+  });
+
   test("fits a phone, with the chat list in a drawer", async ({ page }) => {
     await setup(page, { "kh-tutor-model": { status: "downloaded", model: "qwen3-0.6b-mlc", device: "webgpu" } });
     await page.setViewportSize({ width: 360, height: 780 });

@@ -7,6 +7,7 @@ import { useCatalog } from "../lib/catalogStore";
 import { useFeed } from "../lib/feed";
 import { longDate } from "../lib/format";
 import { ToolMark } from "../components/ToolMark";
+import { WelcomeBack } from "../components/WelcomeBack";
 import { Level } from "../components/Level";
 import { EXAMPLE_RESUME, FEATURED, FIELD_ICONS, FIELD_TILES, ROADMAP_STATS, START_PATHS, STARTER_TOOLS, WHY } from "../data/landing";
 
@@ -74,6 +75,8 @@ export function Home() {
           </figcaption>
         </figure>
       </section>
+
+      <WelcomeBack />
 
       <ul className="home-stats" aria-label="The course roadmap in numbers">
         <li>

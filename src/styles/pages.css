@@ -809,3 +809,14 @@
 .home-by-field { display: grid; gap: 4px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--kh-line); }
 .home-by-field h3 { margin: 0; }
 .home-by-field .home-fields { margin-top: 12px; }
+
+/* Home: "Pick up where you left off", for returning visitors. */
+.welcome-back { display: grid; gap: 12px; margin-top: 48px; }
+.welcome-back h2 { margin: 0; }
+.wb-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.wb-card { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; height: 100%; padding: 16px 18px; }
+.wb-icon { grid-row: span 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--md-shape-sm); background: #fce2d8; color: #990000; }
+.wb-text { display: grid; gap: 2px; min-width: 0; }
+.wb-kicker { color: var(--kh-accent); }
+.wb-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wb-cta { grid-column: 2; display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; color: var(--md-sys-color-on-surface); }

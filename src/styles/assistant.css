@@ -359,12 +359,12 @@
 /* Composer */
 .as-composer {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 8px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 6px;
   align-items: end;
   width: min(calc(100% - 32px), 760px);
   margin: 0 auto;
-  padding: 8px 8px 8px 16px;
+  padding: 8px 8px 8px 6px;
   border: 1px solid var(--as-line);
   border-radius: var(--md-shape-lg);
   background: var(--as-composer);
@@ -549,3 +549,61 @@
   .as-top-actions .as-mini .icon { font-size: 19px !important; }
   .as-avatar { display: none; }
 }
+
+/* Pins, shortcuts, attachments */
+.as-pin-mark { margin-right: 6px; vertical-align: -2px; color: var(--as-accent); }
+.as-theme-cardinal .as-side .as-pin-mark { color: #ffcc00; }
+.as-item-open { display: flex; align-items: center; }
+.as-kbd {
+  margin-left: auto;
+  padding: 1px 6px;
+  border: 1px solid var(--as-side-line);
+  border-radius: var(--md-shape-xs);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--as-side-muted);
+}
+.as-attach {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: var(--md-shape-sm);
+  background: none;
+  color: var(--as-muted);
+  cursor: pointer;
+}
+.as-attach:hover { background: var(--as-hover); color: var(--as-ink); }
+.as-attach:disabled { opacity: 0.35; pointer-events: none; }
+.as-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: min(calc(100% - 32px), 760px);
+  margin: 0 auto 6px;
+  color: var(--as-muted);
+}
+.as-note .as-mini { margin-left: auto; }
+@media (max-width: 839px) {
+  .as-kbd { display: none; }
+}
+.as-compose-body { display: grid; gap: 6px; min-width: 0; }
+.as-files { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.as-file {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 3px 4px 3px 10px;
+  border: 1px solid var(--as-line);
+  border-radius: var(--md-shape-sm);
+  background: var(--as-bg);
+  color: var(--as-ink);
+  font-size: 13px;
+  font-weight: 550;
+}
+.as-file .as-mini.icon { width: 24px; min-height: 24px; }
+.as-file.in-bubble { padding-right: 10px; margin-bottom: 6px; background: color-mix(in srgb, var(--as-bg) 60%, transparent); border-color: color-mix(in srgb, currentColor 25%, transparent); color: inherit; }
+.as-bubble p { margin: 0; }
