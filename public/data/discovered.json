@@ -70,7 +70,7 @@
       "url": "https://venturebeat.com/category/ai/feed/",
       "ok": false,
       "lastOk": null,
-      "failures": 15,
+      "failures": 16,
       "items": 0,
       "error": "HTTP 429"
     },
@@ -246,10 +246,11 @@
     {
       "id": "hn-show",
       "url": "https://hnrss.org/show?q=AI&points=60",
-      "ok": true,
+      "ok": false,
       "lastOk": "2026-12-12",
-      "failures": 0,
-      "items": 2
+      "failures": 1,
+      "items": 0,
+      "error": "HTTP 502"
     }
   ],
   "tools": [
@@ -1106,8 +1107,14 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-12-12",
       "evidence": [
+        {
+          "source": "MarkTechPost",
+          "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+          "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+          "date": "2026-12-12"
+        },
         {
           "source": "Hugging Face blog",
           "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
@@ -1763,6 +1770,57 @@
         "https://x.com/intent/follow?screen_name=marktechpost",
         "https://www.reddit.com/r/machinelearningnews/"
       ]
+    },
+    {
+      "key": "thinking machines",
+      "name": "Thinking Machines",
+      "kind": "model",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+          "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+          "date": "2026-12-12",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research.",
+      "links": [
+        "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+        "https://tinker-docs.thinkingmachines.ai/",
+        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
+        "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "https://arxiv.org/abs/2511.01689",
+        "https://arxiv.org/abs/2605.02087",
+        "https://generative.ink/posts/loom-interface-to-the-multiverse/",
+        "https://github.com/thinking-machines-lab/tinker-cookbook",
+        "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+        "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+        "https://huggingface.co/Qwen/Qwen3-30B-A3B-Base"
+      ]
+    },
+    {
+      "key": "whatsapp",
+      "name": "WhatsApp",
+      "kind": "tool",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "mentions": [
+        {
+          "source": "WIRED AI",
+          "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "date": "2026-12-12",
+          "sourceId": "wired-ai",
+          "tier": "press"
+        }
+      ],
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "links": []
     },
     {
       "key": "infire",
@@ -3615,6 +3673,94 @@
       ]
     },
     {
+      "key": "poko",
+      "name": "POKO",
+      "kind": "tool",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "POKO",
+          "url": "https://www.producthunt.com/products/poko",
+          "date": "2026-12-12",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Your pet cat with superpowers",
+      "links": [
+        "https://www.producthunt.com/products/poko?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1357161?app_id=339"
+      ]
+    },
+    {
+      "key": "roma",
+      "name": "Roma",
+      "kind": "tool",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Roma",
+          "url": "https://www.producthunt.com/products/roma-2",
+          "date": "2026-12-11",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "The to-do list for your AI agents",
+      "links": [
+        "https://www.producthunt.com/products/roma-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1356260?app_id=339"
+      ]
+    },
+    {
+      "key": "soloriff",
+      "name": "SoloRiff",
+      "kind": "tool",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "SoloRiff",
+          "url": "https://www.producthunt.com/products/soloriff",
+          "date": "2026-12-11",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Proactive AI sales agent finds leads, runs demos, wins deals",
+      "links": [
+        "https://www.producthunt.com/products/soloriff?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1356257?app_id=339"
+      ]
+    },
+    {
+      "key": "weaver",
+      "name": "Weaver",
+      "kind": "tool",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Weaver",
+          "url": "https://www.producthunt.com/products/weaver-5",
+          "date": "2026-12-11",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Your proactive AI agent for email and message",
+      "links": [
+        "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1355076?app_id=339"
+      ]
+    },
+    {
       "key": "behavly",
       "name": "Behavly",
       "kind": "tool",
@@ -4297,6 +4443,28 @@
       "links": [
         "https://www.producthunt.com/products/cohere-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1347906?app_id=339"
+      ]
+    },
+    {
+      "key": "echoes",
+      "name": "Echoes",
+      "kind": "tool",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Echoes",
+          "url": "https://www.producthunt.com/products/echoes-4",
+          "date": "2026-12-07",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Call anyone, in any language, in a voice like yours",
+      "links": [
+        "https://www.producthunt.com/products/echoes-4?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1348657?app_id=339"
       ]
     },
     {
@@ -5291,6 +5459,28 @@
       ]
     },
     {
+      "key": "wenya",
+      "name": "Wenya",
+      "kind": "tool",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Wenya",
+          "url": "https://www.producthunt.com/products/wenya",
+          "date": "2026-12-04",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Find a time that works for everyone, right in the chat",
+      "links": [
+        "https://www.producthunt.com/products/wenya?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1343842?app_id=339"
+      ]
+    },
+    {
       "key": "writer mode",
       "name": "Writer Mode",
       "kind": "tool",
@@ -5687,6 +5877,28 @@
       ]
     },
     {
+      "key": "amazon trainium3sr",
+      "name": "Amazon Trainium3SR",
+      "kind": "tool",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Amazon Trainium3SR",
+          "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+          "date": "2026-12-02",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "AWS's two-chip inference system for faster token output",
+      "links": [
+        "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1340651?app_id=339"
+      ]
+    },
+    {
       "key": "backdrop",
       "name": "Backdrop",
       "kind": "tool",
@@ -6080,182 +6292,6 @@
       "links": [
         "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1339433?app_id=339"
-      ]
-    },
-    {
-      "key": "xtensio",
-      "name": "Xtensio",
-      "kind": "tool",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Xtensio for Claude and ChatGPT",
-          "url": "https://www.producthunt.com/products/xtensio",
-          "date": "2026-12-02",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "AI researches, writes, designs. Team edits. Client says yes.",
-      "links": [
-        "https://www.producthunt.com/products/xtensio?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1340730?app_id=339"
-      ]
-    },
-    {
-      "key": "assemblyai",
-      "name": "AssemblyAI",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "AssemblyAI now on SageMaker",
-          "url": "https://www.producthunt.com/products/assemblyai",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Real-time Speech-to-Text for voice agents, inside your VPC",
-      "links": [
-        "https://www.producthunt.com/products/assemblyai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1339275?app_id=339"
-      ]
-    },
-    {
-      "key": "atelier social mcp",
-      "name": "Atelier Social MCP",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Atelier Social MCP",
-          "url": "https://www.producthunt.com/products/atelier-social-mcp",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Let your AI agent run your social media",
-      "links": [
-        "https://www.producthunt.com/products/atelier-social-mcp?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1339320?app_id=339"
-      ]
-    },
-    {
-      "key": "aulopolis",
-      "name": "Aulopolis",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Aulopolis 2.0",
-          "url": "https://www.producthunt.com/products/aulopolis-slides",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Turn ideas into interactive web presentations with AI",
-      "links": [
-        "https://www.producthunt.com/products/aulopolis-slides?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1337901?app_id=339"
-      ]
-    },
-    {
-      "key": "aws quick docs",
-      "name": "AWS Quick Docs",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "AWS Quick Docs, Sheets & Slides",
-          "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Amazon's AI-native alternative to Microsoft Office",
-      "links": [
-        "https://www.producthunt.com/products/aws-quick-docs-sheets-slides?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1337958?app_id=339"
-      ]
-    },
-    {
-      "key": "besydr",
-      "name": "Besydr",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Besydr",
-          "url": "https://www.producthunt.com/products/besydr",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "A self-learning supervisor for coding agents",
-      "links": [
-        "https://www.producthunt.com/products/besydr?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1337907?app_id=339"
-      ]
-    },
-    {
-      "key": "citable",
-      "name": "Citable",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Citable",
-          "url": "https://www.producthunt.com/products/citable",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Your performance marketer to win buyers who decide in AI",
-      "links": [
-        "https://www.producthunt.com/products/citable?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1338222?app_id=339"
-      ]
-    },
-    {
-      "key": "cloudswap",
-      "name": "CloudSwap",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "CloudSwap",
-          "url": "https://www.producthunt.com/products/cloudswap",
-          "date": "2026-12-01",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Run every agent job on the cheapest cloud that fits",
-      "links": [
-        "https://www.producthunt.com/products/cloudswap?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1339342?app_id=339"
       ]
     }
   ],
