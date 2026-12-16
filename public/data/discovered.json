@@ -7,7 +7,7 @@
       "ok": true,
       "lastOk": "2026-12-16",
       "failures": 0,
-      "items": 35
+      "items": 37
     },
     {
       "id": "openai",
@@ -31,7 +31,7 @@
       "ok": true,
       "lastOk": "2026-12-16",
       "failures": 0,
-      "items": 14
+      "items": 15
     },
     {
       "id": "microsoft-ai",
@@ -152,7 +152,7 @@
       "ok": true,
       "lastOk": "2026-12-16",
       "failures": 0,
-      "items": 7
+      "items": 9
     },
     {
       "id": "elevenlabs",
@@ -246,10 +246,11 @@
     {
       "id": "hn-show",
       "url": "https://hnrss.org/show?q=AI&points=60",
-      "ok": true,
+      "ok": false,
       "lastOk": "2026-12-16",
-      "failures": 0,
-      "items": 3
+      "failures": 1,
+      "items": 0,
+      "error": "HTTP 502"
     }
   ],
   "tools": [
@@ -553,7 +554,7 @@
       "firstSeen": "2026-10-12",
       "lastSeen": "2026-12-16",
       "evidence": [],
-      "siteFailures": 1
+      "siteFailures": 2
     },
     {
       "id": "openevidence",
@@ -1813,6 +1814,134 @@
       "maker": "Hugging Face"
     },
     {
+      "key": "base labs",
+      "name": "Base Labs",
+      "kind": "tool",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+          "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+          "date": "2026-12-16",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.",
+      "links": [
+        "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+        "https://huggingface.co/baselabs/nibbling",
+        "https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small/",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+        "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+        "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/blob/main/LICENSE",
+        "https://huggingface.co/datasets/baselabs/nibbling-environments",
+        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
+        "https://x.com/intent/follow?screen_name=marktechpost",
+        "https://www.reddit.com/r/machinelearningnews/",
+        "https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/#aids-signup"
+      ]
+    },
+    {
+      "key": "lyria",
+      "name": "Lyria",
+      "kind": "model",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+          "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+          "date": "2026-12-16",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.",
+      "links": [
+        "https://aistudio.google.com/docs/pricing",
+        "https://deepmind.google/models/model-cards/lyria-4/",
+        "https://help.suno.com/en/articles/13924929",
+        "https://aistudio.google.com/docs/music-generation",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "https://elevenlabs.io/pricing/api",
+        "https://elevenlabs.io/docs/overview/capabilities/music",
+        "https://suno.com/pricing",
+        "https://huggingface.co/stabilityai/stable-audio-3-medium",
+        "https://elevenlabs.io/docs/api-reference/music/compose",
+        "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
+        "https://elevenlabs.io/docs/eleven-api/guides/how-to/music/inpainting"
+      ]
+    },
+    {
+      "key": "nemotron 3 5 decision",
+      "name": "Nemotron 3.5 Decision",
+      "kind": "model",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+          "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+          "date": "2026-12-16",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.",
+      "links": [
+        "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
+        "https://x.com/PavloMolchanov/status/2132934389621535228",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Diffusion-8B",
+        "https://artificialanalysis.ai/articles/decision-index-v2",
+        "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json",
+        "https://huggingface.co/baselabs/elephant-1",
+        "https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3",
+        "https://docs.typesafe.ai/models",
+        "https://deepinfra.com/blog/nvidia-nemotron-3-5-decision-release"
+      ]
+    },
+    {
+      "key": "nibbling",
+      "name": "Nibbling",
+      "kind": "tool",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+          "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+          "date": "2026-12-16",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.",
+      "links": [
+        "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+        "https://huggingface.co/baselabs/nibbling",
+        "https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small/",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+        "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+        "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/blob/main/LICENSE",
+        "https://huggingface.co/datasets/baselabs/nibbling-environments",
+        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
+        "https://x.com/intent/follow?screen_name=marktechpost",
+        "https://www.reddit.com/r/machinelearningnews/",
+        "https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/#aids-signup"
+      ]
+    },
+    {
       "key": "openguardrail",
       "name": "OpenGuardrail",
       "kind": "tool",
@@ -1843,6 +1972,25 @@
         "https://github.com/alibaba/open-guardrail/blob/main/integrations/mcp-proxy/README.md#policy-and-custom-specs",
         "https://github.com/microsoft/agent-governance-toolkit"
       ]
+    },
+    {
+      "key": "voice design",
+      "name": "Voice Design",
+      "kind": "tool",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "ElevenLabs blog",
+          "title": "Introducing Voice Design v4",
+          "url": "https://elevenlabs.io/blog/voice-design-v4",
+          "date": "2026-12-16",
+          "sourceId": "elevenlabs",
+          "tier": "press"
+        }
+      ],
+      "summary": "Voice Design v4 produces more natural results and captures regional accents with greater nuance, from accents to sublte nuances like a lisp.",
+      "links": []
     },
     {
       "key": "freebuff",
@@ -3716,6 +3864,116 @@
       ]
     },
     {
+      "key": "opendive",
+      "name": "Opendive",
+      "kind": "tool",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Opendive",
+          "url": "https://www.producthunt.com/products/opendive-2",
+          "date": "2026-12-16",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Open-source Skydive alternative for Windows and macOS",
+      "links": [
+        "https://www.producthunt.com/products/opendive-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1364459?app_id=339"
+      ]
+    },
+    {
+      "key": "willow notetaker",
+      "name": "Willow Notetaker",
+      "kind": "tool",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Willow Notetaker",
+          "url": "https://www.producthunt.com/products/willow-voice",
+          "date": "2026-12-16",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Take meeting notes without inviting a bot",
+      "links": [
+        "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1364381?app_id=339"
+      ]
+    },
+    {
+      "key": "geekflare crawl",
+      "name": "Geekflare Crawl",
+      "kind": "tool",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Geekflare Crawl API",
+          "url": "https://www.producthunt.com/products/geekflare-api",
+          "date": "2026-12-15",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Crawl a whole website into Markdown with one API call",
+      "links": [
+        "https://www.producthunt.com/products/geekflare-api?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1363145?app_id=339"
+      ]
+    },
+    {
+      "key": "google lyria",
+      "name": "Google Lyria",
+      "kind": "tool",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Google Lyria 4",
+          "url": "https://www.producthunt.com/products/google",
+          "date": "2026-12-15",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Make, edit and remix songs with stems and a song plan",
+      "links": [
+        "https://www.producthunt.com/products/google?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1363736?app_id=339"
+      ]
+    },
+    {
+      "key": "kea",
+      "name": "Kea",
+      "kind": "tool",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Kea by Heard Labs",
+          "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+          "date": "2026-12-15",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "The platform for real-time conversational agents",
+      "links": [
+        "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1362430?app_id=339"
+      ]
+    },
+    {
       "key": "sakana code",
       "name": "Sakana Code",
       "kind": "tool",
@@ -3848,6 +4106,28 @@
       ]
     },
     {
+      "key": "loosn",
+      "name": "Loosn",
+      "kind": "tool",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Loosn",
+          "url": "https://www.producthunt.com/products/loosn",
+          "date": "2026-12-14",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "13-minute AI physical therapy, backed by licensed PTs",
+      "links": [
+        "https://www.producthunt.com/products/loosn?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1361311?app_id=339"
+      ]
+    },
+    {
       "key": "rook",
       "name": "Rook",
       "kind": "tool",
@@ -3867,6 +4147,50 @@
       "links": [
         "https://www.producthunt.com/products/staysecure-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1361857?app_id=339"
+      ]
+    },
+    {
+      "key": "tempo",
+      "name": "Tempo",
+      "kind": "tool",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Tempo",
+          "url": "https://www.producthunt.com/products/tempo-labs",
+          "date": "2026-12-14",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "A design canvas that works with production code",
+      "links": [
+        "https://www.producthunt.com/products/tempo-labs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1361565?app_id=339"
+      ]
+    },
+    {
+      "key": "zots",
+      "name": "Zots",
+      "kind": "tool",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Zots",
+          "url": "https://www.producthunt.com/products/zots",
+          "date": "2026-12-14",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "The agent-to-agent layer for your coding agents",
+      "links": [
+        "https://www.producthunt.com/products/zots?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1360534?app_id=339"
       ]
     },
     {
@@ -3936,6 +4260,28 @@
       ]
     },
     {
+      "key": "captable",
+      "name": "CapTable",
+      "kind": "tool",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "CapTable by Lovie",
+          "url": "https://www.producthunt.com/products/captable-by-lovie",
+          "date": "2026-12-12",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Your cap table, MCP first. Built from the SAFEs you signed.",
+      "links": [
+        "https://www.producthunt.com/products/captable-by-lovie?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1358116?app_id=339"
+      ]
+    },
+    {
       "key": "doc2doodle",
       "name": "Doc2Doodle",
       "kind": "tool",
@@ -3986,6 +4332,28 @@
         "https://www.producthunt.com/products/filament-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1357802?app_id=339",
         "https://www.producthunt.com/products/filament-chat?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed"
+      ]
+    },
+    {
+      "key": "freesolo gym",
+      "name": "Freesolo Gym",
+      "kind": "tool",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Freesolo Gym",
+          "url": "https://www.producthunt.com/products/freesolo-gym",
+          "date": "2026-12-12",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Turn your AI product into a model you own",
+      "links": [
+        "https://www.producthunt.com/products/freesolo-gym?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1357421?app_id=339"
       ]
     },
     {
@@ -4143,6 +4511,29 @@
       ]
     },
     {
+      "key": "motionmallow",
+      "name": "Motionmallow",
+      "kind": "tool",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-11",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Motionmallow",
+          "url": "https://www.producthunt.com/products/motionmallow",
+          "date": "2026-12-06",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "The video editor that does the editing for you",
+      "links": [
+        "https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1346031?app_id=339",
+        "https://www.producthunt.com/r/p/1356564?app_id=339"
+      ]
+    },
+    {
       "key": "ralio",
       "name": "Ralio",
       "kind": "tool",
@@ -4275,6 +4666,28 @@
       ]
     },
     {
+      "key": "aidesigner desktop",
+      "name": "AIDesigner Desktop",
+      "kind": "tool",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "AIDesigner Desktop",
+          "url": "https://www.producthunt.com/products/aidesigner",
+          "date": "2026-12-10",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "A design canvas your AI agents can work on",
+      "links": [
+        "https://www.producthunt.com/products/aidesigner?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1353183?app_id=339"
+      ]
+    },
+    {
       "key": "alrighty",
       "name": "Alrighty",
       "kind": "tool",
@@ -4316,6 +4729,28 @@
       "links": [
         "https://www.producthunt.com/products/behavly-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1354573?app_id=339"
+      ]
+    },
+    {
+      "key": "blip ai",
+      "name": "Blip AI",
+      "kind": "tool",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Blip AI for Linux",
+          "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+          "date": "2026-12-10",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Speech-to-text that works in every Linux app",
+      "links": [
+        "https://www.producthunt.com/products/blip-ai-for-linux?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1354874?app_id=339"
       ]
     },
     {
@@ -4564,6 +4999,28 @@
       ]
     },
     {
+      "key": "gleap",
+      "name": "Gleap",
+      "kind": "tool",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Gleap 2",
+          "url": "https://www.producthunt.com/products/gleap",
+          "date": "2026-12-09",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "AI agents that turn user support tickets into merged code",
+      "links": [
+        "https://www.producthunt.com/products/gleap?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1351854?app_id=339"
+      ]
+    },
+    {
       "key": "ideogram 4 6 dev",
       "name": "Ideogram 4.6 Dev",
       "kind": "tool",
@@ -4671,6 +5128,50 @@
       "links": [
         "https://www.producthunt.com/products/minimax?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1351803?app_id=339"
+      ]
+    },
+    {
+      "key": "paradev cloud",
+      "name": "Paradev Cloud",
+      "kind": "tool",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Paradev Cloud",
+          "url": "https://www.producthunt.com/products/superset-5",
+          "date": "2026-12-09",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Run your coding agents in cloud workspaces",
+      "links": [
+        "https://www.producthunt.com/products/superset-5?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1351100?app_id=339"
+      ]
+    },
+    {
+      "key": "sunflower",
+      "name": "Sunflower",
+      "kind": "tool",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Sunflower",
+          "url": "https://www.producthunt.com/products/sunflower-3",
+          "date": "2026-12-09",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "A calm inbox that works, for you",
+      "links": [
+        "https://www.producthunt.com/products/sunflower-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1351244?app_id=339"
       ]
     },
     {
@@ -5488,6 +5989,28 @@
       ]
     },
     {
+      "key": "solid labs",
+      "name": "Solid Labs",
+      "kind": "tool",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Solid Labs",
+          "url": "https://www.producthunt.com/products/solid-labs",
+          "date": "2026-12-07",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "AI creative engine for video ads from real footage",
+      "links": [
+        "https://www.producthunt.com/products/solid-labs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1348210?app_id=339"
+      ]
+    },
+    {
       "key": "statsraven",
       "name": "StatsRaven",
       "kind": "tool",
@@ -5840,28 +6363,6 @@
       ]
     },
     {
-      "key": "motionmallow",
-      "name": "Motionmallow",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Motionmallow",
-          "url": "https://www.producthunt.com/products/motionmallow",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "The video editor that does the editing for you",
-      "links": [
-        "https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1346031?app_id=339"
-      ]
-    },
-    {
       "key": "motn",
       "name": "Motn",
       "kind": "tool",
@@ -5881,469 +6382,6 @@
       "links": [
         "https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1345497?app_id=339"
-      ]
-    },
-    {
-      "key": "nekomi",
-      "name": "Nekomi",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Nekomi",
-          "url": "https://www.producthunt.com/products/nekomi",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Mixed-language AI subtitles on web, Premiere & Resolve",
-      "links": [
-        "https://www.producthunt.com/products/nekomi?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1345665?app_id=339"
-      ]
-    },
-    {
-      "key": "opaline",
-      "name": "Opaline",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Opaline",
-          "url": "https://www.producthunt.com/products/rudel",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Local analytics for Claude Code, Codex and Antigravity",
-      "links": [
-        "https://www.producthunt.com/products/rudel?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1346519?app_id=339"
-      ]
-    },
-    {
-      "key": "openbase",
-      "name": "OpenBase",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "OpenBase by Afterfault",
-          "url": "https://www.producthunt.com/products/openbase-by-afterfault",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Browser infrastructure for AI agents",
-      "links": [
-        "https://www.producthunt.com/products/openbase-by-afterfault?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1346293?app_id=339"
-      ]
-    },
-    {
-      "key": "prestream",
-      "name": "Prestream",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Prestream",
-          "url": "https://www.producthunt.com/products/prestream",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Interview answers in your Mac's notch, 100% local",
-      "links": [
-        "https://www.producthunt.com/products/prestream?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1346205?app_id=339"
-      ]
-    },
-    {
-      "key": "sayo",
-      "name": "Sayo",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Sayo",
-          "url": "https://www.producthunt.com/products/sayo",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Real-time AI translator for calls and videos",
-      "links": [
-        "https://www.producthunt.com/products/sayo?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1346277?app_id=339"
-      ]
-    },
-    {
-      "key": "shotmaxxing",
-      "name": "Shotmaxxing",
-      "kind": "tool",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Shotmaxxing",
-          "url": "https://www.producthunt.com/products/shotmaxxing",
-          "date": "2026-12-06",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "The screen recorder for your AI agent to film demos",
-      "links": [
-        "https://www.producthunt.com/products/shotmaxxing?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1346027?app_id=339"
-      ]
-    },
-    {
-      "key": "buffy",
-      "name": "Buffy",
-      "kind": "tool",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Buffy by Freebuff",
-          "url": "https://www.producthunt.com/products/freebuff-2",
-          "date": "2026-12-05",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Your 100% free, unlimited personal AI assistant",
-      "links": [
-        "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1344231?app_id=339"
-      ]
-    },
-    {
-      "key": "artifactkit",
-      "name": "ArtifactKit",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "ArtifactKit",
-          "url": "https://www.producthunt.com/products/artifactkit",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "One home for the artifacts you make with any AI agent",
-      "links": [
-        "https://www.producthunt.com/products/artifactkit?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343290?app_id=339"
-      ]
-    },
-    {
-      "key": "concourse",
-      "name": "Concourse",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Concourse",
-          "url": "https://www.producthunt.com/products/concourse-2",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Build proactive finance AI agents on your data",
-      "links": [
-        "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343924?app_id=339"
-      ]
-    },
-    {
-      "key": "context link",
-      "name": "Context Link",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Context Link",
-          "url": "https://www.producthunt.com/products/context-link",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Keep company context across multiple tools in sync",
-      "links": [
-        "https://www.producthunt.com/products/context-link?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1342584?app_id=339"
-      ]
-    },
-    {
-      "key": "doodle",
-      "name": "Doodle",
-      "kind": "tool",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Doodle",
-          "url": "https://www.producthunt.com/products/doodle-5",
-          "date": "2026-11-25",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "The stick figure on your taskbar that answers questions",
-      "links": [
-        "https://www.producthunt.com/products/doodle-5?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1331268?app_id=339",
-        "https://www.producthunt.com/r/p/1342942?app_id=339"
-      ]
-    },
-    {
-      "key": "experiential observability",
-      "name": "Experiential Observability",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Experiential Observability",
-          "url": "https://www.producthunt.com/products/experiential-labs",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Agent first observability",
-      "links": [
-        "https://www.producthunt.com/products/experiential-labs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1342842?app_id=339"
-      ]
-    },
-    {
-      "key": "lenz",
-      "name": "Lenz",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Lenz",
-          "url": "https://www.producthunt.com/products/lenz-2",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "The second pair of eyes for your ChatGPT & Claude work",
-      "links": [
-        "https://www.producthunt.com/products/lenz-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343882?app_id=339"
-      ]
-    },
-    {
-      "key": "loupe",
-      "name": "Loupe",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Loupe",
-          "url": "https://www.producthunt.com/products/loupe-7",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Point at your Mac app. Your agent fixes it.",
-      "links": [
-        "https://www.producthunt.com/products/loupe-7?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1342659?app_id=339"
-      ]
-    },
-    {
-      "key": "mina",
-      "name": "Mina",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Mina 2.0",
-          "url": "https://www.producthunt.com/products/mina-meeting-assistant",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "AI sales teammate that works the whole call with your reps",
-      "links": [
-        "https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343617?app_id=339"
-      ]
-    },
-    {
-      "key": "molmo",
-      "name": "Molmo",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Molmo 3",
-          "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Open 4B/8B vision-language models with 3D grounding",
-      "links": [
-        "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1342905?app_id=339"
-      ]
-    },
-    {
-      "key": "pandaprobe",
-      "name": "PandaProbe",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "PandaProbe",
-          "url": "https://www.producthunt.com/products/pandaprobe",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Help your agents make fewer mistakes.",
-      "links": [
-        "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343080?app_id=339"
-      ]
-    },
-    {
-      "key": "personae",
-      "name": "Personae",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Personae",
-          "url": "https://www.producthunt.com/products/personae-4",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Run multiple Claude accounts at once",
-      "links": [
-        "https://www.producthunt.com/products/personae-4?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343014?app_id=339"
-      ]
-    },
-    {
-      "key": "propello",
-      "name": "Propello",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Propello",
-          "url": "https://www.producthunt.com/products/propello-2",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
-      "links": [
-        "https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1342986?app_id=339"
-      ]
-    },
-    {
-      "key": "recallnor",
-      "name": "Recallnor",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Recallnor",
-          "url": "https://www.producthunt.com/products/recallnor",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Keep your Claude Code sessions beyond 30 days",
-      "links": [
-        "https://www.producthunt.com/products/recallnor?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343389?app_id=339"
-      ]
-    },
-    {
-      "key": "wenya",
-      "name": "Wenya",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Wenya",
-          "url": "https://www.producthunt.com/products/wenya",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Find a time that works for everyone, right in the chat",
-      "links": [
-        "https://www.producthunt.com/products/wenya?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1343842?app_id=339"
       ]
     }
   ],
