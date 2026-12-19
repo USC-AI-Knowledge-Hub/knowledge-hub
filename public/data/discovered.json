@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "sources": [
     {
       "id": "hf-blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
-      "items": 40
+      "items": 36
     },
     {
       "id": "openai",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 40
     },
@@ -21,7 +21,7 @@
       "id": "google-ai",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 20
     },
@@ -29,15 +29,15 @@
       "id": "deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
-      "items": 16
+      "items": 14
     },
     {
       "id": "microsoft-ai",
       "url": "https://news.microsoft.com/source/topics/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 2
     },
@@ -45,7 +45,7 @@
       "id": "nvidia",
       "url": "https://blogs.nvidia.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 18
     },
@@ -53,7 +53,7 @@
       "id": "techcrunch-ai",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 20
     },
@@ -61,7 +61,7 @@
       "id": "verge-ai",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -70,7 +70,7 @@
       "url": "https://venturebeat.com/category/ai/feed/",
       "ok": false,
       "lastOk": null,
-      "failures": 16,
+      "failures": 17,
       "items": 0,
       "error": "HTTP 429"
     },
@@ -78,7 +78,7 @@
       "id": "simonw",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 30
     },
@@ -86,7 +86,7 @@
       "id": "one-useful-thing",
       "url": "https://www.oneusefulthing.org/feed",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 1
     },
@@ -94,7 +94,7 @@
       "id": "marktechpost",
       "url": "https://www.marktechpost.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -102,7 +102,7 @@
       "id": "github-ai",
       "url": "https://github.blog/ai-and-ml/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -110,7 +110,7 @@
       "id": "aws-ml",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 20
     },
@@ -118,7 +118,7 @@
       "id": "apple-ml",
       "url": "https://machinelearning.apple.com/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -126,15 +126,15 @@
       "id": "google-research",
       "url": "https://research.google/blog/rss/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
-      "items": 11
+      "items": 14
     },
     {
       "id": "microsoft-research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 3
     },
@@ -142,7 +142,7 @@
       "id": "nvidia-dev",
       "url": "https://developer.nvidia.com/blog/feed",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 40
     },
@@ -150,15 +150,15 @@
       "id": "cloudflare-ai",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
-      "items": 9
+      "items": 8
     },
     {
       "id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 40
     },
@@ -166,7 +166,7 @@
       "id": "the-decoder",
       "url": "https://the-decoder.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -174,7 +174,7 @@
       "id": "ars-ai",
       "url": "https://arstechnica.com/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 20
     },
@@ -182,7 +182,7 @@
       "id": "wired-ai",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -190,7 +190,7 @@
       "id": "mit-tr-ai",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 10
     },
@@ -198,7 +198,7 @@
       "id": "zdnet-ai",
       "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 25
     },
@@ -206,7 +206,7 @@
       "id": "latent-space",
       "url": "https://www.latent.space/feed",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 20
     },
@@ -214,7 +214,7 @@
       "id": "interconnects",
       "url": "https://www.interconnects.ai/feed",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 6
     },
@@ -222,7 +222,7 @@
       "id": "bens-bites",
       "url": "https://www.bensbites.com/feed",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 6
     },
@@ -230,7 +230,7 @@
       "id": "producthunt-ai",
       "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
       "ok": true,
-      "lastOk": "2026-12-18",
+      "lastOk": "2026-12-19",
       "failures": 0,
       "items": 40
     },
@@ -246,11 +246,10 @@
     {
       "id": "hn-show",
       "url": "https://hnrss.org/show?q=AI&points=60",
-      "ok": false,
-      "lastOk": "2026-12-17",
-      "failures": 1,
-      "items": 0,
-      "error": "HTTP 502"
+      "ok": true,
+      "lastOk": "2026-12-19",
+      "failures": 0,
+      "items": 4
     }
   ],
   "tools": [
@@ -275,7 +274,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -397,7 +396,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -421,7 +420,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -443,7 +442,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -467,7 +466,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -491,7 +490,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [
         {
           "source": "The Decoder",
@@ -528,7 +527,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -552,7 +551,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [],
       "siteFailures": 2
     },
@@ -575,7 +574,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [],
       "siteFailures": 2
     },
@@ -601,7 +600,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -625,7 +624,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -650,7 +649,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [],
       "siteFailures": 2
     },
@@ -676,7 +675,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -700,7 +699,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [],
       "siteFailures": 2
     },
@@ -726,7 +725,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -750,7 +749,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -775,7 +774,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": []
     },
     {
@@ -939,7 +938,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [
         {
           "source": "Google AI blog",
@@ -1194,7 +1193,7 @@
       "urlKind": "site",
       "origin": "feed",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1435,7 +1434,9 @@
       "url": "https://thinkingmachines.ai/",
       "monogram": "Th",
       "bestFor": "Connectionism: Research Blog by Thinking Machines Lab",
-      "tasks": [],
+      "tasks": [
+        "real-time"
+      ],
       "queries": [
         "Thinking Machines AI model how to use"
       ],
@@ -1470,7 +1471,9 @@
       "url": "https://openai.com/index/meet-skydive",
       "monogram": "Sk",
       "bestFor": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "tasks": [],
+      "tasks": [
+        "real-time"
+      ],
       "queries": [
         "Skydive AI tutorial"
       ],
@@ -1523,13 +1526,50 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "evidence": [
+        {
+          "source": "MarkTechPost",
+          "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+          "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+          "date": "2026-12-18"
+        },
         {
           "source": "Google AI blog",
           "title": "Introducing EmbeddingGemma for Biomedicine",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gpt-live",
+      "name": "GPT-Live",
+      "maker": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "monogram": "Gp",
+      "bestFor": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tasks": [
+        "real-time"
+      ],
+      "queries": [
+        "GPT-Live AI tutorial"
+      ],
+      "match": [
+        "\\bGPT-Live\\b"
+      ],
+      "exclude": [],
+      "kind": "tool",
+      "urlKind": "announcement",
+      "origin": "feed",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "evidence": [
+        {
+          "source": "OpenAI news",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "date": "2026-12-18"
         }
       ]
     }
@@ -1588,7 +1628,7 @@
       "name": "Google DeepMind",
       "kind": "model",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-18",
       "mentions": [
         {
           "source": "MarkTechPost",
@@ -1637,6 +1677,14 @@
           "date": "2026-12-13",
           "sourceId": "marktechpost",
           "tier": "press"
+        },
+        {
+          "source": "MarkTechPost",
+          "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+          "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+          "date": "2026-12-18",
+          "sourceId": "marktechpost",
+          "tier": "press"
         }
       ],
       "summary": "Google DeepMind introduced Gemini 4 Carbon, a frontier model that scores 59 on the Artificial Analysis Intelligence Index and 88.2% on SEC-bench Pro. Access starts with vetted cyber defenders, at $2/$10 per million tokens.",
@@ -1653,6 +1701,46 @@
         "https://www.wiz.io/blog/scan-for-good-critical-ai-exposures",
         "https://deepmind.google/fairwind-program/",
         "https://developers.openai.com/docs/models/gpt-6-astra"
+      ]
+    },
+    {
+      "key": "muse realtime voice",
+      "name": "Muse Realtime Voice",
+      "kind": "model",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+          "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+          "date": "2026-12-19",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        },
+        {
+          "source": "Product Hunt: AI",
+          "title": "Muse Realtime Voice",
+          "url": "https://www.producthunt.com/products/meta-ai",
+          "date": "2026-12-17",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.",
+      "links": [
+        "https://research.meta.ai/blog/muse-realtime-voice",
+        "https://dev.meta.ai/models/muse-realtime-voice",
+        "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/amp/",
+        "https://www.marktechpost.com/2026/09/08/meta-introduces-muse-a-personal-ai-agent-that-runs-on-its-own-dedicated-secure-cloud-computer/",
+        "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+        "https://artificialanalysis.ai/speech-to-speech",
+        "https://www.marktechpost.com/2026/11/09/meta-muse-ember-small-agent-model/",
+        "https://dev.meta.ai/docs/cookbook/livekit-and-pipecat",
+        "https://github.com/meta-models/meta-model-cookbook",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+        "https://docs.grok.com/developers/pricing"
       ]
     },
     {
@@ -1939,6 +2027,38 @@
         "https://go.copilotkit.ai/openbot-android",
         "https://open.bot/templates",
         "https://open.bot/builders#start"
+      ]
+    },
+    {
+      "key": "glm",
+      "name": "GLM",
+      "kind": "tool",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "mentions": [
+        {
+          "source": "AWS machine learning blog",
+          "title": "Introducing GLM 5.4 on Amazon Bedrock",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+          "date": "2026-12-18",
+          "sourceId": "aws-ml",
+          "tier": "press"
+        }
+      ],
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "links": [
+        "https://z.ai/blog/glm-5.4",
+        "https://aws.amazon.com/bedrock/",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/abuse-detection.html",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html",
+        "https://console.aws.amazon.com/bedrock-runtime/",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html",
+        "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-chat-completions.html",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-responses-api.html",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-api.html"
       ]
     },
     {
@@ -4039,38 +4159,6 @@
       ]
     },
     {
-      "key": "dfly",
-      "name": "DFly",
-      "kind": "tool",
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-          "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-          "date": "2026-11-27",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.",
-      "links": [
-        "https://x.com/TencentAI_News/status/2125968859450802415",
-        "https://huggingface.co/tencent/Hy4-flash",
-        "https://recipes.vllm.ai/tencent/Hy4-flash",
-        "https://arxiv.org/abs/2611.34776",
-        "https://github.com/Tencent/AngelSpec",
-        "https://arxiv.org/abs/2607.05147",
-        "https://arxiv.org/abs/2602.06036",
-        "https://www.deeplearning.ai/the-batch/deepseeks-dspark-gains-velocity",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://x.com/intent/follow?screen_name=marktechpost",
-        "https://www.reddit.com/r/machinelearningnews/",
-        "https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/#aids-signup"
-      ]
-    },
-    {
       "key": "findmeprofit",
       "name": "FindMeProfit",
       "kind": "tool",
@@ -4112,6 +4200,28 @@
       "links": [
         "https://www.producthunt.com/products/gamabl?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1368750?app_id=339"
+      ]
+    },
+    {
+      "key": "heygen identity vault",
+      "name": "HeyGen Identity Vault",
+      "kind": "tool",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "HeyGen Identity Vault",
+          "url": "https://www.producthunt.com/products/heygen",
+          "date": "2026-12-18",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Protect your likeness from unauthorized AI avatar creation",
+      "links": [
+        "https://www.producthunt.com/products/heygen?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1369847?app_id=339"
       ]
     },
     {
@@ -4574,6 +4684,28 @@
       "links": [
         "https://www.producthunt.com/products/yakatale?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1368152?app_id=339"
+      ]
+    },
+    {
+      "key": "agentrail",
+      "name": "Agentrail",
+      "kind": "tool",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Agentrail",
+          "url": "https://www.producthunt.com/products/agentrail-2",
+          "date": "2026-12-16",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Analytics, Evals & Gateway for AI Agent Users",
+      "links": [
+        "https://www.producthunt.com/products/agentrail-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1365425?app_id=339"
       ]
     },
     {
@@ -6369,50 +6501,6 @@
       "links": [
         "https://www.producthunt.com/products/sunflower-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1351244?app_id=339"
-      ]
-    },
-    {
-      "key": "tavus pal portal",
-      "name": "Tavus PAL Portal",
-      "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Tavus PAL Portal",
-          "url": "https://www.producthunt.com/products/tavus",
-          "date": "2026-12-09",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "In-person AI kiosk that talks, listens and takes orders",
-      "links": [
-        "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1352678?app_id=339"
-      ]
-    },
-    {
-      "key": "airass",
-      "name": "AirAss",
-      "kind": "tool",
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "AirAss",
-          "url": "https://www.producthunt.com/products/airass",
-          "date": "2026-12-08",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "An AI in your AirPods that whispers the answer mid-call",
-      "links": [
-        "https://www.producthunt.com/products/airass?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1349766?app_id=339"
       ]
     }
   ],

@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-10-12",
-  "categories": [],
-  "history": [],
+  "updatedAt": "2026-12-19",
+  "categories": [
+    {
+      "id": "real-time",
+      "label": "Real time",
+      "icon": "movie",
+      "parent": "video",
+      "definition": "Tools for real time, found in announcements.",
+      "keywords": [
+        "real time"
+      ],
+      "origin": "auto",
+      "createdAt": "2026-12-19"
+    }
+  ],
+  "history": [
+    {
+      "id": "real-time",
+      "createdAt": "2026-12-19",
+      "reason": "3 new tools describe \"real time\", which no category covers.",
+      "examples": [
+        "thinking-machines",
+        "skydive",
+        "gpt-live"
+      ]
+    }
+  ],
   "lowSince": {}
 }
