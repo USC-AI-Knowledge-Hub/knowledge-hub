@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { useEffect, useMemo } from "react";
 import { Link, useLocation, useSearchParams } from "react-router";
 import { Icon } from "../components/Icon";
@@ -127,6 +129,7 @@ export function Roadmap() {
         <p className="body-s muted">
           Last checked {longDate(ROADMAP_CHECKED)}. Prices, exam codes and offers change, so confirm on the provider's page before you pay.
         </p>
+        <HubLinks pages={[HUB_PAGES.courses, HUB_PAGES.start]} />
       </header>
 
       <section className="section" aria-labelledby="steps-h" style={{ marginTop: 32 }}>

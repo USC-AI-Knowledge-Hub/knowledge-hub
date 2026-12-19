@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { useEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { Icon } from "../components/Icon";
@@ -506,6 +508,7 @@ export function Tools() {
         />
       )}
 
+      <HubLinks pages={[HUB_PAGES.tools, HUB_PAGES.toolsInAction]} />
       <ToolSheet toolId={selected} onClose={close} onOpen={open} />
     </>
   );

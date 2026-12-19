@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { Link } from "react-router";
 import { Icon } from "../components/Icon";
 import { RoadmapCard } from "../components/RoadmapCard";
@@ -38,6 +40,7 @@ export function Careers() {
             All courses and certifications
           </Link>
         </p>
+        <HubLinks pages={[HUB_PAGES.futureOfWork, HUB_PAGES.trends]} />
       </header>
 
       <section className="section" aria-labelledby="named-h">

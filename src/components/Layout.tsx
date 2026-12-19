@@ -3,6 +3,7 @@ import { Link, Outlet, useLocation, useNavigate, useSearchParams } from "react-r
 import { SECTIONS, hrefOf, sectionOf, tabsFor } from "../data/sections";
 import { useSeo } from "../lib/useSeo";
 import { useThemeMode } from "../lib/theme";
+import { HUB_FOOTER } from "../data/mainHub";
 import { Icon } from "./Icon";
 import { PlayerProvider } from "./Player";
 import { Tutor } from "./tutor/Tutor";
@@ -167,12 +168,17 @@ export function Layout() {
                 ))}
               </nav>
             ))}
+            <nav className="footer-links body-s" aria-label="Main Hub site">
+              <p className="label-l">Main Hub site</p>
+              {HUB_FOOTER.map((p) => (
+                <a key={p.id} href={p.url} target="_blank" rel="noopener">
+                  {p.id === "home" ? "Hub home" : p.label}
+                </a>
+              ))}
+            </nav>
             <nav className="footer-links body-s" aria-label="More">
               <p className="label-l">More</p>
               <a href="/feed.xml">RSS feed</a>
-              <a href="https://sites.usc.edu/ai-knowledge-hub/" target="_blank" rel="noreferrer">
-                Main Hub site
-              </a>
             </nav>
           </div>
         </div>

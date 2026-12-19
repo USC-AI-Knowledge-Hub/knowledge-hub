@@ -35,6 +35,19 @@ test.describe("navigation", () => {
     await expect(page).toHaveURL(/\/offline$/);
   });
 
+  test("links each page to the matching section of the main Hub site", async ({ page }) => {
+    const cases: [string, string, string][] = [
+      ["/learn", "AI courses and certifications", "https://sites.usc.edu/ai-knowledge-hub/start-here/courses-certifications/"],
+      ["/tools", "AI tools for USC students, compared", "https://sites.usc.edu/ai-knowledge-hub/ai-tools/"],
+      ["/learn/careers", "AI and the future of work: reading list", "https://sites.usc.edu/ai-knowledge-hub/whats-next/ai-work-reading-list/"],
+      ["/team", "Community", "https://sites.usc.edu/ai-knowledge-hub/community/"],
+    ];
+    for (const [path, name, href] of cases) {
+      await page.goto(path);
+      await expect(page.getByRole("complementary", { name: "On the main Hub site" }).getByRole("link", { name: new RegExp(`^${name}`) })).toHaveAttribute("href", href);
+    }
+  });
+
   test("a tool's own page has no tabs, but its section stays lit", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto("/tools/chatgpt");
@@ -46,6 +59,10 @@ test.describe("navigation", () => {
     await page.goto("/");
     const footer = page.getByRole("contentinfo");
     for (const name of ["Learn", "Tools", "Watch", "AI Team", "Offline AI"]) await expect(footer.getByRole("navigation", { name })).toBeVisible();
+    // Every page links back to the main Hub site, and pages link to their matching section there.
+    const hub = footer.getByRole("navigation", { name: "Main Hub site" });
+    await expect(hub.getByRole("link", { name: "Hub home" })).toHaveAttribute("href", "https://sites.usc.edu/ai-knowledge-hub/");
+    await expect(hub.getByRole("link", { name: "AI Knowledge Hub at the Price School" })).toHaveAttribute("href", "https://priceschool.usc.edu/ai-knowledge-hub/");
     await footer.getByRole("link", { name: "How videos are chosen" }).click();
     await expect(page).toHaveURL(/\/about$/);
   });
