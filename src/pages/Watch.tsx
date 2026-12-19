@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Icon } from "../components/Icon";
@@ -440,6 +442,7 @@ export function Watch() {
       ) : (
         <Lessons />
       )}
+      <HubLinks pages={[HUB_PAGES.trends, HUB_PAGES.toolsInAction]} />
     </>
   );
 }

@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Icon } from "../components/Icon";
@@ -52,6 +54,7 @@ export function Start() {
             {plan.field ? `, ${plan.field}` : ""}. <Link to="/learn">See your courses</Link>
           </p>
         )}
+        <HubLinks pages={[HUB_PAGES.start, HUB_PAGES.courses]} />
       </header>
 
       <section className="section" aria-labelledby="find-h" style={{ marginTop: 32 }}>

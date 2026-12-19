@@ -726,7 +726,7 @@ function homeLd(): object[] {
         "query-input": "required name=search_term_string",
       },
     },
-    { "@context": "https://schema.org", ...ORG, sameAs: ["https://sites.usc.edu/ai-knowledge-hub/"] },
+    { "@context": "https://schema.org", ...ORG, sameAs: ["https://sites.usc.edu/ai-knowledge-hub/", "https://priceschool.usc.edu/ai-knowledge-hub/"] },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
