@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "sources": [
     {
       "id": "hf-blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 35
     },
@@ -13,7 +13,7 @@
       "id": "openai",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 40
     },
@@ -21,7 +21,7 @@
       "id": "google-ai",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 20
     },
@@ -29,24 +29,23 @@
       "id": "deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 15
     },
     {
       "id": "microsoft-ai",
       "url": "https://news.microsoft.com/source/topics/ai/feed/",
-      "ok": false,
-      "lastOk": "2026-12-19",
-      "failures": 3,
-      "items": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "lastOk": "2026-12-23",
+      "failures": 0,
+      "items": 2
     },
     {
       "id": "nvidia",
       "url": "https://blogs.nvidia.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 18
     },
@@ -54,7 +53,7 @@
       "id": "techcrunch-ai",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 20
     },
@@ -62,7 +61,7 @@
       "id": "verge-ai",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -79,7 +78,7 @@
       "id": "simonw",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 30
     },
@@ -87,7 +86,7 @@
       "id": "one-useful-thing",
       "url": "https://www.oneusefulthing.org/feed",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 2
     },
@@ -95,7 +94,7 @@
       "id": "marktechpost",
       "url": "https://www.marktechpost.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -103,7 +102,7 @@
       "id": "github-ai",
       "url": "https://github.blog/ai-and-ml/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -111,7 +110,7 @@
       "id": "aws-ml",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 20
     },
@@ -119,7 +118,7 @@
       "id": "apple-ml",
       "url": "https://machinelearning.apple.com/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -127,15 +126,15 @@
       "id": "google-research",
       "url": "https://research.google/blog/rss/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
-      "items": 12
+      "items": 13
     },
     {
       "id": "microsoft-research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 3
     },
@@ -143,7 +142,7 @@
       "id": "nvidia-dev",
       "url": "https://developer.nvidia.com/blog/feed",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 40
     },
@@ -151,15 +150,15 @@
       "id": "cloudflare-ai",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
-      "items": 8
+      "items": 10
     },
     {
       "id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 40
     },
@@ -167,7 +166,7 @@
       "id": "the-decoder",
       "url": "https://the-decoder.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -175,7 +174,7 @@
       "id": "ars-ai",
       "url": "https://arstechnica.com/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 20
     },
@@ -183,7 +182,7 @@
       "id": "wired-ai",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -191,7 +190,7 @@
       "id": "mit-tr-ai",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 10
     },
@@ -199,7 +198,7 @@
       "id": "zdnet-ai",
       "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 25
     },
@@ -207,7 +206,7 @@
       "id": "latent-space",
       "url": "https://www.latent.space/feed",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 20
     },
@@ -215,7 +214,7 @@
       "id": "interconnects",
       "url": "https://www.interconnects.ai/feed",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 7
     },
@@ -223,7 +222,7 @@
       "id": "bens-bites",
       "url": "https://www.bensbites.com/feed",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 5
     },
@@ -231,7 +230,7 @@
       "id": "producthunt-ai",
       "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 40
     },
@@ -248,7 +247,7 @@
       "id": "hn-show",
       "url": "https://hnrss.org/show?q=AI&points=60",
       "ok": true,
-      "lastOk": "2026-12-22",
+      "lastOk": "2026-12-23",
       "failures": 0,
       "items": 4
     }
@@ -275,7 +274,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -397,7 +396,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -421,7 +420,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -443,7 +442,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -467,7 +466,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -491,7 +490,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "The Decoder",
@@ -528,7 +527,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -552,7 +551,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [],
       "siteFailures": 2
     },
@@ -575,7 +574,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [],
       "siteFailures": 2
     },
@@ -601,7 +600,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -625,7 +624,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -650,7 +649,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [],
       "siteFailures": 2
     },
@@ -676,7 +675,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -700,7 +699,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [],
       "siteFailures": 2
     },
@@ -726,7 +725,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -750,7 +749,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -775,7 +774,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": []
     },
     {
@@ -939,7 +938,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "Google AI blog",
@@ -1194,7 +1193,7 @@
       "urlKind": "site",
       "origin": "feed",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1231,7 +1230,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "MarkTechPost",
@@ -1486,7 +1485,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1570,7 +1569,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -1790,12 +1789,21 @@
           "date": "2026-12-21",
           "sourceId": "producthunt-ai",
           "tier": "community"
+        },
+        {
+          "source": "Product Hunt: AI",
+          "title": "Eleven Lipsync",
+          "url": "https://www.producthunt.com/products/elevenlabs",
+          "date": "2026-12-21",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
       "summary": "Add lip sync to dubbed video with one API call. Eleven Lipsync matches every speaker's lips to any audio track.",
       "links": [
         "https://www.producthunt.com/products/elevencreative-by-elevenlabs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1374681?app_id=339"
+        "https://www.producthunt.com/r/p/1374681?app_id=339",
+        "https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed"
       ]
     },
     {
@@ -2053,24 +2061,54 @@
       ]
     },
     {
-      "key": "dr tulu",
-      "name": "DR Tulu",
+      "key": "shanghai",
+      "name": "Shanghai",
       "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "mentions": [
         {
-          "source": "Hugging Face blog",
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "date": "2026-12-01",
-          "sourceId": "hf-blog",
-          "tier": "vendor"
+          "source": "The Decoder",
+          "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+          "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+          "date": "2026-12-23",
+          "sourceId": "the-decoder",
+          "tier": "press"
         }
       ],
-      "summary": "",
-      "links": [],
-      "maker": "Hugging Face"
+      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required.",
+      "links": [
+        "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "https://the-decoder.com/"
+      ]
+    },
+    {
+      "key": "autonomous waf",
+      "name": "Autonomous WAF",
+      "kind": "tool",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": [
+        {
+          "source": "Cloudflare blog: AI",
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "date": "2026-12-22",
+          "sourceId": "cloudflare-ai",
+          "tier": "press"
+        }
+      ],
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "links": [
+        "https://developers.cloudflare.com/waf/managed-rules/",
+        "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators",
+        "https://www.cloudflare.com/products/waf/",
+        "https://developers.cloudflare.com/workers-ai/",
+        "https://developers.cloudflare.com/notifications/",
+        "https://developers.cloudflare.com/waf/detections/attack-score/",
+        "https://www.cloudflare.com/cloudforce-one/",
+        "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/"
+      ]
     },
     {
       "key": "earendil",
@@ -4190,98 +4228,135 @@
       ]
     },
     {
-      "key": "at protocol",
-      "name": "AT Protocol",
+      "key": "lelu",
+      "name": "Lelu",
       "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "mentions": [
         {
-          "source": "Simon Willison's blog",
-          "title": "AT Protocol: The Spaces Public Beta is Now Live",
-          "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-          "date": "2026-12-01",
-          "sourceId": "simonw",
-          "tier": "press"
+          "source": "Product Hunt: AI",
+          "title": "Lelu",
+          "url": "https://www.producthunt.com/products/lelu-ai",
+          "date": "2026-12-23",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
-      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network).",
+      "summary": "Guardrails for Claude Code, Codex and AI Agents",
       "links": [
-        "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-        "https://simonwillison.net/tags/bluesky"
+        "https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1378161?app_id=339"
       ]
     },
     {
-      "key": "foodmarble",
-      "name": "FoodMarble",
+      "key": "osaurus",
+      "name": "Osaurus",
       "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
       "mentions": [
         {
-          "source": "TechCrunch AI",
-          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-          "date": "2026-12-01",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
+          "source": "Product Hunt: AI",
+          "title": "Osaurus for iPhone and iPad",
+          "url": "https://www.producthunt.com/products/osaurus",
+          "date": "2026-12-23",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "links": []
-    },
-    {
-      "key": "kyber galaxy",
-      "name": "Kyber Galaxy",
-      "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": [
-        {
-          "source": "The Decoder",
-          "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-          "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-          "date": "2026-12-01",
-          "sourceId": "the-decoder",
-          "tier": "press"
-        }
-      ],
-      "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space.",
+      "summary": "Companion app for the AI agents on your Mac or PC",
       "links": [
-        "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-        "https://the-decoder.com/"
+        "https://www.producthunt.com/products/osaurus?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1377893?app_id=339"
       ]
     },
     {
-      "key": "mistral multimodal embed",
-      "name": "Mistral Multimodal Embed",
+      "key": "bob",
+      "name": "Bob",
       "kind": "tool",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
       "mentions": [
         {
-          "source": "MarkTechPost",
-          "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
-          "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
-          "date": "2026-12-01",
-          "sourceId": "marktechpost",
-          "tier": "press"
+          "source": "Product Hunt: AI",
+          "title": "Bob",
+          "url": "https://www.producthunt.com/products/bob-6",
+          "date": "2026-12-22",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
-      "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.",
+      "summary": "Open-source 3D engine your AI agent can drive",
       "links": [
-        "https://mistral.ai/news/mistral-multimodal-embed/",
-        "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
-        "https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b",
-        "https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B",
-        "https://developers.googleblog.com/en/embeddinggemma-2-the-developer-guide/",
-        "https://huggingface.co/facebook/PE-Core-G14-448",
-        "https://docs.mistral.ai/models/mistral-multimodal-embed",
-        "https://mistral-website-playground.netlify.app/clipstral-demos/",
-        "https://github.com/mistralai/mistral-multimodal-embed",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://x.com/intent/follow?screen_name=marktechpost",
-        "https://www.reddit.com/r/machinelearningnews/"
+        "https://www.producthunt.com/products/bob-6?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1377569?app_id=339"
+      ]
+    },
+    {
+      "key": "cherrypick",
+      "name": "Cherrypick",
+      "kind": "tool",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Cherrypick",
+          "url": "https://www.producthunt.com/products/cherrypick-2",
+          "date": "2026-12-22",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Turn visual references into AI-ready design instructions",
+      "links": [
+        "https://www.producthunt.com/products/cherrypick-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1376805?app_id=339"
+      ]
+    },
+    {
+      "key": "devin",
+      "name": "Devin",
+      "kind": "tool",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Devin for iPhone and iPad",
+          "url": "https://www.producthunt.com/products/devin-by-cognition",
+          "date": "2026-12-22",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Start, steer and merge coding agent work from your phone",
+      "links": [
+        "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1377568?app_id=339"
+      ]
+    },
+    {
+      "key": "ideogram 4 6 layerize",
+      "name": "Ideogram 4.6 Layerize",
+      "kind": "tool",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Ideogram 4.6 Layerize",
+          "url": "https://www.producthunt.com/products/ideogram",
+          "date": "2026-12-22",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Turn any flat image into editable layers, text included",
+      "links": [
+        "https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1377233?app_id=339"
       ]
     },
     {
@@ -4304,6 +4379,28 @@
       "links": [
         "https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1375804?app_id=339"
+      ]
+    },
+    {
+      "key": "playyy",
+      "name": "Playyy",
+      "kind": "tool",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Playyy",
+          "url": "https://www.producthunt.com/products/playyy",
+          "date": "2026-12-22",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Create editable designs, decks & sites on one AI canvas",
+      "links": [
+        "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1376114?app_id=339"
       ]
     },
     {
@@ -4348,6 +4445,28 @@
       "links": [
         "https://www.producthunt.com/products/string-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1375891?app_id=339"
+      ]
+    },
+    {
+      "key": "things mcp",
+      "name": "Things MCP",
+      "kind": "tool",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Things MCP",
+          "url": "https://www.producthunt.com/products/things",
+          "date": "2026-12-22",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Let your AI assistant organize your to-dos in Things",
+      "links": [
+        "https://www.producthunt.com/products/things?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1377353?app_id=339"
       ]
     },
     {
@@ -4431,12 +4550,21 @@
           "date": "2026-12-21",
           "sourceId": "producthunt-ai",
           "tier": "community"
+        },
+        {
+          "source": "Product Hunt: AI",
+          "title": "GPT-Ada",
+          "url": "https://www.producthunt.com/products/openai",
+          "date": "2026-12-21",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
       "summary": "OpenAI's new frontier model for chips, code and robots",
       "links": [
         "https://www.producthunt.com/products/gpt-ada?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1374917?app_id=339"
+        "https://www.producthunt.com/r/p/1374917?app_id=339",
+        "https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed"
       ]
     },
     {
@@ -4550,6 +4678,28 @@
       ]
     },
     {
+      "key": "browser use permission layer",
+      "name": "Browser use Permission Layer",
+      "kind": "tool",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Browser use Permission Layer for agents",
+          "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+          "date": "2026-12-20",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "De-risk browser use for your agents",
+      "links": [
+        "https://www.producthunt.com/products/browser-use-permission-layer-for-agents?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1373612?app_id=339"
+      ]
+    },
+    {
       "key": "raycast",
       "name": "Raycast",
       "kind": "tool",
@@ -4594,6 +4744,28 @@
       ]
     },
     {
+      "key": "statefold",
+      "name": "Statefold",
+      "kind": "tool",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Statefold",
+          "url": "https://www.producthunt.com/products/statefold-2",
+          "date": "2026-12-20",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Run Claude Code, Codex and more in the cloud, on your plan",
+      "links": [
+        "https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1372456?app_id=339"
+      ]
+    },
+    {
       "key": "tarry",
       "name": "Tarry",
       "kind": "tool",
@@ -4616,6 +4788,28 @@
       ]
     },
     {
+      "key": "tracex",
+      "name": "TraceX",
+      "kind": "tool",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "TraceX",
+          "url": "https://www.producthunt.com/products/tracex",
+          "date": "2026-12-20",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Record a bug, get the root cause and the fix",
+      "links": [
+        "https://www.producthunt.com/products/tracex?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1372498?app_id=339"
+      ]
+    },
+    {
       "key": "agentweb",
       "name": "AgentWeb",
       "kind": "tool",
@@ -4635,6 +4829,28 @@
       "links": [
         "https://www.producthunt.com/products/agentweb-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1371368?app_id=339"
+      ]
+    },
+    {
+      "key": "muse glimmer",
+      "name": "Muse Glimmer",
+      "kind": "tool",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Muse Glimmer 1.5",
+          "url": "https://www.producthunt.com/products/muse-by-meta",
+          "date": "2026-12-19",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Open-weight 30B AI for local coding and agents",
+      "links": [
+        "https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1371279?app_id=339"
       ]
     },
     {
@@ -4899,6 +5115,28 @@
       "links": [
         "https://www.producthunt.com/products/tinysearch?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1368835?app_id=339"
+      ]
+    },
+    {
+      "key": "yolearn live tutor",
+      "name": "YoLearn Live Tutor",
+      "kind": "tool",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "YoLearn Live Tutor",
+          "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+          "date": "2026-12-18",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Live AI tutors who talk, sketch & teach from your textbooks",
+      "links": [
+        "https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1368467?app_id=339"
       ]
     },
     {
@@ -6373,213 +6611,6 @@
       "links": [
         "https://www.producthunt.com/products/captable-by-lovie?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1358116?app_id=339"
-      ]
-    },
-    {
-      "key": "doc2doodle",
-      "name": "Doc2Doodle",
-      "kind": "tool",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Doc2Doodle",
-          "url": "https://www.producthunt.com/products/doc2doodle",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Turn any document into an AI explainer video in minutes",
-      "links": [
-        "https://www.producthunt.com/products/doc2doodle?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1357294?app_id=339"
-      ]
-    },
-    {
-      "key": "filament",
-      "name": "Filament",
-      "kind": "tool",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Filament",
-          "url": "https://www.producthunt.com/products/filament-3",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        },
-        {
-          "source": "Product Hunt: AI",
-          "title": "Filament",
-          "url": "https://www.producthunt.com/products/filament-chat",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "The free group chat for friends and their agents",
-      "links": [
-        "https://www.producthunt.com/products/filament-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1357802?app_id=339",
-        "https://www.producthunt.com/products/filament-chat?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed"
-      ]
-    },
-    {
-      "key": "freesolo gym",
-      "name": "Freesolo Gym",
-      "kind": "tool",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Freesolo Gym",
-          "url": "https://www.producthunt.com/products/freesolo-gym",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Turn your AI product into a model you own",
-      "links": [
-        "https://www.producthunt.com/products/freesolo-gym?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1357421?app_id=339"
-      ]
-    },
-    {
-      "key": "littlepost",
-      "name": "LittlePost",
-      "kind": "tool",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "LittlePost",
-          "url": "https://www.producthunt.com/products/littlepost",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Talk to your phone, and a real photo postcard is mailed",
-      "links": [
-        "https://www.producthunt.com/products/littlepost?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1357662?app_id=339"
-      ]
-    },
-    {
-      "key": "poko",
-      "name": "POKO",
-      "kind": "tool",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "POKO",
-          "url": "https://www.producthunt.com/products/poko",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Your pet cat with superpowers",
-      "links": [
-        "https://www.producthunt.com/products/poko?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1357161?app_id=339"
-      ]
-    },
-    {
-      "key": "yeponit",
-      "name": "Yeponit",
-      "kind": "tool",
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Yeponit",
-          "url": "https://www.producthunt.com/products/yeponit",
-          "date": "2026-12-12",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "The acquisition agent any AI can run to earn sales",
-      "links": [
-        "https://www.producthunt.com/products/yeponit?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1356982?app_id=339"
-      ]
-    },
-    {
-      "key": "agentcall",
-      "name": "Agentcall",
-      "kind": "tool",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Agentcall",
-          "url": "https://www.producthunt.com/products/agentcall-3",
-          "date": "2026-12-11",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Your AI agents join meetings and speak 90+ languages",
-      "links": [
-        "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1355591?app_id=339"
-      ]
-    },
-    {
-      "key": "aucert",
-      "name": "Aucert",
-      "kind": "tool",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "Aucert",
-          "url": "https://www.producthunt.com/products/aucert",
-          "date": "2026-12-11",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Expert AI agents that verify every mobile release",
-      "links": [
-        "https://www.producthunt.com/products/aucert?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1356393?app_id=339"
-      ]
-    },
-    {
-      "key": "docsalot support widget",
-      "name": "DocsAlot Support Widget",
-      "kind": "tool",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "mentions": [
-        {
-          "source": "Product Hunt: AI",
-          "title": "DocsAlot Support Widget",
-          "url": "https://www.producthunt.com/products/docsalot-2",
-          "date": "2026-12-11",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "AI support answers from your docs, right on your website",
-      "links": [
-        "https://www.producthunt.com/products/docsalot-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
-        "https://www.producthunt.com/r/p/1356712?app_id=339"
       ]
     }
   ],
