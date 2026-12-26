@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "sources": [
     {
       "id": "hf-blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
-      "items": 34
+      "items": 33
     },
     {
       "id": "openai",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 40
     },
@@ -21,7 +21,7 @@
       "id": "google-ai",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 20
     },
@@ -29,7 +29,7 @@
       "id": "deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 13
     },
@@ -37,7 +37,7 @@
       "id": "microsoft-ai",
       "url": "https://news.microsoft.com/source/topics/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 2
     },
@@ -45,7 +45,7 @@
       "id": "nvidia",
       "url": "https://blogs.nvidia.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 18
     },
@@ -53,7 +53,7 @@
       "id": "techcrunch-ai",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 20
     },
@@ -61,7 +61,7 @@
       "id": "verge-ai",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -70,7 +70,7 @@
       "url": "https://venturebeat.com/category/ai/feed/",
       "ok": false,
       "lastOk": null,
-      "failures": 17,
+      "failures": 18,
       "items": 0,
       "error": "HTTP 429"
     },
@@ -78,7 +78,7 @@
       "id": "simonw",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 30
     },
@@ -86,7 +86,7 @@
       "id": "one-useful-thing",
       "url": "https://www.oneusefulthing.org/feed",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 2
     },
@@ -94,7 +94,7 @@
       "id": "marktechpost",
       "url": "https://www.marktechpost.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -102,7 +102,7 @@
       "id": "github-ai",
       "url": "https://github.blog/ai-and-ml/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -110,7 +110,7 @@
       "id": "aws-ml",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 20
     },
@@ -118,7 +118,7 @@
       "id": "apple-ml",
       "url": "https://machinelearning.apple.com/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -126,15 +126,15 @@
       "id": "google-research",
       "url": "https://research.google/blog/rss/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
-      "items": 13
+      "items": 12
     },
     {
       "id": "microsoft-research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 3
     },
@@ -142,23 +142,23 @@
       "id": "nvidia-dev",
       "url": "https://developer.nvidia.com/blog/feed",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
-      "items": 35
+      "items": 34
     },
     {
       "id": "cloudflare-ai",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
-      "items": 11
+      "items": 10
     },
     {
       "id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 40
     },
@@ -166,7 +166,7 @@
       "id": "the-decoder",
       "url": "https://the-decoder.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -174,7 +174,7 @@
       "id": "ars-ai",
       "url": "https://arstechnica.com/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 20
     },
@@ -182,7 +182,7 @@
       "id": "wired-ai",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -190,7 +190,7 @@
       "id": "mit-tr-ai",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 10
     },
@@ -198,7 +198,7 @@
       "id": "zdnet-ai",
       "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 25
     },
@@ -206,7 +206,7 @@
       "id": "latent-space",
       "url": "https://www.latent.space/feed",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 20
     },
@@ -214,7 +214,7 @@
       "id": "interconnects",
       "url": "https://www.interconnects.ai/feed",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 7
     },
@@ -222,7 +222,7 @@
       "id": "bens-bites",
       "url": "https://www.bensbites.com/feed",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 4
     },
@@ -230,7 +230,7 @@
       "id": "producthunt-ai",
       "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
       "ok": true,
-      "lastOk": "2026-12-25",
+      "lastOk": "2026-12-26",
       "failures": 0,
       "items": 40
     },
@@ -246,11 +246,10 @@
     {
       "id": "hn-show",
       "url": "https://hnrss.org/show?q=AI&points=60",
-      "ok": false,
-      "lastOk": "2026-12-23",
-      "failures": 2,
-      "items": 0,
-      "error": "HTTP 502"
+      "ok": true,
+      "lastOk": "2026-12-26",
+      "failures": 0,
+      "items": 5
     }
   ],
   "tools": [
@@ -275,7 +274,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -397,8 +396,15 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
-      "evidence": []
+      "lastSeen": "2026-12-26",
+      "evidence": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Google Flow Agent",
+          "url": "https://www.producthunt.com/products/google-flow",
+          "date": "2026-12-25"
+        }
+      ]
     },
     {
       "id": "hailuo",
@@ -421,7 +427,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -443,7 +449,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -467,7 +473,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -491,7 +497,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "The Decoder",
@@ -528,7 +534,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -552,7 +558,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [],
       "siteFailures": 2
     },
@@ -575,7 +581,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [],
       "siteFailures": 2
     },
@@ -601,7 +607,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -625,7 +631,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -650,7 +656,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [],
       "siteFailures": 2
     },
@@ -676,7 +682,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -700,7 +706,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [],
       "siteFailures": 2
     },
@@ -726,7 +732,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -750,7 +756,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -775,7 +781,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": []
     },
     {
@@ -939,7 +945,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "Google AI blog",
@@ -1194,7 +1200,7 @@
       "urlKind": "site",
       "origin": "feed",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1231,7 +1237,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "MarkTechPost",
@@ -1486,7 +1492,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1570,7 +1576,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -1640,54 +1646,6 @@
     }
   ],
   "pending": [
-    {
-      "key": "medgemma",
-      "name": "MedGemma",
-      "kind": "model",
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-          "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
-          "date": "2026-12-04",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        },
-        {
-          "source": "Google Research blog",
-          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-          "date": "2026-12-03",
-          "sourceId": "google-research",
-          "tier": "press"
-        },
-        {
-          "source": "The Decoder",
-          "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-          "date": "2026-12-03",
-          "sourceId": "the-decoder",
-          "tier": "press"
-        }
-      ],
-      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
-      "links": [
-        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/",
-        "https://www.nature.com/articles/s41591-026-04626-w",
-        "https://huggingface.co/collections/google/medgemma-2",
-        "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-        "https://ai.google.dev/gemma/docs/core/model_card_4",
-        "https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources",
-        "https://developers.google.com/health-ai-developer-foundations/medgemma/get-started",
-        "https://huggingface.co/litert-community/medgemma-2-e4b-it-litert-lm",
-        "https://huggingface.co/collections/ggml-org/medgemma-2",
-        "https://ollama.com/library/medgemma2"
-      ]
-    },
     {
       "key": "google deepmind",
       "name": "Google DeepMind",
@@ -1766,6 +1724,46 @@
         "https://www.wiz.io/blog/scan-for-good-critical-ai-exposures",
         "https://deepmind.google/fairwind-program/",
         "https://developers.openai.com/docs/models/gpt-6-astra"
+      ]
+    },
+    {
+      "key": "gpt cyber",
+      "name": "GPT Cyber",
+      "kind": "tool",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-24",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+          "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+          "date": "2026-12-24",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        },
+        {
+          "source": "Product Hunt: AI",
+          "title": "GPT-6.2 Cyber",
+          "url": "https://www.producthunt.com/products/openai",
+          "date": "2026-12-21",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.",
+      "links": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "https://exploitbench.ai/plus/results/",
+        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
+        "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+        "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+        "https://www.marktechpost.com/2026/11/17/openai-gpt-6-2-astra-sol-release/",
+        "https://exploitbench.ai/plus/",
+        "https://openai.com/index/introducing-gpt-6-cyber/",
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
+        "https://x.com/OpenAI/status/2135114759423078503"
       ]
     },
     {
@@ -1930,106 +1928,6 @@
       ]
     },
     {
-      "key": "minimax m",
-      "name": "MiniMax M",
-      "kind": "model",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-          "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-          "date": "2026-12-04",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        },
-        {
-          "source": "Product Hunt: AI",
-          "title": "MiniMax M4",
-          "url": "https://www.producthunt.com/products/minimax",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.",
-      "links": [
-        "https://github.com/MiniMax-AI/MiniMax-M4",
-        "https://platform.minimax.io/docs/guides/pricing-paygo",
-        "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
-        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-        "https://huggingface.co/zai-org/GLM-5.3",
-        "https://api-docs.deepseek.com/quick_start/pricing",
-        "https://docs.z.ai/guides/llm/glm-5.3",
-        "https://platform.kimi.ai/docs/pricing/chat",
-        "https://docs.z.ai/guides/overview/pricing",
-        "https://code.minimax.io/about",
-        "https://minimax.io/m-plan"
-      ]
-    },
-    {
-      "key": "qwen",
-      "name": "Qwen",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "Hugging Face blog",
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "url": "https://huggingface.co/blog/qwen4",
-          "date": "2026-12-04",
-          "sourceId": "hf-blog",
-          "tier": "vendor"
-        }
-      ],
-      "summary": "",
-      "links": [],
-      "maker": "Hugging Face"
-    },
-    {
-      "key": "qwen4 35b a",
-      "name": "Qwen4-35B-A",
-      "kind": "model",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-          "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-          "date": "2026-12-04",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        },
-        {
-          "source": "Product Hunt: AI",
-          "title": "Qwen4-35B-A3B",
-          "url": "https://www.producthunt.com/products/qwen3",
-          "date": "2026-12-04",
-          "sourceId": "producthunt-ai",
-          "tier": "community"
-        }
-      ],
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks.",
-      "links": [
-        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "https://huggingface.co/blog/qwen4",
-        "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
-        "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-        "https://x.com/Alibaba_Qwen/status/2128672205282435077",
-        "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-        "https://unsloth.ai/docs/models/qwen4",
-        "https://huggingface.co/Qwen/Qwen3.8-27B",
-        "https://www.thinkingmachines.ai/model-card/inkling-2-mini/",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://x.com/intent/follow?screen_name=marktechpost",
-        "https://www.reddit.com/r/machinelearningnews/"
-      ]
-    },
-    {
       "key": "agensh",
       "name": "Agensh",
       "kind": "tool",
@@ -2059,38 +1957,6 @@
         "https://www.kimi.com/help/agent/agent-swarm",
         "https://code.claude.com/docs/en/costs",
         "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh"
-      ]
-    },
-    {
-      "key": "gpt cyber",
-      "name": "GPT Cyber",
-      "kind": "tool",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-          "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-          "date": "2026-12-24",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.",
-      "links": [
-        "https://openai.com/index/introducing-gpt-6-2-cyber/",
-        "https://exploitbench.ai/plus/results/",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
-        "https://deploymentsafety.openai.com/gpt-6-2-cyber",
-        "https://www.marktechpost.com/2026/11/17/openai-gpt-6-2-astra-sol-release/",
-        "https://exploitbench.ai/plus/",
-        "https://openai.com/index/introducing-gpt-6-cyber/",
-        "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
-        "https://x.com/OpenAI/status/2135114759423078503"
       ]
     },
     {
@@ -3868,92 +3734,6 @@
       ]
     },
     {
-      "key": "crashtral",
-      "name": "Crashtral",
-      "kind": "model",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-          "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-          "date": "2026-12-04",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.",
-      "links": [
-        "https://mistral.ai/news/mistral-crash-dynamics/",
-        "https://arxiv.org/abs/2612.04257",
-        "https://arxiv.org/abs/2605.07098",
-        "https://luminary.ai/resources/shift-crash-bringing-physics-ai-to-full-vehicle-crashworthiness-prediction/",
-        "https://arxiv.org/abs/2510.15201",
-        "https://x.com/MistralAI/status/2128490064321679480",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://x.com/intent/follow?screen_name=marktechpost",
-        "https://www.reddit.com/r/machinelearningnews/",
-        "https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents/#aids-signup",
-        "https://t.me/machinelearningresearchnews",
-        "https://forms.gle/xxZ2fYVoyu4nR1pd6"
-      ]
-    },
-    {
-      "key": "flux 3 1 image",
-      "name": "FLUX 3.1 Image",
-      "kind": "tool",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "The Decoder",
-          "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-          "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-          "date": "2026-12-04",
-          "sourceId": "the-decoder",
-          "tier": "press"
-        }
-      ],
-      "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images.",
-      "links": [
-        "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-        "https://the-decoder.com/"
-      ]
-    },
-    {
-      "key": "google ai",
-      "name": "Google AI",
-      "kind": "model",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-          "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
-          "date": "2026-12-04",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
-      "links": [
-        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh",
-        "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/",
-        "https://www.nature.com/articles/s41591-026-04626-w",
-        "https://huggingface.co/collections/google/medgemma-2",
-        "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-        "https://ai.google.dev/gemma/docs/core/model_card_4",
-        "https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources",
-        "https://developers.google.com/health-ai-developer-foundations/medgemma/get-started",
-        "https://huggingface.co/litert-community/medgemma-2-e4b-it-litert-lm",
-        "https://huggingface.co/collections/ggml-org/medgemma-2",
-        "https://ollama.com/library/medgemma2"
-      ]
-    },
-    {
       "key": "neutrino",
       "name": "Neutrino",
       "kind": "tool",
@@ -3985,6 +3765,28 @@
         {
           "source": "Product Hunt: AI",
           "title": "Hey Mint",
+          "url": "https://www.producthunt.com/products/hey-mint",
+          "date": "2026-12-24",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Open-source voice assistant that lives in your Mac's notch",
+      "links": [
+        "https://www.producthunt.com/products/hey-mint?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1381362?app_id=339"
+      ]
+    },
+    {
+      "key": "heymint",
+      "name": "HeyMint",
+      "kind": "tool",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "HeyMint",
           "url": "https://www.producthunt.com/products/hey-mint",
           "date": "2026-12-24",
           "sourceId": "producthunt-ai",
@@ -4086,6 +3888,28 @@
       ]
     },
     {
+      "key": "loglane",
+      "name": "Loglane",
+      "kind": "tool",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Loglane",
+          "url": "https://www.producthunt.com/products/polylane",
+          "date": "2026-12-23",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Free Open Source observability for you and your agents",
+      "links": [
+        "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1379261?app_id=339"
+      ]
+    },
+    {
       "key": "osaurus",
       "name": "Osaurus",
       "kind": "tool",
@@ -4149,6 +3973,72 @@
       "links": [
         "https://www.producthunt.com/products/roblox?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1379336?app_id=339"
+      ]
+    },
+    {
+      "key": "second brain",
+      "name": "Second Brain",
+      "kind": "tool",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Second Brain for AI 4.2",
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "date": "2026-12-23",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+      "links": [
+        "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1377989?app_id=339"
+      ]
+    },
+    {
+      "key": "tracking hn sentiment",
+      "name": "Tracking HN sentiment",
+      "kind": "model",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "mentions": [
+        {
+          "source": "Show HN",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "date": "2026-12-23",
+          "sourceId": "hn-show",
+          "tier": "community"
+        }
+      ],
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 493 # Comments: 247",
+      "links": [
+        "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "https://news.ycombinator.com/item?id=51026332"
+      ]
+    },
+    {
+      "key": "vercel racing club",
+      "name": "Vercel Racing Club",
+      "kind": "tool",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Vercel Racing Club",
+          "url": "https://www.producthunt.com/products/vercel",
+          "date": "2026-12-23",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Race against drivers trained by leading AI models",
+      "links": [
+        "https://www.producthunt.com/products/vercel?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1379473?app_id=339"
       ]
     },
     {
@@ -6544,6 +6434,53 @@
       "links": [
         "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1359227?app_id=339"
+      ]
+    },
+    {
+      "key": "artefakte",
+      "name": "Artefakte",
+      "kind": "tool",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Artefakte",
+          "url": "https://www.producthunt.com/products/artefakte",
+          "date": "2026-12-10",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Claude artifacts as Home Screen apps on iPhone and Android",
+      "links": [
+        "https://www.producthunt.com/products/artefakte?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1353649?app_id=339"
+      ]
+    },
+    {
+      "key": "cekura",
+      "name": "Cekura",
+      "kind": "tool",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "mentions": [
+        {
+          "source": "Show HN",
+          "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "date": "2026-12-10",
+          "sourceId": "hn-show",
+          "tier": "community"
+        }
+      ],
+      "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question.",
+      "links": [
+        "https://benchmarks.cekura.ai/",
+        "https://benchmarks.cekura.ai/speech-to-speech/real-calls",
+        "https://benchmarks.cekura.ai/speech-to-speech/eq",
+        "https://youtu.be/_F-8uDQINMo",
+        "https://news.ycombinator.com/item?id=50840628"
       ]
     }
   ],
