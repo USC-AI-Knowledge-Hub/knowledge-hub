@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "sources": [
     {
       "id": "hf-blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
-      "items": 29
+      "items": 26
     },
     {
       "id": "openai",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 40
     },
@@ -21,7 +21,7 @@
       "id": "google-ai",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 20
     },
@@ -29,7 +29,7 @@
       "id": "deepmind",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 14
     },
@@ -37,7 +37,7 @@
       "id": "microsoft-ai",
       "url": "https://news.microsoft.com/source/topics/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 2
     },
@@ -45,7 +45,7 @@
       "id": "nvidia",
       "url": "https://blogs.nvidia.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 18
     },
@@ -53,7 +53,7 @@
       "id": "techcrunch-ai",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 20
     },
@@ -61,7 +61,7 @@
       "id": "verge-ai",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -78,7 +78,7 @@
       "id": "simonw",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 30
     },
@@ -86,15 +86,15 @@
       "id": "one-useful-thing",
       "url": "https://www.oneusefulthing.org/feed",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
-      "items": 2
+      "items": 1
     },
     {
       "id": "marktechpost",
       "url": "https://www.marktechpost.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -102,7 +102,7 @@
       "id": "github-ai",
       "url": "https://github.blog/ai-and-ml/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -110,7 +110,7 @@
       "id": "aws-ml",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 20
     },
@@ -118,7 +118,7 @@
       "id": "apple-ml",
       "url": "https://machinelearning.apple.com/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -126,31 +126,31 @@
       "id": "google-research",
       "url": "https://research.google/blog/rss/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
-      "items": 12
+      "items": 11
     },
     {
       "id": "microsoft-research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
-      "items": 3
+      "items": 2
     },
     {
       "id": "nvidia-dev",
       "url": "https://developer.nvidia.com/blog/feed",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
-      "items": 34
+      "items": 33
     },
     {
       "id": "cloudflare-ai",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -158,7 +158,7 @@
       "id": "elevenlabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 40
     },
@@ -166,7 +166,7 @@
       "id": "the-decoder",
       "url": "https://the-decoder.com/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -174,7 +174,7 @@
       "id": "ars-ai",
       "url": "https://arstechnica.com/ai/feed/",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 20
     },
@@ -182,7 +182,7 @@
       "id": "wired-ai",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -190,7 +190,7 @@
       "id": "mit-tr-ai",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 10
     },
@@ -198,7 +198,7 @@
       "id": "zdnet-ai",
       "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 25
     },
@@ -206,7 +206,7 @@
       "id": "latent-space",
       "url": "https://www.latent.space/feed",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 20
     },
@@ -214,15 +214,15 @@
       "id": "interconnects",
       "url": "https://www.interconnects.ai/feed",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
-      "items": 8
+      "items": 7
     },
     {
       "id": "bens-bites",
       "url": "https://www.bensbites.com/feed",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 4
     },
@@ -230,7 +230,7 @@
       "id": "producthunt-ai",
       "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
       "ok": true,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failures": 0,
       "items": 40
     },
@@ -246,11 +246,10 @@
     {
       "id": "hn-show",
       "url": "https://hnrss.org/show?q=AI&points=60",
-      "ok": false,
-      "lastOk": "2026-12-29",
-      "failures": 1,
-      "items": 0,
-      "error": "HTTP 502"
+      "ok": true,
+      "lastOk": "2026-12-31",
+      "failures": 0,
+      "items": 6
     }
   ],
   "tools": [
@@ -275,7 +274,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -397,7 +396,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -428,7 +427,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -450,7 +449,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -474,7 +473,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -498,7 +497,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "The Decoder",
@@ -535,7 +534,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -559,7 +558,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [],
       "siteFailures": 2
     },
@@ -582,7 +581,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [],
       "siteFailures": 2
     },
@@ -608,7 +607,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -632,7 +631,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -657,7 +656,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [],
       "siteFailures": 2
     },
@@ -683,7 +682,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -707,7 +706,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [],
       "siteFailures": 2
     },
@@ -733,7 +732,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -757,7 +756,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -782,7 +781,7 @@
       "urlKind": "site",
       "origin": "editor",
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": []
     },
     {
@@ -946,7 +945,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "Google AI blog",
@@ -1201,7 +1200,7 @@
       "urlKind": "site",
       "origin": "feed",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1238,7 +1237,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "MarkTechPost",
@@ -1493,7 +1492,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "Product Hunt: AI",
@@ -1577,7 +1576,7 @@
       "urlKind": "announcement",
       "origin": "feed",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "evidence": [
         {
           "source": "OpenAI news",
@@ -1976,13 +1975,21 @@
       "name": "Alibaba Qwen",
       "kind": "tool",
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "mentions": [
         {
           "source": "MarkTechPost",
           "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
           "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
           "date": "2026-12-30",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        },
+        {
+          "source": "MarkTechPost",
+          "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+          "date": "2026-12-31",
           "sourceId": "marktechpost",
           "tier": "press"
         }
@@ -2001,6 +2008,38 @@
         "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
         "https://www.marktechpost.com/2026/09/21/alibaba-qwen-releases-qwen-image-2-1/",
         "https://developers.openai.com/api/docs/guides/image-generation"
+      ]
+    },
+    {
+      "key": "qwen audio live",
+      "name": "Qwen-Audio Live",
+      "kind": "model",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+          "date": "2026-12-31",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.",
+      "links": [
+        "https://www.linkedin.com/posts/today-we-are-releasing-the-qwen-audio-share-7544236330218733568-DgcW/",
+        "https://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international",
+        "https://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international",
+        "https://artificialanalysis.ai/text-to-speech/arena?tab=leaderboard",
+        "https://www.ithome.com/1/049/674.htm",
+        "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+        "https://help.aliyun.com/en/model-studio/qwen-audio-live",
+        "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
+        "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+        "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+        "https://elevenlabs.io/pricing/api",
+        "https://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international"
       ]
     },
     {
@@ -2055,6 +2094,38 @@
       "links": [
         "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
         "https://the-decoder.com/"
+      ]
+    },
+    {
+      "key": "spannercg",
+      "name": "SpannerCG",
+      "kind": "tool",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "mentions": [
+        {
+          "source": "MarkTechPost",
+          "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+          "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+          "date": "2026-12-30",
+          "sourceId": "marktechpost",
+          "tier": "press"
+        }
+      ],
+      "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+      "links": [
+        "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "https://github.com/cloudspannerecosystem/spannercg#language-support",
+        "https://github.com/cloudspannerecosystem/spannercg#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+        "https://max.nardit.com/articles/spannercg-code-graph-claude-code-token-test",
+        "https://cloud.google.com/spanner",
+        "https://github.com/cloudspannerecosystem/spannercg#license",
+        "https://github.com/cloudspannerecosystem/spannercg#onboard-repos-as-the-platform-team",
+        "https://github.com/cloudspannerecosystem/spannercg/blob/main/src/db/schema.spanner.sql",
+        "https://github.com/scip-code/scip",
+        "https://github.com/cloudspannerecosystem/spannercg/blob/main/using-spannercg.md#how-your-agent-uses-spannercg",
+        "https://dev.to/rumendimov/i-benchmarked-googles-spannercg-on-real-codebases-antigravity-claude-code-then-uninstalled-3ng6",
+        "https://tadadakcode.com/posts/google-spannercg-coding-agent-tokens/"
       ]
     },
     {
@@ -3545,233 +3616,48 @@
       "links": []
     },
     {
-      "key": "agentphone",
-      "name": "AgentPhone",
+      "key": "unsloth creative",
+      "name": "Unsloth Creative",
       "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "mentions": [
         {
-          "source": "TechCrunch AI",
-          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-          "date": "2026-12-09",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
+          "source": "Product Hunt: AI",
+          "title": "Unsloth Creative Studio",
+          "url": "https://www.producthunt.com/products/unsloth",
+          "date": "2026-12-31",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "links": []
-    },
-    {
-      "key": "as google",
-      "name": "As Google",
-      "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "TechCrunch AI",
-          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "date": "2026-12-09",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
-        }
-      ],
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "links": []
-    },
-    {
-      "key": "elevenai",
-      "name": "ElevenAI",
-      "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "ElevenLabs blog",
-          "title": "Introducing ElevenAI: Building for the hybrid workforce",
-          "url": "https://elevenlabs.io/blog/elevenai",
-          "date": "2026-12-09",
-          "sourceId": "elevenlabs",
-          "tier": "press"
-        }
-      ],
-      "summary": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.",
-      "links": []
-    },
-    {
-      "key": "former product chief",
-      "name": "Former product chief",
-      "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "TechCrunch AI",
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-          "date": "2026-12-09",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
-        }
-      ],
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "links": []
-    },
-    {
-      "key": "founder who sold fig",
-      "name": "Founder who sold Fig",
-      "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "TechCrunch AI",
-          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-          "date": "2026-12-09",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
-        }
-      ],
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "links": []
-    },
-    {
-      "key": "meta ai",
-      "name": "Meta AI",
-      "kind": "model",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-          "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-          "date": "2026-12-09",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge.",
+      "summary": "Create images, video and audio with local AI",
       "links": [
-        "https://x.com/AIatMeta/status/2130332900449001661",
-        "https://research.meta.ai/blog/muse-ember",
-        "https://dev.meta.ai/docs/pricing-rate-limits",
-        "https://dev.meta.ai/products/meta-model-api",
-        "https://artificialanalysis.ai/models/muse-ember-1-1",
-        "https://i10x.ai/news/muse-ember-1-1-pricing-benchmarks-hallucination-rate",
-        "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
-        "https://platform.claude.com/docs/en/docs/about-claude/pricing",
-        "https://developers.openai.com/api/docs/models/gpt-6-luna",
-        "https://www.mindstudio.ai/models/muse-ember-1-0",
-        "https://research.meta.ai/blog/muse-ember-1-1",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh"
+        "https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1393047?app_id=339"
       ]
     },
     {
-      "key": "muse ember",
-      "name": "Muse Ember",
-      "kind": "model",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-          "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-          "date": "2026-12-09",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge.",
-      "links": [
-        "https://x.com/AIatMeta/status/2130332900449001661",
-        "https://research.meta.ai/blog/muse-ember",
-        "https://dev.meta.ai/docs/pricing-rate-limits",
-        "https://dev.meta.ai/products/meta-model-api",
-        "https://artificialanalysis.ai/models/muse-ember-1-1",
-        "https://i10x.ai/news/muse-ember-1-1-pricing-benchmarks-hallucination-rate",
-        "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
-        "https://platform.claude.com/docs/en/docs/about-claude/pricing",
-        "https://developers.openai.com/api/docs/models/gpt-6-luna",
-        "https://www.mindstudio.ai/models/muse-ember-1-0",
-        "https://research.meta.ai/blog/muse-ember-1-1",
-        "https://chromewebstore.google.com/detail/gpu-leaderboard-deploy-it/ilgeefmmchkiepflddidhalcdihimfbh"
-      ]
-    },
-    {
-      "key": "senator hawley",
-      "name": "Senator Hawley",
+      "key": "0security",
+      "name": "0security",
       "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "mentions": [
         {
-          "source": "TechCrunch AI",
-          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-          "date": "2026-12-09",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
+          "source": "Product Hunt: AI",
+          "title": "0security",
+          "url": "https://www.producthunt.com/products/0security",
+          "date": "2026-12-30",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
         }
       ],
-      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "links": []
-    },
-    {
-      "key": "transcribe",
-      "name": "Transcribe",
-      "kind": "model",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "MarkTechPost",
-          "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-          "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-          "date": "2026-12-09",
-          "sourceId": "marktechpost",
-          "tier": "press"
-        }
-      ],
-      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100.",
+      "summary": "Open source AI agents that find and fix security holes",
       "links": [
-        "https://cohere.com/blog/transcribe-2",
-        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-        "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-        "https://docs.cohere.com/docs/transcribe",
-        "https://elevenlabs.io/blog/scribe-v3",
-        "https://github.com/SoundsGoodAI/fast-gpu-asr",
-        "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
-        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm",
-        "https://huggingface.co/openai/whisper-large-v3",
-        "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
-        "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+        "https://www.producthunt.com/products/0security?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1392298?app_id=339"
       ]
-    },
-    {
-      "key": "world mechanics",
-      "name": "World Mechanics",
-      "kind": "tool",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": [
-        {
-          "source": "TechCrunch AI",
-          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-          "date": "2026-12-09",
-          "sourceId": "techcrunch-ai",
-          "tier": "press"
-        }
-      ],
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "links": []
     },
     {
       "key": "cpm o desktop",
@@ -3793,6 +3679,72 @@
       "links": [
         "https://www.producthunt.com/products/minicpm-4-0?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1390787?app_id=339"
+      ]
+    },
+    {
+      "key": "stem fission",
+      "name": "Stem Fission",
+      "kind": "tool",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Stem Fission by Meta",
+          "url": "https://www.producthunt.com/products/meta",
+          "date": "2026-12-30",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Split any song into vocals, drums, bass and the rest",
+      "links": [
+        "https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1391715?app_id=339"
+      ]
+    },
+    {
+      "key": "actionmesh",
+      "name": "ActionMesh",
+      "kind": "tool",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "ActionMeshV2 by Meta",
+          "url": "https://www.producthunt.com/products/meta",
+          "date": "2026-12-29",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Turn a video into a moving 3D model",
+      "links": [
+        "https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1389507?app_id=339"
+      ]
+    },
+    {
+      "key": "firecrawl people search",
+      "name": "Firecrawl People Search",
+      "kind": "tool",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Firecrawl People Search",
+          "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+          "date": "2026-12-29",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Search 250M+ people directly in ChatGPT and Claude",
+      "links": [
+        "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1390140?app_id=339"
       ]
     },
     {
@@ -3947,6 +3899,28 @@
       "links": [
         "https://www.producthunt.com/products/tesser-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1390446?app_id=339"
+      ]
+    },
+    {
+      "key": "trapman",
+      "name": "Trapman",
+      "kind": "tool",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "mentions": [
+        {
+          "source": "Show HN",
+          "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+          "url": "https://github.com/colombo-77/trapman",
+          "date": "2026-12-29",
+          "sourceId": "hn-show",
+          "tier": "community"
+        }
+      ],
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze.",
+      "links": [
+        "https://github.com/colombo-77/trapman",
+        "https://news.ycombinator.com/item?id=51102137"
       ]
     },
     {
@@ -4168,6 +4142,28 @@
       "links": [
         "https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1384281?app_id=339"
+      ]
+    },
+    {
+      "key": "notion custom blocks",
+      "name": "Notion Custom Blocks",
+      "kind": "tool",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Notion Custom Blocks",
+          "url": "https://www.producthunt.com/products/notion",
+          "date": "2026-12-26",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "Build your own tools inside Notion by describing them",
+      "links": [
+        "https://www.producthunt.com/products/notion?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1384029?app_id=339"
       ]
     },
     {
@@ -6541,6 +6537,53 @@
       "links": [
         "https://www.producthunt.com/products/evalrouter-by-kimpton-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
         "https://www.producthunt.com/r/p/1363916?app_id=339"
+      ]
+    },
+    {
+      "key": "roque",
+      "name": "Roque",
+      "kind": "tool",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "mentions": [
+        {
+          "source": "Product Hunt: AI",
+          "title": "Roque",
+          "url": "https://www.producthunt.com/products/roque",
+          "date": "2026-12-11",
+          "sourceId": "producthunt-ai",
+          "tier": "community"
+        }
+      ],
+      "summary": "One workspace and shared memory for all your AI agents",
+      "links": [
+        "https://www.producthunt.com/products/roque?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed",
+        "https://www.producthunt.com/r/p/1356710?app_id=339"
+      ]
+    },
+    {
+      "key": "cekura",
+      "name": "Cekura",
+      "kind": "tool",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "mentions": [
+        {
+          "source": "Show HN",
+          "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "date": "2026-12-10",
+          "sourceId": "hn-show",
+          "tier": "community"
+        }
+      ],
+      "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question.",
+      "links": [
+        "https://benchmarks.cekura.ai/",
+        "https://benchmarks.cekura.ai/speech-to-speech/real-calls",
+        "https://benchmarks.cekura.ai/speech-to-speech/eq",
+        "https://youtu.be/_F-8uDQINMo",
+        "https://news.ycombinator.com/item?id=50840628"
       ]
     }
   ],
