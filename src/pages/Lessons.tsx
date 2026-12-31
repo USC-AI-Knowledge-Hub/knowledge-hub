@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { Link, useSearchParams } from "react-router";
 import { Icon } from "../components/Icon";
 import { Level } from "../components/Level";
@@ -60,6 +62,7 @@ export function Lessons() {
             {done.length} of {modules.length} lessons done
           </p>
         )}
+        <HubLinks pages={[HUB_PAGES.training, HUB_PAGES.engineering, HUB_PAGES.education]} />
       </header>
 
       <section className="section" aria-labelledby="lp-h" style={{ marginTop: 40 }}>

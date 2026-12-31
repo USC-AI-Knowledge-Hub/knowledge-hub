@@ -8,6 +8,8 @@ import { useFeed } from "../lib/feed";
 import { longDate } from "../lib/format";
 import { ToolMark } from "../components/ToolMark";
 import { WelcomeBack } from "../components/WelcomeBack";
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { Level } from "../components/Level";
 import { EXAMPLE_RESUME, FEATURED, FIELD_ICONS, FIELD_TILES, ROADMAP_STATS, START_PATHS, STARTER_TOOLS, WHY } from "../data/landing";
 
@@ -333,10 +335,16 @@ export function Home() {
           </h2>
           <p className="body-m">Learn what AI gets wrong, and how to catch it. A little skepticism goes a long way.</p>
         </div>
-        <Link to="/learn/limits" className="btn outlined state">
-          Think critically
-          <Icon name="arrow_forward" />
-        </Link>
+        <div className="home-reality-actions">
+          <Link to="/learn/limits" className="btn outlined state">
+            Think critically
+            <Icon name="arrow_forward" />
+          </Link>
+          <a href={HUB_PAGES.realityCheck.url} target="_blank" rel="noopener" className="home-reality-more label-l">
+            See the Fellows' reality checks
+            <Icon name="north_east" size={16} />
+          </a>
+        </div>
       </section>
 
       <section className="section home-community" aria-labelledby="team-h">
@@ -354,6 +362,10 @@ export function Home() {
           Join the AI Team
           <Icon name="north_east" />
         </Link>
+        <HubLinks
+          title="Part of the USC AI Knowledge Hub"
+          pages={[HUB_PAGES.home, HUB_PAGES.start, HUB_PAGES.tools, HUB_PAGES.trends, HUB_PAGES.engineering, HUB_PAGES.education, HUB_PAGES.community, HUB_PAGES.priceSchool]}
+        />
       </section>
 
       <section className="section" aria-labelledby="today-h">

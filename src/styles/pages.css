@@ -842,3 +842,30 @@
 .cb-certificate { background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface); box-shadow: none; }
 .cb-price-free, .cb-price-free-cert-paid { color: var(--kh-beginner); box-shadow: inset 0 0 0 1px currentColor; }
 .cb-jobs { background: #fcedcf; color: #5a4300; box-shadow: none; }
+
+/* Links to the main Hub site (HubLinks), shown on the page that matches each of its sections. */
+.hub-links { display: grid; gap: 8px; margin-top: 20px; }
+.hub-links-h { display: inline-flex; align-items: center; gap: 6px; color: var(--kh-accent); }
+.hub-links ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 8px; }
+.hub-links a {
+  position: relative;
+  display: grid;
+  gap: 1px;
+  height: 100%;
+  padding: 10px 34px 10px 14px;
+  border-radius: var(--md-shape-sm);
+  background: var(--kh-sheet);
+  box-shadow: inset 0 0 0 1px var(--kh-line);
+  color: inherit;
+  text-decoration: none;
+}
+.hub-links a:hover { box-shadow: inset 0 0 0 1px var(--md-sys-color-outline); }
+.hub-links a:hover .label-l { color: var(--kh-accent); }
+.hub-links-go { position: absolute; top: 12px; right: 12px; color: var(--md-sys-color-on-surface-variant); }
+.home-reality-actions { display: grid; gap: 10px; justify-items: start; }
+.home-reality-more { display: inline-flex; align-items: center; gap: 4px; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.home-community { row-gap: 8px; }
+.home-community .hub-links { flex-basis: 100%; }
+/* At the end of a page (Tools, Watch), the links sit apart from what's above. */
+.main > .hub-links:last-child, .main > .hub-links { margin-top: 48px; }
+.page-head .hub-links { margin-top: 20px; }

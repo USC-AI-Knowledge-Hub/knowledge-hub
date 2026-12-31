@@ -1,3 +1,5 @@
+import { HubLinks } from "../components/HubLinks";
+import { HUB_PAGES } from "../data/mainHub";
 import { useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Board } from "../components/board/Board";
@@ -136,6 +138,7 @@ function BoardIndex() {
           Ask questions and share what you learn. There's a board for every course and certification on the <Link to="/learn">roadmap</Link>, and one for AI
           tools in general. No account needed: just add a name.
         </p>
+        <HubLinks pages={[HUB_PAGES.community]} />
       </header>
 
       <div className="team-layout">
